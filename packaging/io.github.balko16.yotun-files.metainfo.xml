@@ -19,6 +19,16 @@
       <li>English and German included; add a translation file without rebuilding</li>
     </ul>
   </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Three columns with tabs, a collection in the middle</caption>
+      <image>https://raw.githubusercontent.com/balko16/yotun-files/main/docs/screenshots/main-window.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Multiple actions: rename many files with a pattern and a preview</caption>
+      <image>https://raw.githubusercontent.com/balko16/yotun-files/main/docs/screenshots/multiple-actions.png</image>
+    </screenshot>
+  </screenshots>
   <launchable type="desktop-id">io.github.balko16.yotun-files.desktop</launchable>
   <url type="homepage">https://github.com/balko16/yotun-files</url>
   <url type="bugtracker">https://github.com/balko16/yotun-files/issues</url>

@@ -7,6 +7,8 @@
 File manager for Linux: up to three columns, colors from the system theme or its own design.
 Rust + GTK 4 (without libadwaita, so that system themes apply). Runs on Wayland and X11.
 
+![Yotun Files with three columns: a folder as a list, a collection that shows photos and a PDF from several folders together, and the same photos as icons](docs/screenshots/main-window.png)
+
 ## Install
 
 One line in the terminal – installs the latest release for your user (no root), checks the download
@@ -139,6 +141,8 @@ Drag and drop: same drive moves, different drive copies; Ctrl copies, Shift move
 **Progress in the title bar:** next to the title there is a bar with "done of total · left · about time left"; the window title starts with the percentage (visible in the task bar, even with the window in the background). At the bottom there are also speed, current file, pause and cancel.
 
 ## Multiple actions
+
+<img src="docs/screenshots/multiple-actions.png" width="480" align="right" alt="Multiple actions: renaming photos with a pattern of name, date taken and counter, with a preview of every new name">
 
 Select at least two items, then press Ctrl+M or right-click → "Multiple actions …". Before anything
 runs, the window shows every change as a preview ("old → new"); problems such as a name that is

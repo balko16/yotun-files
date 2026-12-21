@@ -7,6 +7,8 @@
 Dateimanager für Linux: bis zu drei Spalten, Farben aus dem System-Theme oder im eigenen Design.
 Rust + GTK 4 (ohne libadwaita, damit System-Themes greifen). Läuft unter Wayland und X11.
 
+![Yotun Files mit drei Spalten: ein Ordner als Liste, eine Sammlung mit Fotos und einem PDF aus verschiedenen Ordnern, dieselben Fotos als Symbole](docs/screenshots/main-window.png)
+
 ## Installieren
 
 Eine Zeile im Terminal – installiert die neueste Version für deinen Benutzer (ohne root) und prüft den
@@ -140,6 +142,8 @@ Ziehen und Ablegen: gleiches Laufwerk verschiebt, anderes kopiert; Strg kopiert,
 **Fortschritt in der Titelleiste:** Neben dem Titel steht ein Balken mit „bereits von gesamt · noch übrig · etwa Restzeit“; der Fenstertitel beginnt mit der Prozentzahl (sichtbar in der Taskleiste, auch wenn das Fenster im Hintergrund liegt). Unten stehen zusätzlich Tempo, aktuelle Datei, Pause und Abbrechen.
 
 ## Mehrfachaktionen
+
+<img src="docs/screenshots/multiple-actions.png" width="480" align="right" alt="Mehrfachaktionen: Fotos nach einem Muster aus Name, Aufnahmedatum und Zähler umbenennen, mit Vorschau jedes neuen Namens">
 
 Mindestens zwei Einträge markieren, dann Strg+M oder Rechtsklick → „Mehrfachaktionen …“. Das Fenster
 zeigt vor dem Ausführen jede Änderung als Vorschau („alt → neu“); Probleme wie ein schon belegter
