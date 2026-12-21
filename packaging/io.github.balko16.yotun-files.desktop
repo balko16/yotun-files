@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=yotun files
+Name[de]=yotun files
+GenericName=File Manager
+GenericName[de]=Dateimanager
+Comment=Manage files – multiple columns, tabs, preview
+Comment[de]=Dateien verwalten – mehrere Spalten, Reiter, Vorschau
+Keywords=folder;files;explorer;file manager;directory;dual pane;commander;
+Keywords[de]=Ordner;Dateien;Explorer;Dateimanager;Verzeichnis;Dateiverwaltung;
+Exec=yotun-files %U
+Icon=io.github.balko16.yotun-files
+Terminal=false
+Categories=System;FileTools;FileManager;
+MimeType=inode/directory;
+StartupNotify=true
+StartupWMClass=io.github.balko16.yotun-files

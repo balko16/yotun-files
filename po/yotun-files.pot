@@ -1,0 +1,2266 @@
+# Translation template for Yotun Files.
+#
+# How to add a language (no rebuild needed):
+#  1. Copy this file to <code>.po, e.g. fr.po or pt_BR.po.
+#  2. Fill in every msgstr with the translation of its msgid. Keep every {placeholder} exactly as
+#     it is (it is replaced by a number or a name at runtime), keep leading/trailing spaces, and use
+#     the usual names of keys in that language (Ctrl, Shift, Enter …). An empty msgstr shows English.
+#  3. Set Language and Language-Name below (Language-Name is shown in the language list).
+#  4. Put the file into ~/.local/share/yotun-files/languages/ (Settings → Language & Region →
+#     Open languages folder) and restart Yotun Files; choose the language in the same place.
+#     Entries whose placeholders differ from the English text are ignored.
+# Prompt for an AI model: "Translate every msgstr of this gettext file into <language>. Keep the
+# msgid lines unchanged, keep all {placeholders}, return the complete file."
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: xx\n"
+"Language-Name: Name of the language in that language\n"
+
+msgid " · larger"
+msgstr ""
+
+msgid " · newer"
+msgstr ""
+
+msgid "(Log not written: {error})"
+msgstr ""
+
+msgid "(still empty)"
+msgstr ""
+
+msgid "+{n} waiting"
+msgstr ""
+
+msgid "1 file"
+msgstr ""
+
+msgid "1 folder"
+msgstr ""
+
+msgid "1 item"
+msgstr ""
+
+msgid "1000 (kB, MB, GB)"
+msgstr ""
+
+msgid "1024 (KiB, MiB, GiB)"
+msgstr ""
+
+msgid "12 hours (2:05 PM)"
+msgstr ""
+
+msgid "24 hours (14:05)"
+msgstr ""
+
+msgid "A collection is open in the active column – please open a folder first."
+msgstr ""
+
+msgid "A file manager for Linux: up to three columns with tabs, workspaces and quick look."
+msgstr ""
+
+msgid "A folder and a file with the same name – replacing is not possible here."
+msgstr ""
+
+msgid "About Yotun Files"
+msgstr ""
+
+msgid "Accent color"
+msgstr ""
+
+msgid "Across the whole window"
+msgstr ""
+
+msgid "Add a language"
+msgstr ""
+
+msgid "Add current folder"
+msgstr ""
+
+msgid "Add folder to favorites"
+msgstr ""
+
+msgid "Add folders with Ctrl+D"
+msgstr ""
+
+msgid "Add to collection"
+msgstr ""
+
+msgid "Add to favorites (Ctrl+D)"
+msgstr ""
+
+msgid "Add to favorites (icon)"
+msgstr ""
+
+msgid "Add “{name}” to a collection"
+msgstr ""
+
+msgid "Add “{name}” to favorites"
+msgstr ""
+
+msgid "Additional information"
+msgstr ""
+
+msgid "Address, e.g. smb://server/share or sftp://user@server/"
+msgstr ""
+
+msgid "All into a new folder:"
+msgstr ""
+
+msgid "All programs"
+msgstr ""
+
+msgid "All {n} items in the trash will be deleted permanently. This cannot be undone."
+msgstr ""
+
+msgid "Already exists"
+msgstr ""
+
+msgid "Alt+Enter"
+msgstr ""
+
+msgid "Alt+Shift+Enter"
+msgstr ""
+
+msgid "Always open with this program ({kind})"
+msgstr ""
+
+msgid "Apostrophe (1'234'567)"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Applies to all tabs; can still be changed per tab with Ctrl+mouse wheel."
+msgstr ""
+
+msgid "Archive"
+msgstr ""
+
+msgid "Archive mounted, but without a local path (gvfs-fuse missing?)"
+msgstr ""
+
+msgid "Archives"
+msgstr ""
+
+msgid "As system"
+msgstr ""
+
+msgid "Ask before moving to trash"
+msgstr ""
+
+msgid "Audio"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back (Alt+←)"
+msgstr ""
+
+msgid "Back to the previous"
+msgstr ""
+
+msgid "Backspace, Alt+↑"
+msgstr ""
+
+msgid "Bar"
+msgstr ""
+
+msgid "Bar between the columns"
+msgstr ""
+
+msgid "Behavior"
+msgstr ""
+
+msgid "Between the columns"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "Branch {name}"
+msgstr ""
+
+msgid "Button style"
+msgstr ""
+
+msgid "Buttons between the columns to move, copy and swap. Without it: F5, F6 and Ctrl+U."
+msgstr ""
+
+msgid "By date and kind, folders stay where they are. Names already taken in a target get “(2)”."
+msgstr ""
+
+msgid "By date – year/month folders (capture date of photos, otherwise the modification date)"
+msgstr ""
+
+msgid "By kind – Images, Documents, Audio, Videos, Archives, Other"
+msgstr ""
+
+msgid "By pattern …"
+msgstr ""
+
+msgid "Calculate folder sizes"
+msgstr ""
+
+msgid "Calculating size …"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Cancel – finished items stay, partial ones are removed"
+msgstr ""
+
+msgid "Cancelled."
+msgstr ""
+
+msgid "Capture date of photos (otherwise the modification date)"
+msgstr ""
+
+msgid "Checksum mismatch – the copy differs from the original"
+msgstr ""
+
+msgid "Choose another application …"
+msgstr ""
+
+msgid "Choose columns: one, two or three"
+msgstr ""
+
+msgid "Click: all files of this collection · Right-click: edit"
+msgstr ""
+
+msgid "Close (Space or Esc)"
+msgstr ""
+
+msgid "Close filter (Esc)"
+msgstr ""
+
+msgid "Close tab"
+msgstr ""
+
+msgid "Close tab (Ctrl+W)"
+msgstr ""
+
+msgid "Close the preview column (Ctrl+I)"
+msgstr ""
+
+msgid "Close the third column – ▾ next to it: choose columns directly"
+msgstr ""
+
+msgid "Close, minimize, maximize. “As system” follows the setting of your desktop."
+msgstr ""
+
+msgid "Codec"
+msgstr ""
+
+msgid "Collapse"
+msgstr ""
+
+msgid "Collection name"
+msgstr ""
+
+msgid "Collection without folders – right-click the collection in the sidebar to add one"
+msgstr ""
+
+msgid "Collection {name}"
+msgstr ""
+
+msgid "Collection “{name}” already exists."
+msgstr ""
+
+msgid "Collection “{name}” created, with {folder}."
+msgstr ""
+
+msgid "Collection “{name}” created."
+msgstr ""
+
+msgid "Collection “{name}” deleted – the folders and files remain untouched."
+msgstr ""
+
+msgid "Collection “{name}” does not exist."
+msgstr ""
+
+msgid "Collection “{name}” no longer exists."
+msgstr ""
+
+msgid "Collection “{name}” – click: open one of its folders"
+msgstr ""
+
+msgid "Collection: "
+msgstr ""
+
+msgid "Collections"
+msgstr ""
+
+msgid "Color scheme"
+msgstr ""
+
+msgid "Colorful"
+msgstr ""
+
+msgid "Colorful: icons of its own as in the design proposal – colored badges for file types, folders with symbols (gear for “config” …). System: the icons of your theme."
+msgstr ""
+
+msgid "Colors"
+msgstr ""
+
+msgid "Comma (1,2)"
+msgstr ""
+
+msgid "Comma (1,234,567)"
+msgstr ""
+
+msgid "Command not usable: {error}"
+msgstr ""
+
+msgid "Compact"
+msgstr ""
+
+msgid "Compress as ZIP"
+msgstr ""
+
+msgid "Compute folder sizes"
+msgstr ""
+
+msgid "Compute folder sizes (Alt+Shift+Enter)"
+msgstr ""
+
+msgid "Conflict"
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "Connect anonymously"
+msgstr ""
+
+msgid "Connect to server"
+msgstr ""
+
+msgid "Connect to server …"
+msgstr ""
+
+msgid "Connected, but without a local path (gvfs-fuse service missing?)"
+msgstr ""
+
+msgid "Connected: {uri}"
+msgstr ""
+
+msgid "Connecting to {uri} …"
+msgstr ""
+
+msgid "Connection failed: {error}"
+msgstr ""
+
+msgid "Contents"
+msgstr ""
+
+msgid "Context menu"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Copy (Ctrl+C)"
+msgstr ""
+
+msgid "Copy (icon)"
+msgstr ""
+
+msgid "Copy ({items})"
+msgstr ""
+
+msgid "Copy / move to the other column"
+msgstr ""
+
+msgid "Copy path"
+msgstr ""
+
+msgid "Copy paths"
+msgstr ""
+
+msgid "Copy the selection to the left"
+msgstr ""
+
+msgid "Copy the selection to the right"
+msgstr ""
+
+msgid "Copy to"
+msgstr ""
+
+msgid "Copying"
+msgstr ""
+
+msgid "Copying and moving"
+msgstr ""
+
+msgid "Copying {n} item(s) to {dir} …"
+msgstr ""
+
+msgid "Could not change the default file manager (xdg-mime is missing or failed)."
+msgstr ""
+
+msgid "Counter starts at"
+msgstr ""
+
+msgid "Create ({items})"
+msgstr ""
+
+msgid "Create link"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+msgid "Created with"
+msgstr ""
+
+msgid "Creates a collection and adds the current folder right away"
+msgstr ""
+
+msgid "Ctrl+#"
+msgstr ""
+
+msgid "Ctrl+,"
+msgstr ""
+
+msgid "Ctrl+1"
+msgstr ""
+
+msgid "Ctrl+1 / Ctrl+2 / Ctrl+3"
+msgstr ""
+
+msgid "Ctrl+2"
+msgstr ""
+
+msgid "Ctrl+3"
+msgstr ""
+
+msgid "Ctrl+A"
+msgstr ""
+
+msgid "Ctrl+D"
+msgstr ""
+
+msgid "Ctrl+Enter"
+msgstr ""
+
+msgid "Ctrl+F"
+msgstr ""
+
+msgid "Ctrl+H"
+msgstr ""
+
+msgid "Ctrl+I"
+msgstr ""
+
+msgid "Ctrl+K"
+msgstr ""
+
+msgid "Ctrl+L"
+msgstr ""
+
+msgid "Ctrl+M"
+msgstr ""
+
+msgid "Ctrl+P"
+msgstr ""
+
+msgid "Ctrl+Shift+F5"
+msgstr ""
+
+msgid "Ctrl+Shift+→ / ←"
+msgstr ""
+
+msgid "Ctrl+T"
+msgstr ""
+
+msgid "Ctrl+T / Ctrl+W"
+msgstr ""
+
+msgid "Ctrl+Tab, Ctrl+Page↓/↑"
+msgstr ""
+
+msgid "Ctrl+U"
+msgstr ""
+
+msgid "Ctrl+X / C / V"
+msgstr ""
+
+msgid "Ctrl+Z"
+msgstr ""
+
+msgid "Ctrl+mouse wheel, Ctrl+Plus/Minus/0"
+msgstr ""
+
+msgid "Current default"
+msgstr ""
+
+msgid "Custom command"
+msgstr ""
+
+msgid "Custom style file"
+msgstr ""
+
+msgid "Custom styling"
+msgstr ""
+
+msgid "Cut (icon)"
+msgstr ""
+
+msgid "Cut / copy / paste"
+msgstr ""
+
+msgid "Cut – to move, then paste (Ctrl+X)"
+msgstr ""
+
+msgid "DIR"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Date format"
+msgstr ""
+
+msgid "Decimal separator"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Default file manager"
+msgstr ""
+
+msgid "Del"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete collection"
+msgstr ""
+
+msgid "Delete collection “{name}”? Only the collection disappears – its folders and files stay where they are."
+msgstr ""
+
+msgid "Delete collection …"
+msgstr ""
+
+msgid "Delete permanently"
+msgstr ""
+
+msgid "Delete permanently …"
+msgstr ""
+
+msgid "Delete permanently?"
+msgstr ""
+
+msgid "Delete workspace"
+msgstr ""
+
+msgid "Delete workspace “{name}”? It is the last one: “Default” with the current view takes its place. Folders and files stay as they are."
+msgstr ""
+
+msgid "Delete workspace “{name}”? Only the saved view disappears – folders and files stay as they are."
+msgstr ""
+
+msgid "Delete …"
+msgstr ""
+
+msgid "Deleted"
+msgstr ""
+
+msgid "Deleted permanently."
+msgstr ""
+
+msgid "Descending"
+msgstr ""
+
+msgid "Design"
+msgstr ""
+
+msgid "Design: calm colors of its own with one accent color, looks the same on every Linux. Gray: all colors from your system theme."
+msgstr ""
+
+msgid "Digits"
+msgstr ""
+
+msgid "Dimensions"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnecting failed: {error}"
+msgstr ""
+
+msgid "Documents"
+msgstr ""
+
+msgid "Domain"
+msgstr ""
+
+msgid "Done: {n} item(s) copied."
+msgstr ""
+
+msgid "Done: {n} item(s) moved."
+msgstr ""
+
+msgid "Drag to change the width of the columns"
+msgstr ""
+
+msgid "Drive not found."
+msgstr ""
+
+msgid "Drive {letter}:"
+msgstr ""
+
+msgid "Drives"
+msgstr ""
+
+msgid "Duration"
+msgstr ""
+
+msgid "Eject failed: {error}"
+msgstr ""
+
+msgid "Eject or disconnect"
+msgstr ""
+
+msgid "Empty"
+msgstr ""
+
+msgid "Empty trash"
+msgstr ""
+
+msgid "Empty trash …"
+msgstr ""
+
+msgid "Empty trash?"
+msgstr ""
+
+msgid "Enter"
+msgstr ""
+
+msgid "Enter / F3"
+msgstr ""
+
+msgid "Enter path"
+msgstr ""
+
+msgid "Enter path (Ctrl+L)"
+msgstr ""
+
+msgid "Error log"
+msgstr ""
+
+msgid "Every file is read again at the destination and compared with the original. Safer, takes a little longer."
+msgstr ""
+
+msgid "Execute"
+msgstr ""
+
+msgid "Existing"
+msgstr ""
+
+msgid "Expand"
+msgstr ""
+
+msgid "Ext."
+msgstr ""
+
+msgid "Extension (short code)"
+msgstr ""
+
+msgid "Extract here"
+msgstr ""
+
+msgid "Extracted to {names}."
+msgstr ""
+
+msgid "Extracting {n} archive(s) …"
+msgstr ""
+
+msgid "F key and label"
+msgstr ""
+
+msgid "F-key and label"
+msgstr ""
+
+msgid "F8, Delete"
+msgstr ""
+
+msgid "Favorite not changed: {error}"
+msgstr ""
+
+msgid "Favorite not created: {error}"
+msgstr ""
+
+msgid "Favorites"
+msgstr ""
+
+msgid "Features"
+msgstr ""
+
+msgid "Feedback"
+msgstr ""
+
+msgid "Fetches every file over the network for this – better off with a slow connection."
+msgstr ""
+
+msgid "File System"
+msgstr ""
+
+msgid "File icons"
+msgstr ""
+
+msgid "File list"
+msgstr ""
+
+msgid "File system"
+msgstr ""
+
+msgid "Files only"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Filter (Ctrl+F)"
+msgstr ""
+
+msgid "Filter files (Ctrl+F)"
+msgstr ""
+
+msgid "Filter – just start typing"
+msgstr ""
+
+msgid "Filters the list"
+msgstr ""
+
+msgid "Find"
+msgstr ""
+
+msgid "Folder in new tab"
+msgstr ""
+
+msgid "Folder not created: {error}"
+msgstr ""
+
+msgid "Folder not found: {path}"
+msgstr ""
+
+msgid "Folder sizes: {done} of {total} computed"
+msgstr ""
+
+msgid "Folder tree"
+msgstr ""
+
+msgid "Folder tree (F9)"
+msgstr ""
+
+msgid "Folder with {n} items"
+msgstr ""
+
+msgid "Folder “{name}”"
+msgstr ""
+
+msgid "Folders"
+msgstr ""
+
+msgid "Folders and files"
+msgstr ""
+
+msgid "Folders in between"
+msgstr ""
+
+msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the AppImage and Flatpak."
+msgstr ""
+
+msgid "Folders of this collection"
+msgstr ""
+
+msgid "Folders only"
+msgstr ""
+
+msgid "Folders open in the previous file manager again."
+msgstr ""
+
+msgid "Font"
+msgstr ""
+
+msgid "Font at system size"
+msgstr ""
+
+msgid "Font grows with the window"
+msgstr ""
+
+msgid "For all further conflicts of this kind"
+msgstr ""
+
+msgid "For everything that cannot be set here. Takes effect after a restart."
+msgstr ""
+
+msgid "For exact byte counts such as 1,234,567."
+msgstr ""
+
+msgid "For selection, the active tab and highlights (design scheme only)."
+msgstr ""
+
+msgid "For sizes such as 1.2 MB."
+msgstr ""
+
+msgid "Formats"
+msgstr ""
+
+msgid "Forward"
+msgstr ""
+
+msgid "Forward (Alt+→)"
+msgstr ""
+
+msgid "Function keys"
+msgstr ""
+
+msgid "Function keys at the bottom"
+msgstr ""
+
+msgid "Git markers"
+msgstr ""
+
+msgid "Graphite"
+msgstr ""
+
+msgid "Gray"
+msgstr ""
+
+msgid "Gray (system theme)"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Group"
+msgstr ""
+
+msgid "Headings in the middle bar"
+msgstr ""
+
+msgid "Headings of your own with folders and files, shown together in one combined view. Only a view: nothing is copied or moved, everything stays where it is – but deleting or renaming there changes the real file. Off: they disappear from the sidebar and menu; saved collections are kept."
+msgstr ""
+
+msgid "Hidden files"
+msgstr ""
+
+msgid "Hide (stays in ~/.ssh/config)"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Home folder"
+msgstr ""
+
+msgid "Home folder, Documents, Downloads …"
+msgstr ""
+
+msgid "Home folder, trash, USB sticks and disks, the folders you visited last."
+msgstr ""
+
+msgid "Huge"
+msgstr ""
+
+msgid "Icon and F key"
+msgstr ""
+
+msgid "Icon and F-key"
+msgstr ""
+
+msgid "Icon size"
+msgstr ""
+
+msgid "Icon size (Ctrl+mouse wheel, Ctrl+Plus/Minus, Ctrl+0)"
+msgstr ""
+
+msgid "Icon size {px} pixels"
+msgstr ""
+
+msgid "Icon, F key and label"
+msgstr ""
+
+msgid "Icon, F-key and label"
+msgstr ""
+
+msgid "Icons"
+msgstr ""
+
+msgid "Icons (Ctrl+2)"
+msgstr ""
+
+msgid "If you make the window larger, the font gets larger, and vice versa (80–170 %). The starting point is the window width when switched on."
+msgstr ""
+
+msgid "Ignore case"
+msgstr ""
+
+msgid "Image format not recognized"
+msgstr ""
+
+msgid "Images"
+msgstr ""
+
+msgid "In their own row above the tabs, or in the title bar – that saves one row of height. The column choice moves along."
+msgstr ""
+
+msgid "Information – {name}"
+msgstr ""
+
+msgid "Invert"
+msgstr ""
+
+msgid "It comes with ABSOLUTELY NO WARRANTY – not even for merchantability or fitness for a particular purpose."
+msgstr ""
+
+msgid "Items in the trash can be restored; the question is only an extra safety net."
+msgstr ""
+
+msgid "Jump goes to the matching file, filter hides everything else (filter otherwise with Ctrl+F)."
+msgstr ""
+
+msgid "Jump to the file (or filter, see Controls)"
+msgstr ""
+
+msgid "Jumping to “{text}”"
+msgstr ""
+
+msgid "Jumps to the file"
+msgstr ""
+
+msgid "Keep as it is"
+msgstr ""
+
+msgid "Keep both"
+msgstr ""
+
+msgid "Keyboard shortcuts"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Language & Region"
+msgstr ""
+
+msgid "Language of menus, buttons and messages. Takes effect at once."
+msgstr ""
+
+msgid "Large"
+msgstr ""
+
+msgid "Left (like Mac)"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Light or dark"
+msgstr ""
+
+msgid "Link not created: {error}"
+msgstr ""
+
+msgid "Links are not copied on Windows yet"
+msgstr ""
+
+msgid "Links to"
+msgstr ""
+
+msgid "List"
+msgstr ""
+
+msgid "List (Ctrl+1)"
+msgstr ""
+
+msgid "List / icons / tree (right/left arrow expands/collapses)"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Mac look"
+msgstr ""
+
+msgid "Make current folder the main folder"
+msgstr ""
+
+msgid "Makes Yotun Files the default; the previous file manager is backed up."
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu key, Shift+F10"
+msgstr ""
+
+msgid "Merge"
+msgstr ""
+
+msgid "Merge copies the contents into it. You will be asked about identical names inside one by one."
+msgstr ""
+
+msgid "Modification date, 2026-07-14"
+msgstr ""
+
+msgid "Modified"
+msgstr ""
+
+msgid "More columns"
+msgstr ""
+
+msgid "More commands"
+msgstr ""
+
+msgid "Move"
+msgstr ""
+
+msgid "Move ({items})"
+msgstr ""
+
+msgid "Move all selected entries to the left"
+msgstr ""
+
+msgid "Move all selected entries to the right"
+msgstr ""
+
+msgid "Move the selected entry to the left"
+msgstr ""
+
+msgid "Move the selected entry to the right"
+msgstr ""
+
+msgid "Move the selection to the left"
+msgstr ""
+
+msgid "Move the selection to the right"
+msgstr ""
+
+msgid "Move to"
+msgstr ""
+
+msgid "Move to trash"
+msgstr ""
+
+msgid "Move to trash (Del) – can be restored"
+msgstr ""
+
+msgid "Move to trash (icon)"
+msgstr ""
+
+msgid "Move to trash?"
+msgstr ""
+
+msgid "Move {n} item(s) to the trash? Everything can be restored from there."
+msgstr ""
+
+msgid "Moving {n} item(s) to {dir} …"
+msgstr ""
+
+msgid "Multiple actions"
+msgstr ""
+
+msgid "Multiple actions (rename, sort into folders)"
+msgstr ""
+
+msgid "Multiple actions ({items})"
+msgstr ""
+
+msgid "Multiple actions …"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Name for the current view (all columns with their tabs):"
+msgstr ""
+
+msgid "Name of the archive"
+msgstr ""
+
+msgid "Name of the collection"
+msgstr ""
+
+msgid "Name of the folder the item is in"
+msgstr ""
+
+msgid "Name of the new folder"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New collection"
+msgstr ""
+
+msgid "New collection …"
+msgstr ""
+
+msgid "New folder"
+msgstr ""
+
+msgid "New folder …"
+msgstr ""
+
+msgid "New items in “{collection}” now land in {folder}."
+msgstr ""
+
+msgid "New name"
+msgstr ""
+
+msgid "New name:"
+msgstr ""
+
+msgid "New tab"
+msgstr ""
+
+msgid "New tab (Ctrl+T)"
+msgstr ""
+
+msgid "New tab / close tab"
+msgstr ""
+
+msgid "Next / previous tab"
+msgstr ""
+
+msgid "Next column"
+msgstr ""
+
+msgid "No access: {error}"
+msgstr ""
+
+msgid "No color"
+msgstr ""
+
+msgid "No name with “{text}”"
+msgstr ""
+
+msgid "No selection"
+msgstr ""
+
+msgid "No still image from the video"
+msgstr ""
+
+msgid "No terminal found."
+msgstr ""
+
+msgid "None (1234567)"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Not changed: {error}"
+msgstr ""
+
+msgid "Not saved as default: {error}"
+msgstr ""
+
+msgid "Not saved: {error}"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Note: some theme or setup tools set their own default file manager whenever they run. If the switch does not stick, check those tools."
+msgstr ""
+
+msgid "Nothing (always double click)"
+msgstr ""
+
+msgid "Nothing changed: {error}"
+msgstr ""
+
+msgid "Nothing matches the filter."
+msgstr ""
+
+msgid "Nothing selected."
+msgstr ""
+
+msgid "Nothing to undo."
+msgstr ""
+
+msgid "Number of “Recently visited”"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "One / two columns"
+msgstr ""
+
+msgid "One bar at the bottom across the whole window (acts on the column you are working in) or a separate one under each column (acts on that column)."
+msgstr ""
+
+msgid "One column"
+msgstr ""
+
+msgid "Only folders can become favorites."
+msgstr ""
+
+msgid "Only hidden files here – Ctrl+H shows them."
+msgstr ""
+
+msgid "Only the owner can change the permissions."
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Open a second column – ▾ next to it: choose columns directly"
+msgstr ""
+
+msgid "Open a third column – ▾ next to it: choose columns directly"
+msgstr ""
+
+msgid "Open archive as folder"
+msgstr ""
+
+msgid "Open as folder"
+msgstr ""
+
+msgid "Open in new tab"
+msgstr ""
+
+msgid "Open languages folder"
+msgstr ""
+
+msgid "Open style file"
+msgstr ""
+
+msgid "Open terminal here"
+msgstr ""
+
+msgid "Open the same folder in the column to the right / left"
+msgstr ""
+
+msgid "Open this folder in the left column too (Ctrl+Shift+←)"
+msgstr ""
+
+msgid "Open this folder in the right column too (Ctrl+Shift+→)"
+msgstr ""
+
+msgid "Open with"
+msgstr ""
+
+msgid "Opened with {app}."
+msgstr ""
+
+msgid "Opening failed: {error}"
+msgstr ""
+
+msgid "Opens folders from other programs. “Show in folder” too when set up from the source code."
+msgstr ""
+
+msgid "Opens the form on GitHub in your web browser, with the version already filled in. You need a GitHub account; nothing is sent until you submit it there."
+msgstr ""
+
+msgid "Opens {url} in your web browser"
+msgstr ""
+
+msgid "Orange"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Other folder …"
+msgstr ""
+
+msgid "Others"
+msgstr ""
+
+msgid "Overview of all keyboard shortcuts."
+msgstr ""
+
+msgid "Own row above the tabs"
+msgstr ""
+
+msgid "Owner"
+msgstr ""
+
+msgid "Pack as ZIP"
+msgstr ""
+
+msgid "Pack as ZIP …"
+msgstr ""
+
+msgid "Pack the selection as ZIP into the left column"
+msgstr ""
+
+msgid "Pack the selection as ZIP into the right column"
+msgstr ""
+
+msgid "Packed: {path}"
+msgstr ""
+
+msgid "Packing failed: {error}"
+msgstr ""
+
+msgid "Packing …"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Parent folder"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Paste (Ctrl+V)"
+msgstr ""
+
+msgid "Paste (icon)"
+msgstr ""
+
+msgid "Pattern, e.g. *.jpg or *.pdf; *.txt"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Permissions"
+msgstr ""
+
+msgid "Permissions · Owner {owner} · Group {group}"
+msgstr ""
+
+msgid "Photos, PDFs and videos show a picture in the icon view."
+msgstr ""
+
+msgid "Places"
+msgstr ""
+
+msgid "Places, Drives, Recently visited"
+msgstr ""
+
+msgid "Plain"
+msgstr ""
+
+msgid "Plain: the symbols – □ × without color, as in the terminal and other system programs. Traffic lights: colored circles like on the Mac, gray while the window is in the background."
+msgstr ""
+
+msgid "Point (1.2)"
+msgstr ""
+
+msgid "Point (1.234.567)"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Preview column"
+msgstr ""
+
+msgid "Preview column (Ctrl+I) – quick look with Space"
+msgstr ""
+
+msgid "Print"
+msgstr ""
+
+msgid "Print …"
+msgstr ""
+
+msgid "Printing: {error}"
+msgstr ""
+
+msgid "Properties"
+msgstr ""
+
+msgid "Purple"
+msgstr ""
+
+msgid "Quick look"
+msgstr ""
+
+msgid "Read"
+msgstr ""
+
+msgid "Recently visited"
+msgstr ""
+
+msgid "Recommended for {kind}"
+msgstr ""
+
+msgid "Red"
+msgstr ""
+
+msgid "Remember password (system keyring)"
+msgstr ""
+
+msgid "Remove current folder"
+msgstr ""
+
+msgid "Remove from collection"
+msgstr ""
+
+msgid "Remove from favorites"
+msgstr ""
+
+msgid "Remove from the list"
+msgstr ""
+
+msgid "Remove “{name}” from favorites"
+msgstr ""
+
+msgid "Removing failed: {error}"
+msgstr ""
+
+msgid "Rename"
+msgstr ""
+
+msgid "Rename collection"
+msgstr ""
+
+msgid "Rename the new one to"
+msgstr ""
+
+msgid "Rename to “{name}”"
+msgstr ""
+
+msgid "Rename workspace"
+msgstr ""
+
+msgid "Rename …"
+msgstr ""
+
+msgid "Renaming failed: {error}"
+msgstr ""
+
+msgid "Replace"
+msgstr ""
+
+msgid "Replace if newer"
+msgstr ""
+
+msgid "Replace moves the existing file to the trash. “Replace if newer” only does so when the new file was modified later, otherwise it is skipped."
+msgstr ""
+
+msgid "Replace with"
+msgstr ""
+
+msgid "Replaced files to trash"
+msgstr ""
+
+msgid "Report a problem"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Resets the font to the size of your system. From the current window size on it grows along again."
+msgstr ""
+
+msgid "Resolution"
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid "Restore defaults"
+msgstr ""
+
+msgid "Restores the file manager that was the default before."
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Right-click: choose color"
+msgstr ""
+
+msgid "Row above the lists with saved views of all columns. Off: the row only shows the column choice; saved workspaces are kept."
+msgstr ""
+
+msgid "Rows and icons"
+msgstr ""
+
+msgid "Rows in the list"
+msgstr ""
+
+msgid "Run"
+msgstr ""
+
+msgid "Running number, see below"
+msgstr ""
+
+msgid "Save the current view as a new workspace"
+msgstr ""
+
+msgid "Save workspace"
+msgstr ""
+
+msgid "Saved servers and the short names from ~/.ssh/config – a click connects (SFTP, FTP, SMB, WebDAV)"
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Search programs"
+msgstr ""
+
+msgid "Sections"
+msgstr ""
+
+msgid "Select a folder for a new tab."
+msgstr ""
+
+msgid "Select all"
+msgstr ""
+
+msgid "Select at least two items for multiple actions."
+msgstr ""
+
+msgid "Select by pattern"
+msgstr ""
+
+msgid "Select by pattern / invert"
+msgstr ""
+
+msgid "Select exactly one item to rename."
+msgstr ""
+
+msgid "Selection"
+msgstr ""
+
+msgid "Servers"
+msgstr ""
+
+msgid "Set as main folder"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings (Ctrl+,)"
+msgstr ""
+
+msgid "Several folders per column. Off: no tab bar, “open in new tab” opens in the current one; open tabs are kept and come back when switched on."
+msgstr ""
+
+msgid "Shape of the window buttons"
+msgstr ""
+
+msgid "Shift+F4"
+msgstr ""
+
+msgid "Show and hide entries and reorder them with the arrows. The menu still only shows what fits the selection."
+msgstr ""
+
+msgid "Show columns"
+msgstr ""
+
+msgid "Show hidden files (Ctrl+H)"
+msgstr ""
+
+msgid "Show hidden servers again"
+msgstr ""
+
+msgid "Show license"
+msgstr ""
+
+msgid "Show workspaces in"
+msgstr ""
+
+msgid "Sidebar"
+msgstr ""
+
+msgid "Single click opens"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Size units"
+msgstr ""
+
+msgid "Skip"
+msgstr ""
+
+msgid "Small"
+msgstr ""
+
+msgid "Small labels above the button groups (move, copy, swap). The bar becomes wider."
+msgstr ""
+
+msgid "Sort by"
+msgstr ""
+
+msgid "Sort descending"
+msgstr ""
+
+msgid "Sort into folders"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Source code on GitHub"
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "Space (1 234 567)"
+msgstr ""
+
+msgid "Spaces → underscores"
+msgstr ""
+
+msgid "Spacious"
+msgstr ""
+
+msgid "Square brackets are not allowed in the name."
+msgstr ""
+
+msgid "State of the files in Git projects (● changed, + new …) and the branch in the status bar."
+msgstr ""
+
+msgid "Step"
+msgstr ""
+
+msgid "Steps of 1000 as on macOS and in most file managers, or steps of 1024 as on Windows."
+msgstr ""
+
+msgid "Suggest an improvement"
+msgstr ""
+
+msgid "Swap columns"
+msgstr ""
+
+msgid "Swap sides (Ctrl+U)"
+msgstr ""
+
+msgid "Swap these two sides"
+msgstr ""
+
+msgid "Switch"
+msgstr ""
+
+msgid "System theme"
+msgstr ""
+
+msgid "Tab color"
+msgstr ""
+
+msgid "Tabs"
+msgstr ""
+
+msgid "Terminal here"
+msgstr ""
+
+msgid "The PDF could not be prepared."
+msgstr ""
+
+msgid "The archive cannot be opened: {error}"
+msgstr ""
+
+msgid "The button opens {folder} and puts the template yotun-files.pot in it. Translate the template (for example with an AI model, keeping every {placeholder}), save it there as <code>.po (fr.po, es.po …) and restart Yotun Files."
+msgstr ""
+
+msgid "The collection has no folder yet."
+msgstr ""
+
+msgid "The collection in the other column has no folder yet."
+msgstr ""
+
+msgid "The collection is now called “{name}”."
+msgstr ""
+
+msgid "The collection on the other side has no folder yet."
+msgstr ""
+
+msgid "The extension – without it, the old extension is kept"
+msgstr ""
+
+msgid "The file does not look like text."
+msgstr ""
+
+msgid "The folder “{name}” already exists in “{folder}”."
+msgstr ""
+
+msgid "The last workspace stays."
+msgstr ""
+
+msgid "The name must not be empty."
+msgstr ""
+
+msgid "The name must not contain a slash."
+msgstr ""
+
+msgid "The name “Yotun Files” and its logo belong to the author and are not covered by the license."
+msgstr ""
+
+msgid "The old name without extension"
+msgstr ""
+
+msgid "The plan still has problems."
+msgstr ""
+
+msgid "The trash is empty."
+msgstr ""
+
+msgid "There are no files on the clipboard."
+msgstr ""
+
+msgid "This collection is empty."
+msgstr ""
+
+msgid "This folder cannot be read."
+msgstr ""
+
+msgid "This folder is empty."
+msgstr ""
+
+msgid "This version of Yotun Files ({version}) is free software: you may use, study, share and change it under the terms of the GNU General Public License, version 3 or (at your option) any later version."
+msgstr ""
+
+msgid "This version of Yotun Files ({version}) is licensed under the GNU General Public License, version 3 or later. It comes with ABSOLUTELY NO WARRANTY. The binding text of the license is the English original below."
+msgstr ""
+
+msgid "Thousands separator"
+msgstr ""
+
+msgid "Three columns"
+msgstr ""
+
+msgid "Thumbnails"
+msgstr ""
+
+msgid "Thumbnails on network drives"
+msgstr ""
+
+msgid "Time format"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Title Case"
+msgstr ""
+
+msgid "Title bar"
+msgstr ""
+
+msgid "Total size"
+msgstr ""
+
+msgid "Traffic lights (Mac)"
+msgstr ""
+
+msgid "Traffic-light buttons, round shapes, calm bars. Off: entirely in the style of the system theme."
+msgstr ""
+
+msgid "Trash"
+msgstr ""
+
+msgid "Trash ({items})"
+msgstr ""
+
+msgid "Trash emptied."
+msgstr ""
+
+msgid "Trash: {error}"
+msgstr ""
+
+msgid "Tree"
+msgstr ""
+
+msgid "Tree: expand folders (Ctrl+3) – right/left arrow expands/collapses"
+msgstr ""
+
+msgid "Two columns"
+msgstr ""
+
+msgid "Two columns on/off (Ctrl+#)"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Typing"
+msgstr ""
+
+msgid "Typing filters the list"
+msgstr ""
+
+msgid "Typing in the list"
+msgstr ""
+
+msgid "Typing jumps to the file"
+msgstr ""
+
+msgid "UPPER CASE"
+msgstr ""
+
+msgid "USB sticks, second disks, network drives"
+msgstr ""
+
+msgid "Under each column"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Undo: {what}"
+msgstr ""
+
+msgid "Undone: {what} – {n} problem(s): {list}"
+msgstr ""
+
+msgid "Undone: {what}."
+msgstr ""
+
+msgid "Unpacked"
+msgstr ""
+
+msgid "Up one folder (Alt+↑ or Backspace)"
+msgstr ""
+
+msgid "Upper/lower case"
+msgstr ""
+
+msgid "User name"
+msgstr ""
+
+msgid "Verify copies (checksum)"
+msgstr ""
+
+msgid "Version {version}"
+msgstr ""
+
+msgid "Very large"
+msgstr ""
+
+msgid "Very small"
+msgstr ""
+
+msgid "Videos"
+msgstr ""
+
+msgid "View: list, tree or icons"
+msgstr ""
+
+msgid "View: list, tree or icons – and sorting for the icon view"
+msgstr ""
+
+msgid "Way back"
+msgstr ""
+
+msgid "What opens with one click. Everything else opens with a double click or Enter."
+msgstr ""
+
+msgid "When replacing, the old file goes to the trash instead of being lost. Off: overwrite permanently."
+msgstr ""
+
+msgid "Window"
+msgstr ""
+
+msgid "Window buttons"
+msgstr ""
+
+msgid "Window layout"
+msgstr ""
+
+msgid "Workspace"
+msgstr ""
+
+msgid "Workspace {n}"
+msgstr ""
+
+msgid "Workspace “{name}”"
+msgstr ""
+
+msgid "Workspace “{name}” deleted."
+msgstr ""
+
+msgid "Workspace “{name}” saved"
+msgstr ""
+
+msgid "Workspace: all columns with their tabs – right-click: rename, delete"
+msgstr ""
+
+msgid "Workspaces"
+msgstr ""
+
+msgid "Workspaces and tabs"
+msgstr ""
+
+msgid "Workspaces: saved views of all columns with their tabs"
+msgstr ""
+
+msgid "Write"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Yotun Files as default"
+msgstr ""
+
+msgid "Yotun Files does not print this file type itself – open it in a suitable program."
+msgstr ""
+
+msgid "Yotun Files does not print this file type itself."
+msgstr ""
+
+msgid "Yotun Files is not the default file manager."
+msgstr ""
+
+msgid "Your bookmarked folders (Ctrl+D)."
+msgstr ""
+
+msgid "ZIP"
+msgstr ""
+
+msgid "all committed"
+msgstr ""
+
+msgid "already exists"
+msgstr ""
+
+msgid "always shown"
+msgstr ""
+
+msgid "byte"
+msgstr ""
+
+msgid "bytes"
+msgstr ""
+
+msgid "cancelled"
+msgstr ""
+
+msgid "cannot be read: {error}"
+msgstr ""
+
+msgid "contains: {what}"
+msgstr ""
+
+msgid "copy"
+msgstr ""
+
+msgid "empty name"
+msgstr ""
+
+msgid "ignored (not tracked)"
+msgstr ""
+
+msgid "invalid name"
+msgstr ""
+
+msgid "left"
+msgstr ""
+
+msgid "lower case"
+msgstr ""
+
+msgid "modified {date}"
+msgstr ""
+
+msgid "modified, not committed yet"
+msgstr ""
+
+msgid "move"
+msgstr ""
+
+msgid "new (not committed yet)"
+msgstr ""
+
+msgid "no folder"
+msgstr ""
+
+msgid "not a known archive"
+msgstr ""
+
+msgid "not available on Windows"
+msgstr ""
+
+msgid "nothing selected"
+msgstr ""
+
+msgid "only the beginning (256 kB)"
+msgstr ""
+
+msgid "or a custom command, e.g. gimp"
+msgstr ""
+
+msgid "original location unknown"
+msgstr ""
+
+msgid "read and write"
+msgstr ""
+
+msgid "read only"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "same folder"
+msgstr ""
+
+msgid "same name twice"
+msgstr ""
+
+msgid "smb://, sftp://, ftp://, dav:// (Ctrl+K)"
+msgstr ""
+
+msgid "smb://, sftp://, ftp://, dav:// (Ctrl+K) – the server is added to this list"
+msgstr ""
+
+msgid "special file (pipe, socket or device) – not copied"
+msgstr ""
+
+msgid "staged for the next commit"
+msgstr ""
+
+msgid "swap"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "{action} on {date}\nTarget: {target}\nSources:\n"
+msgstr ""
+
+msgid "{count} items"
+msgstr ""
+
+msgid "{dir} does not belong to “{name}”."
+msgstr ""
+
+msgid "{dir} is already in “{name}”."
+msgstr ""
+
+msgid "{done} of {total} · {left} left"
+msgstr ""
+
+msgid "{done} of {total} · {left} left · about {time}"
+msgstr ""
+
+msgid "{done} of {total}{speed} · {current}"
+msgstr ""
+
+msgid "{files} files, {folders} folders"
+msgstr ""
+
+msgid "{folder} does not belong to “{collection}”."
+msgstr ""
+
+msgid "{folder} now belongs to “{collection}”."
+msgstr ""
+
+msgid "{folder} removed from “{collection}” – the folder itself remains."
+msgstr ""
+
+msgid "{h} h {m} min"
+msgstr ""
+
+msgid "{key} {label} – first column"
+msgstr ""
+
+msgid "{key} {label} – second column"
+msgstr ""
+
+msgid "{key} {label} – third column"
+msgstr ""
+
+msgid "{name} (link)"
+msgstr ""
+
+msgid "{n} changes"
+msgstr ""
+
+msgid "{n} changes · {p} problems"
+msgstr ""
+
+msgid "{n} conflicted"
+msgstr ""
+
+msgid "{n} error(s) (these files were not transferred, everything else was):"
+msgstr ""
+
+msgid "{n} error(s)."
+msgstr ""
+
+msgid "{n} error(s): {list}"
+msgstr ""
+
+msgid "{n} files"
+msgstr ""
+
+msgid "{n} folders"
+msgstr ""
+
+msgid "{n} item(s) added to “{name}”."
+msgstr ""
+
+msgid "{n} item(s) changed – Ctrl+Z undoes all of it."
+msgstr ""
+
+msgid "{n} item(s) copied."
+msgstr ""
+
+msgid "{n} item(s) cut."
+msgstr ""
+
+msgid "{n} item(s) match “{pattern}”."
+msgstr ""
+
+msgid "{n} item(s) moved to the trash."
+msgstr ""
+
+msgid "{n} item(s) not deleted."
+msgstr ""
+
+msgid "{n} item(s) restored."
+msgstr ""
+
+msgid "{n} item(s) will be deleted permanently. This cannot be undone."
+msgstr ""
+
+msgid "{n} item(s) – target folder:"
+msgstr ""
+
+msgid "{n} items"
+msgstr ""
+
+msgid "{n} items in {dir}"
+msgstr ""
+
+msgid "{n} link(s) created in {dir}."
+msgstr ""
+
+msgid "{n} min"
+msgstr ""
+
+msgid "{n} modified"
+msgstr ""
+
+msgid "{n} new"
+msgstr ""
+
+msgid "{n} restored, {errors} error(s): {list}"
+msgstr ""
+
+msgid "{n} s"
+msgstr ""
+
+msgid "{n} skipped."
+msgstr ""
+
+msgid "{n} staged"
+msgstr ""
+
+msgid "{path} (main folder)"
+msgstr ""
+
+msgid "{path} is now a favorite."
+msgstr ""
+
+msgid "{path} now belongs to “{name}”."
+msgstr ""
+
+msgid "{path} · Main folder: new items from the combined view land here"
+msgstr ""
+
+msgid "{path}: no longer in the trash"
+msgstr ""
+
+msgid "{path}: something is already at the old place"
+msgstr ""
+
+msgid "{path}: the target lies inside this folder itself"
+msgstr ""
+
+msgid "{program} not available: {error}"
+msgstr ""
+
+msgid "{selected} of {count} selected · {size}"
+msgstr ""
+
+msgid "{share} on {server}"
+msgstr ""
+
+msgid "{size} ({bytes} bytes)"
+msgstr ""
+
+msgid "{speed}/s · {rest} left"
+msgstr ""
+
+msgid "{uri} · click to connect"
+msgstr ""
+
+msgid "{uri} · connected"
+msgstr ""
+
+msgid "{width} × {height} pixels"
+msgstr ""
+
+msgid "“As system” follows your theme (design scheme only)."
+msgstr ""
+
+msgid "“{name}”"
+msgstr ""
+
+msgid "“{name}” already exists here – it is selected."
+msgstr ""
+
+msgid "“{name}” already exists here."
+msgstr ""
+
+msgid "“{name}” already exists in “{folder}”."
+msgstr ""
+
+msgid "“{name}” can be removed now."
+msgstr ""
+
+msgid "“{name}” disconnected."
+msgstr ""
+
+msgid "“{name}” removed from favorites."
+msgstr ""
+
+msgid "“{name}” was kept: the existing file is not older."
+msgstr ""
+
+msgid "“{path}” exists again"
+msgstr ""
+
+msgid "… and {n} more"
+msgstr ""
+
+msgid "✓ included"
+msgstr ""
+
+msgid "✓ included – click removes"
+msgstr ""
+

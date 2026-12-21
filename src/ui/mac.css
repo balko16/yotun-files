@@ -1,0 +1,158 @@
+/* Mac look: shapes from Yotun Files, colours still from the system theme.
+   Can be switched off via menu → "Mac look". Own changes: ~/.config/yotun-files/style.css */
+
+window.explorer headerbar {
+  min-height: 40px;
+  padding: 0 8px;
+  box-shadow: none;
+}
+
+/* Traffic-light buttons (Settings → Appearance → "Shape of the window buttons": traffic light).
+   Size as the desktop theme gives it (e.g. Colloid-based themes: 16 px circles), not the Mac's 12 px */
+window.explorer.ampel windowcontrols > button {
+  min-width: 16px;
+  min-height: 16px;
+  padding: 0;
+  margin: 0 4px;
+  border-radius: 9999px;
+  border: none;
+  background-image: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+window.explorer.ampel windowcontrols > button > image {
+  opacity: 0;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  -gtk-icon-size: 10px;
+  background: none;
+  box-shadow: none;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+window.explorer.ampel windowcontrols:hover > button > image {
+  opacity: 1;
+}
+
+window.explorer.ampel windowcontrols > button.close { background-color: #ff5f57; }
+window.explorer.ampel windowcontrols > button.minimize { background-color: #febc2e; }
+window.explorer.ampel windowcontrols > button.maximize { background-color: #28c840; }
+
+/* window in the background: grey circles with a ring, clearly visible (were too faint) */
+window.explorer.ampel:backdrop windowcontrols > button,
+window.explorer.ampel:backdrop windowcontrols > button.close,
+window.explorer.ampel:backdrop windowcontrols > button.minimize,
+window.explorer.ampel:backdrop windowcontrols > button.maximize {
+  background-color: alpha(@theme_fg_color, 0.22);
+  box-shadow: inset 0 0 0 1px alpha(@theme_fg_color, 0.25);
+}
+
+/* Soft buttons and fields */
+window.explorer button,
+window.explorer entry,
+window.explorer dropdown > button {
+  border-radius: 6px;
+}
+
+/* …but the column heads of the file list stay square: they form one continuous bar */
+window.explorer columnview > header > button {
+  border-radius: 0;
+}
+
+/* Sidebar as in the Finder: slightly set off, rounded rows */
+window.explorer .seitenleiste,
+window.explorer .seitenleiste > viewport,
+window.explorer .seitenleiste > viewport > list {
+  background-color: shade(@theme_base_color, 0.945);
+}
+
+window.explorer .seitenleiste row {
+  border-radius: 6px;
+  margin: 0 8px;
+  padding: 3px 8px;
+  min-height: 0;
+}
+
+/* Section headings clearly set apart */
+window.explorer .seitenleiste row.abschnittskopf {
+  margin: 16px 8px 0 8px;
+}
+
+window.explorer .seitenleiste list > row.abschnittskopf:first-child {
+  margin-top: 4px;
+}
+
+/* List: subtle stripes, rounded selection */
+window.explorer .haelfte columnview.liste > listview > row:nth-child(even) {
+  background-color: alpha(@theme_fg_color, 0.025);
+}
+
+window.explorer .haelfte columnview.liste > listview > row:selected {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+  border-radius: 5px;
+}
+
+window.explorer .haelfte columnview.liste > listview > row:selected .dim-label {
+  color: @theme_selected_fg_color;
+}
+
+window.explorer .haelfte gridview > child {
+  border-radius: 8px;
+  padding: 6px;
+}
+
+/* Selection in the column that is not in use right now: grey instead of accent (as in the Finder) */
+window.explorer .haelfte:not(.aktiv) columnview.liste > listview > row:selected,
+window.explorer .haelfte:not(.aktiv) gridview > child:selected {
+  background-color: alpha(@theme_fg_color, 0.14);
+  color: @theme_fg_color;
+}
+
+window.explorer .haelfte:not(.aktiv) columnview.liste > listview > row:selected .dim-label {
+  color: alpha(@theme_fg_color, 0.6);
+}
+
+/* Plain window buttons (Settings → Appearance → "Shape of the window buttons": plain): only the
+   symbols – □ × in the text colour, no coloured circles, as in the terminal and other system programs.
+   Some themes (e.g. Colloid-based ones) paint coloured circles on the symbol itself – that is switched off here. */
+window.explorer:not(.ampel) windowcontrols > button,
+window.explorer:not(.ampel) windowcontrols > button:backdrop {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  border: none;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  margin: 0 2px;
+  border-radius: 9999px;
+}
+
+window.explorer:not(.ampel) windowcontrols > button:hover {
+  background-color: alpha(@theme_fg_color, 0.10);
+}
+
+window.explorer:not(.ampel) windowcontrols > button:active {
+  background-color: alpha(@theme_fg_color, 0.18);
+}
+
+window.explorer:not(.ampel) windowcontrols > button > image,
+window.explorer:not(.ampel) windowcontrols > button:hover > image,
+window.explorer:not(.ampel) windowcontrols > button:backdrop > image {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: alpha(@theme_fg_color, 0.8);
+  -gtk-icon-size: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+window.explorer:not(.ampel):backdrop windowcontrols > button > image {
+  color: alpha(@theme_fg_color, 0.45);
+}

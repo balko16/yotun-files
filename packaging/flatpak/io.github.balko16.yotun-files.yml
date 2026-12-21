@@ -1,0 +1,44 @@
+# Flatpak build recipe – built by packaging/flatpak.sh into dist/yotun-files-<version>.flatpak
+app-id: io.github.balko16.yotun-files
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: yotun-files
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  # a file manager needs the whole file system and the network drives (GVfs)
+  - --filesystem=host
+  - --filesystem=xdg-run/gvfs
+  - --filesystem=xdg-run/gvfsd
+  - --talk-name=org.gtk.vfs.*
+  # system programs (git, pdftoppm, ffprobe, unzip …) are started on the host: flatpak-spawn --host
+  - --talk-name=org.freedesktop.Flatpak
+modules:
+  - name: yotun-files
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      # local bundle: the crates are fetched while building (a Flathub build would vendor them)
+      build-args:
+        - --share=network
+      env:
+        CARGO_HOME: /run/build/yotun-files/cargo-home
+    build-commands:
+      - cargo build --release --locked
+      - install -Dm755 target/release/yotun-files /app/bin/yotun-files
+      - install -Dm644 packaging/io.github.balko16.yotun-files.desktop /app/share/applications/io.github.balko16.yotun-files.desktop
+      - install -Dm644 packaging/io.github.balko16.yotun-files.metainfo.xml /app/share/metainfo/io.github.balko16.yotun-files.metainfo.xml
+      - mkdir -p /app/share/icons && cp -r data/icons/hicolor /app/share/icons/
+    sources:
+      - type: dir
+        path: ../..
+        skip:
+          - target
+          - dist
+          - reel
+          - .git

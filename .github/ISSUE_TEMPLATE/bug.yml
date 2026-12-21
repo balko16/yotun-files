@@ -1,0 +1,33 @@
+name: Report a problem
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Filled in when you come from Settings → About Yotun Files.
+  - type: input
+    id: install
+    attributes:
+      label: How is it installed?
+      description: AppImage, Flatpak or built from source – filled in when you come from Settings → About Yotun Files.
+  - type: input
+    id: system
+    attributes:
+      label: Distribution and desktop
+      placeholder: e.g. Ubuntu 24.04, GNOME 46, X11

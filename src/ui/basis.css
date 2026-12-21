@@ -1,0 +1,1408 @@
+/* Always active: layout and usage cues. Colours come from the system theme. */
+
+/* Uniform design: the columns are built flush into the window, no
+   cards on top. Three surfaces: bars (tabs, tools, status, function keys) light grey,
+   lists white, fine lines in between. Colours come from the system theme. */
+
+.haelfte {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  background-color: @theme_base_color;
+}
+
+/* Edge lines only along the white list area (from below the tabs down to the status line), not
+   through the tab bar and the function keys: the dividers themselves stay without a line. Every
+   column has the sidebar or another column on its left; next to the bar it also gets a right line. */
+notebook.reiter .haelfte {
+  border-left: 1px solid alpha(@theme_fg_color, 0.08);
+  border-right: none;
+}
+
+notebook.reiter.rand-rechts .haelfte {
+  border-left: 1px solid alpha(@theme_fg_color, 0.08);
+  border-right: 1px solid alpha(@theme_fg_color, 0.08);
+}
+
+.haelfte .werkzeuge {
+  padding: 4px 6px;
+  /* a little smaller than the list: path, filter and buttons above it */
+  font-size: 0.92em;
+  background-color: shade(@theme_base_color, 0.965);
+  border-bottom: 1px solid alpha(@theme_fg_color, 0.07);
+}
+
+/* Which column is in use right now – the target of F5/F6 is always the other one.
+   Clearly visible: accent line at the top, path bar in the accent colour. */
+.haelfte.aktiv .werkzeuge {
+  background-color: mix(shade(@theme_base_color, 0.965), @theme_selected_bg_color, 0.08);
+}
+
+/* Colour hierarchy (design review 20.12.2026): the selected file is the only large dark element.
+   Address field of the column in use: light field with a fine frame; of the other columns: muted.
+   Built on the theme colours, so it holds for every theme and for the design scheme as well. */
+.haelfte.aktiv entry.pfad,
+.haelfte.aktiv .pfadknoepfe {
+  background-color: @theme_base_color;
+  color: @theme_fg_color;
+  box-shadow: inset 0 0 0 1px alpha(@theme_fg_color, 0.2);
+}
+
+.haelfte:not(.aktiv) entry.pfad,
+.haelfte:not(.aktiv) .pfadknoepfe {
+  background-color: alpha(@theme_fg_color, 0.05);
+  color: alpha(@theme_fg_color, 0.62);
+}
+
+/* Tight rows (as compact as in Nautilus/Nemo). */
+.haelfte columnview.liste > listview > row {
+  min-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.haelfte columnview.liste > listview > row > cell {
+  padding: 2px 8px;
+}
+
+.haelfte .status {
+  padding: 3px 10px;
+  font-size: 0.85em;
+  background-color: shade(@theme_base_color, 0.965);
+  border-top: 1px solid alpha(@theme_fg_color, 0.07);
+}
+
+.haelfte:not(.aktiv) .status {
+  opacity: 0.7;
+}
+
+.versteckt {
+  opacity: 0.5;
+}
+
+/* Links in italics, like aliases in the Finder */
+.verknuepfung label {
+  font-style: italic;
+}
+
+.seitenleiste .ueberschrift {
+  font-size: 0.78em;
+  font-weight: bold;
+  opacity: 0.55;
+  margin: 10px 4px 2px 4px;
+}
+
+.seitenleiste .hinweis {
+  font-size: 0.85em;
+  opacity: 0.45;
+  margin: 0 4px;
+}
+
+.funktionsleiste {
+  padding: 6px 10px;
+  background-color: shade(@theme_base_color, 0.965);
+  border-top: 1px solid alpha(@theme_fg_color, 0.07);
+}
+
+/* Function keys flat and quiet: no border, no surface, only tinted on hover */
+.funktionsleiste .tasten button {
+  padding: 6px 10px;
+  min-height: 0;
+  border: none;
+  background-image: none;
+  background-color: transparent;
+  box-shadow: none;
+  color: alpha(@theme_fg_color, 0.85);
+  font-weight: normal;
+  border-radius: 10px;
+}
+
+.funktionsleiste .tasten button:hover {
+  background-color: alpha(@theme_fg_color, 0.07);
+  color: @theme_fg_color;
+}
+
+.funktionsleiste .tasten button:active {
+  background-color: alpha(@theme_fg_color, 0.12);
+}
+
+.funktionsleiste .tasten button image {
+  opacity: 0.75;
+}
+
+/* the F key as a small badge */
+.funktionsleiste .taste {
+  font-size: 0.8em;
+  font-weight: bold;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background-color: alpha(@theme_fg_color, 0.07);
+  color: alpha(@theme_fg_color, 0.65);
+}
+
+.funktionsleiste .meldung {
+  margin-left: 8px;
+  opacity: 0.75;
+}
+
+/* Preview column per column */
+.vorschauspalte {
+  border-left: 1px solid alpha(@theme_fg_color, 0.07);
+  padding: 10px;
+}
+
+.vorschau .titel {
+  font-weight: bold;
+}
+
+.vorschau .angaben {
+  font-size: 0.85em;
+}
+
+/* Quick look (Space) */
+.schnellansicht {
+  /* opaque: glass themes have a translucent background */
+  background-color: #f6f6f7;
+  color: #1d1d1f;
+  border-radius: 14px;
+  border: 1px solid alpha(@theme_fg_color, 0.15);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  padding: 8px 18px 18px 18px;
+}
+
+.schnellansicht .vorschau .titel {
+  font-size: 1.15em;
+}
+
+/* Collections in the sidebar */
+/* beneath the name: how many folders and files, smaller and muted */
+.seitenleiste row.sammlung label.anzahl {
+  font-size: 0.8em;
+  opacity: 0.55;
+}
+
+.seitenleiste row.neu {
+  opacity: 0.6;
+}
+
+/* Conflict dialog */
+.konflikt .titel {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.konflikt .karte {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid alpha(@theme_fg_color, 0.12);
+}
+
+.konflikt .karte .ueberschrift {
+  font-size: 0.8em;
+  font-weight: bold;
+  opacity: 0.55;
+}
+
+/* Dialogs opaque: glass themes would otherwise let the background shine through */
+window.konflikt,
+window.eingabe,
+window.lizenz,
+window.stapel,
+window.info {
+  background-color: #f6f6f7;
+  color: #1d1d1f;
+}
+
+/* Tabs per column (only visible from two tabs on). The active tab has the colour of the
+   toolbar below it and flows into it; the others sit back. */
+.reiter > header {
+  background-color: shade(@theme_base_color, 0.90);
+  border: none;
+  box-shadow: inset 0 -1px alpha(@theme_fg_color, 0.07);
+  margin: 0;
+  /* no gap on the left: the first tab starts flush with the list's left edge, as part of it */
+  padding: 4px 6px 0 0;
+}
+
+.reiter > header > tabs {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+/* the first tab (GTK puts the hidden scroll arrow in front of it) */
+.reiter > header > tabs > tab:first-child,
+.reiter > header > tabs > arrow + tab {
+  margin-left: 0;
+}
+
+.reiter > header tab {
+  color: alpha(@theme_fg_color, 0.65);
+  padding: 0;            /* the tab head carries the surface, so that colour and gradient fill it completely */
+  margin: 0 1px;
+  min-height: 0;
+  border: none;
+  border-radius: 8px 8px 0 0;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+}
+
+/* Tabs per column compact: room for the workspaces above */
+.reiter > header tab .reiterkopf {
+  padding: 3px 10px;
+  font-size: 0.92em;
+  border-radius: 8px 8px 0 0;
+}
+
+.reiter > header tab:hover .reiterkopf {
+  background-color: alpha(@theme_fg_color, 0.04);
+}
+
+/* active tab: subtle gradient over the whole surface, no line */
+.reiter > header tab:checked {
+  color: @theme_fg_color;
+  font-weight: normal;
+}
+
+.reiter > header tab:checked .reiterkopf {
+  background-color: shade(@theme_base_color, 0.965);
+  background-image: linear-gradient(to bottom, alpha(@theme_fg_color, 0.07), alpha(@theme_fg_color, 0.0));
+}
+
+/* in the column in use, with the accent colour */
+.reiter.aktiv > header tab:checked .reiterkopf {
+  background-image: linear-gradient(to bottom, alpha(@theme_selected_bg_color, 0.22), alpha(@theme_selected_bg_color, 0.04));
+}
+
+button.reiter-schliessen {
+  min-width: 16px;
+  min-height: 16px;
+  padding: 0;
+  opacity: 0.5;
+}
+
+/* Tab colours (right-click on the tab): dot in the tab, stripe on top, tint */
+.farbpunkt {
+  min-width: 10px;
+  min-height: 10px;
+  border-radius: 9999px;
+}
+
+/* Tab colours: not selected flatly tinted, selected as a gradient over the whole surface;
+   above the column a soft gradient instead of a line (visible even without a tab bar). */
+.reiter > header tab .reiterkopf.farbe-rot { background-color: alpha(#e5484d, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-orange { background-color: alpha(#f5a623, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-gelb { background-color: alpha(#f2c94c, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-gruen { background-color: alpha(#30a46c, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-blau { background-color: alpha(#0a84ff, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-lila { background-color: alpha(#8e4ec6, 0.16); background-image: none; }
+.reiter > header tab .reiterkopf.farbe-grau { background-color: alpha(#8e8e93, 0.16); background-image: none; }
+.reiter > header tab:checked .reiterkopf.farbe-rot { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#e5484d, 0.40), alpha(#e5484d, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-orange { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#f5a623, 0.40), alpha(#f5a623, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-gelb { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#f2c94c, 0.40), alpha(#f2c94c, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-gruen { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#30a46c, 0.40), alpha(#30a46c, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-blau { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#0a84ff, 0.40), alpha(#0a84ff, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-lila { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#8e4ec6, 0.40), alpha(#8e4ec6, 0.08)); }
+.reiter > header tab:checked .reiterkopf.farbe-grau { background-color: shade(@theme_base_color, 0.965); background-image: linear-gradient(to bottom, alpha(#8e8e93, 0.40), alpha(#8e8e93, 0.08)); }
+.haelfte.farbe-rot .werkzeuge { background-image: linear-gradient(to bottom, alpha(#e5484d, 0.12), alpha(#e5484d, 0.0)); }
+.haelfte.farbe-orange .werkzeuge { background-image: linear-gradient(to bottom, alpha(#f5a623, 0.12), alpha(#f5a623, 0.0)); }
+.haelfte.farbe-gelb .werkzeuge { background-image: linear-gradient(to bottom, alpha(#f2c94c, 0.12), alpha(#f2c94c, 0.0)); }
+.haelfte.farbe-gruen .werkzeuge { background-image: linear-gradient(to bottom, alpha(#30a46c, 0.12), alpha(#30a46c, 0.0)); }
+.haelfte.farbe-blau .werkzeuge { background-image: linear-gradient(to bottom, alpha(#0a84ff, 0.12), alpha(#0a84ff, 0.0)); }
+.haelfte.farbe-lila .werkzeuge { background-image: linear-gradient(to bottom, alpha(#8e4ec6, 0.12), alpha(#8e4ec6, 0.0)); }
+.haelfte.farbe-grau .werkzeuge { background-image: linear-gradient(to bottom, alpha(#8e8e93, 0.12), alpha(#8e8e93, 0.0)); }
+
+.farbpunkt.farbe-rot    { background-color: #e5484d; }
+.farbpunkt.farbe-orange { background-color: #f5a623; }
+.farbpunkt.farbe-gelb   { background-color: #f2c94c; }
+.farbpunkt.farbe-gruen  { background-color: #30a46c; }
+.farbpunkt.farbe-blau   { background-color: #0a84ff; }
+.farbpunkt.farbe-lila   { background-color: #8e4ec6; }
+.farbpunkt.farbe-grau   { background-color: #8e8e93; }
+.farbpunkt.farbe-keine  { border: 1px solid alpha(@theme_fg_color, 0.4); }
+
+.farbwahl button {
+  min-width: 22px;
+  min-height: 22px;
+  padding: 3px;
+  border-radius: 9999px;
+}
+
+/* unselected tabs sit back, even with a colour */
+.reiter > header tab:not(:checked) .reiterkopf {
+  opacity: 0.6;
+}
+
+/* Uniform background: content opaque instead of glass – otherwise the desktop and dark lines
+   shine through the gaps. The header bar stays as in the theme. */
+paned.inhalt {
+  background-color: shade(@theme_base_color, 0.965);
+}
+
+paned.inhalt > separator {
+  background-color: shade(@theme_base_color, 0.945);
+  background-image: none;
+  min-width: 1px;
+  box-shadow: none;
+}
+
+/* Sidebar in the same tone as the bars, calm rows, current place marked */
+.seitenleiste,
+.seitenleiste > viewport,
+.seitenleiste > viewport > list {
+  background-color: shade(@theme_base_color, 0.945);
+}
+
+.seitenleiste row {
+  color: alpha(@theme_fg_color, 0.85);
+}
+
+.seitenleiste row:hover {
+  background-color: alpha(@theme_fg_color, 0.05);
+}
+
+.seitenleiste row.aktuell {
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+  color: @theme_fg_color;
+  font-weight: bold;
+}
+
+.seitenleiste row image {
+  opacity: 0.7;
+}
+
+/* Context menu */
+.dateimenue .pfadangabe,
+window.info .pfadangabe {
+  font-size: 0.85em;
+  color: alpha(@theme_fg_color, 0.65);
+}
+
+.dateimenue button {
+  padding: 4px 10px;
+  min-height: 0;
+}
+
+.dateimenue button label {
+  font-weight: normal;
+}
+
+.dateimenue .kuerzel {
+  color: alpha(@theme_fg_color, 0.45);
+  font-size: 0.85em;
+}
+
+.dateimenue .abschnitt {
+  font-size: 0.78em;
+  font-weight: bold;
+  color: alpha(@theme_fg_color, 0.5);
+  margin: 4px 10px 0 10px;
+}
+
+/* Clickable path bar */
+.pfadknoepfe {
+  border-radius: 6px;
+  background-color: alpha(@theme_fg_color, 0.05);
+  min-height: 30px;
+}
+
+.pfadknoepfe button.pfadknopf {
+  padding: 2px 6px;
+  min-height: 0;
+  color: inherit;
+  font-weight: normal;
+}
+
+.pfadknoepfe button.pfadknopf.aktuell {
+  font-weight: normal;
+}
+
+.pfadknoepfe .pfadtrenner {
+  opacity: 0.5;
+  margin: 0 1px;
+}
+
+.pfadknoepfe button.pfadfrei {
+  min-width: 40px;
+  background: none;
+  box-shadow: none;
+}
+
+.haelfte.aktiv .pfadknoepfe button.pfadknopf:hover {
+  background-color: alpha(@theme_fg_color, 0.08);
+}
+
+.seitenleiste button.auswerfen {
+  min-width: 20px;
+  min-height: 20px;
+  padding: 0;
+  opacity: 0.6;
+}
+
+/* Git markers after the name */
+.gitzeichen {
+  font-weight: bold;
+  font-size: 0.85em;
+  margin-left: 2px;
+}
+.gitzeichen.git-geaendert   { color: #e08a00; }
+.gitzeichen.git-neu         { color: #2e9e5b; }
+.gitzeichen.git-vorgemerkt  { color: #2f7ae5; }
+.gitzeichen.git-konflikt    { color: #e5484d; }
+
+/* Places | Folders switch above the sidebar */
+.seitenleiste .leistenwahl {
+  margin: 8px 10px 4px 10px;
+}
+
+.seitenleiste .leistenwahl button {
+  padding: 2px 8px;
+  min-height: 0;
+  font-weight: normal;
+}
+
+.seitenleiste listview.ordnerbaum,
+.seitenleiste listview.ordnerbaum > row {
+  background-color: transparent;
+}
+
+.seitenleiste listview.ordnerbaum > row:selected {
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+  color: @theme_fg_color;
+  font-weight: bold;
+}
+
+/* Context menu: header with the path subtly highlighted, submenus, highlights */
+.dateimenue .menukopf {
+  background-color: alpha(@theme_fg_color, 0.05);
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin: 2px 2px 4px 2px;
+}
+
+.dateimenue button.neu label {
+  color: @theme_selected_bg_color;
+  font-weight: bold;
+}
+
+.dateimenue button.enthalten label {
+  color: alpha(@theme_fg_color, 0.45);
+}
+
+.dateimenue button.enthalten .kuerzel {
+  color: #2e9e5b;
+}
+
+.dateimenue button.gefahr label {
+  color: #c0392b;
+}
+
+/* Gear at the bottom left */
+.seitenleiste button.zahnrad {
+  margin: 6px 8px 8px 8px;
+  padding: 4px 8px;
+  border-top: 1px solid alpha(@theme_fg_color, 0.07);
+  border-radius: 6px;
+  font-weight: normal;
+}
+
+.seitenleiste button.zahnrad label {
+  color: alpha(@theme_fg_color, 0.75);
+}
+
+/* Row height of the list (Settings → Appearance) */
+window.zeilen-normal .haelfte columnview.liste > listview > row > cell { padding-top: 4px; padding-bottom: 4px; }
+window.zeilen-luftig .haelfte columnview.liste > listview > row > cell { padding-top: 7px; padding-bottom: 7px; }
+
+/* Settings window */
+window.einstellungen {
+  background-color: #f6f6f7;
+  color: #1d1d1f;
+}
+
+window.einstellungen .bereiche {
+  background-color: #ececee;
+  border-right: 1px solid alpha(#000, 0.07);
+}
+
+window.einstellungen .seite {
+  padding: 18px 24px;
+}
+
+window.einstellungen .seitentitel {
+  font-size: 1.3em;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+window.einstellungen .gruppe {
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid alpha(#000, 0.07);
+  padding: 4px 0;
+}
+
+window.einstellungen .gruppe > row,
+window.einstellungen .gruppe > .zeile {
+  padding: 8px 14px;
+}
+
+window.einstellungen .erklaerung {
+  color: alpha(#1d1d1f, 0.6);
+  font-size: 0.88em;
+}
+
+window.einstellungen .gruppentitel {
+  font-weight: bold;
+  color: alpha(#1d1d1f, 0.55);
+  font-size: 0.85em;
+  margin: 14px 4px 4px 4px;
+}
+
+/* Sidebar sections: heading with an arrow to expand/collapse */
+window.explorer .seitenleiste row.abschnittskopf {
+  margin-top: 16px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  min-height: 0;
+}
+
+.seitenleiste row.abschnittskopf .ueberschrift {
+  margin: 0;
+}
+
+.seitenleiste row.abschnittskopf .klappe {
+  opacity: 0;
+  -gtk-icon-size: 12px;
+}
+
+.seitenleiste row.abschnittskopf:hover .klappe {
+  opacity: 0.6;
+}
+
+.seitenleiste row.abschnittskopf.zu .klappe {
+  opacity: 0.6;
+}
+
+/* Middle bar on the wide divider (design proposal).
+   Clearly smaller than the list entries (requested: at least 25 % smaller): buttons 20 px
+   instead of 32, icons 12 px, the bar 30 px wide instead of 46. */
+paned.teilung > separator {
+  min-width: 30px;
+  background-color: shade(@theme_bg_color, 0.98);
+  background-image: none;
+  box-shadow: none;
+}
+
+.mittelleiste {
+  padding: 3px 0;
+}
+
+window.explorer .mittelleiste button,
+.mittelleiste button {
+  min-width: 20px;
+  min-height: 20px;
+  padding: 0;
+  margin: 0;
+  border-radius: 6px;
+  background-image: none;
+  box-shadow: none;
+}
+
+.mittelleiste button image {
+  -gtk-icon-size: 14px;
+}
+
+.mittelleiste button.pfeil label {
+  font-size: 1.15em;
+  font-weight: bold;
+  min-height: 0;
+  padding: 0;
+}
+
+/* copy with direction: copy symbol above a small arrow */
+.mittelleiste button.kopierpfeil {
+  padding: 2px 0;
+}
+
+.mittelleiste button.kopierpfeil image {
+  -gtk-icon-size: 12px;
+}
+
+.mittelleiste button.kopierpfeil label.richtung {
+  font-size: 0.95em;
+  font-weight: bold;
+  min-height: 0;
+  margin-top: -2px;
+}
+
+
+.mittelleiste button:disabled {
+  opacity: 0.35;
+}
+
+.mittelleiste .abstand {
+  min-height: 5px;
+}
+
+/* Star in the address bar */
+button.stern.favorit image,
+window.explorer .haelfte .werkzeuge button.stern.favorit image {
+  color: #f2b01e;
+}
+
+/* Sidebar header: Places | Folders and one/two columns */
+.seitenleiste .leistenkopf {
+  margin: 8px 10px 4px 10px;
+}
+
+.seitenleiste .leistenkopf .leistenwahl {
+  margin: 0;
+}
+
+.seitenleiste .leistenkopf > button,
+.seitenleiste .leistenkopf > togglebutton {
+  padding: 2px 6px;
+  min-height: 0;
+}
+
+/* first section directly below "Places | Folders" needs no extra spacing */
+window.explorer .seitenleiste list > row.abschnittskopf:first-child {
+  margin-top: 4px;
+}
+
+/* Size slider in the status bar: narrow and calm */
+.haelfte .status scale.groesse {
+  padding: 0 4px;
+  margin: 0;
+  min-height: 0;
+}
+
+.haelfte .status scale.groesse trough {
+  min-height: 3px;
+}
+
+.haelfte .status scale.groesse slider {
+  min-width: 12px;
+  min-height: 12px;
+  margin: -5px;
+}
+
+.haelfte .status image {
+  -gtk-icon-size: 12px;
+}
+
+/* Context menu in the colour of the lists (not grey); it stands out by its edge and shadow */
+window.explorer popover.dateimenue > contents {
+  background-color: @theme_base_color;
+  border: 1px solid alpha(@theme_fg_color, 0.2);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 2px 6px rgba(0, 0, 0, 0.18);
+  padding: 5px;
+}
+
+window.explorer popover.dateimenue .menukopf {
+  background-color: alpha(@theme_selected_bg_color, 0.14);
+}
+
+window.explorer popover.dateimenue button:hover {
+  background-color: alpha(@theme_selected_bg_color, 0.18);
+}
+
+/* Toolbar at the top of the menu */
+.dateimenue .symbolleiste {
+  margin: 0 2px 4px 2px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid alpha(@theme_fg_color, 0.12);
+}
+
+.dateimenue .symbolleiste button {
+  padding: 7px 6px;
+  border-radius: 8px;
+}
+
+.dateimenue .symbolleiste button image {
+  -gtk-icon-size: 18px;
+  color: alpha(@theme_fg_color, 0.9);
+}
+
+.dateimenue .symbolleiste button.gefahr image {
+  color: #c0392b;
+}
+
+.dateimenue .symbolleiste button.favorit image {
+  color: #f2b01e;
+}
+
+/* Selection without cross-fading and without a "ripple": some themes play a bright circle
+   animation (ripple) on every click on a row and fades colours softly. When clicking quickly you
+   then saw a bright instead of the dark selection. */
+window.explorer .haelfte columnview > listview > row,
+window.explorer .haelfte columnview > listview > row:active,
+window.explorer .haelfte columnview > listview > row > cell,
+window.explorer .haelfte gridview > child,
+window.explorer .haelfte gridview > child:active {
+  transition: none;
+  animation: none;
+  background-image: none;
+}
+
+/* "+" next to the tabs */
+.reiter > header button.reiter-neu {
+  min-width: 26px;
+  min-height: 24px;
+  padding: 0;
+  margin: 2px 6px 4px 4px;
+  border-radius: 8px;
+}
+
+/* Menus "⋮" and View: rows with icon, text and shortcut */
+.menuspalte {
+  padding: 4px;
+}
+
+.menuspalte button {
+  padding: 5px 10px;
+  min-height: 0;
+  font-weight: normal;
+}
+
+.menuspalte button:checked {
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+}
+
+.menuspalte .kuerzel {
+  margin-left: 18px;
+  font-size: 0.85em;
+  color: alpha(@theme_fg_color, 0.5);
+}
+
+.menuspalte separator {
+  margin: 4px 6px;
+}
+
+
+/* "⋮" in the address bar */
+.adresszeile menubutton .punkte {
+  font-size: 1.25em;
+  font-weight: bold;
+  margin: 0 2px;
+}
+
+/* Workspaces: own row above all columns, to the right of the sidebar */
+box.bereichszeile {
+  padding: 5px 8px 4px 8px;
+  background-color: shade(@theme_bg_color, 0.97);
+  border-bottom: 1px solid alpha(@theme_fg_color, 0.08);
+}
+
+.arbeitsbereiche button.bereich {
+  color: inherit;
+  padding: 2px 14px;
+  min-height: 0;
+  border-radius: 9999px;
+  font-weight: normal;
+  background-image: none;
+  box-shadow: inset 0 0 0 1px alpha(currentColor, 0.18);
+}
+
+.arbeitsbereiche button.bereich:not(:checked) {
+  background-color: transparent;
+}
+
+.arbeitsbereiche button.bereich:not(:checked):hover {
+  background-color: alpha(currentColor, 0.07);
+}
+
+.arbeitsbereiche button.bereich label,
+.arbeitsbereiche button.bereich-neu image {
+  color: inherit;
+}
+
+/* active workspace: filled pill in the accent colour – clearly different from the tabs below,
+   which are tab-shaped with a line on top */
+.arbeitsbereiche button.bereich:checked {
+  font-weight: bold;
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+  box-shadow: none;
+}
+
+/* the symbol in front of the workspaces: as strong as the “+” next to them (at 60 % it vanished
+   on the grey title bar of the grey scheme) */
+.arbeitsbereiche .bereichssymbol {
+  opacity: 0.9;
+  margin: 0 2px 0 4px;
+}
+
+.arbeitsbereiche button.bereich-neu {
+  min-width: 26px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 8px;
+}
+
+.arbeitsbereiche button.bereich-neu {
+  color: inherit;
+  opacity: 0.8;
+}
+
+/* Equal-width digits: date and time line up neatly (design proposal) */
+.haelfte columnview.liste > listview > row > cell label {
+  font-feature-settings: "tnum";
+}
+
+/* Function keys per column: a bit tighter, so that six buttons fit into half the width */
+.funktionsleiste.haelftentasten {
+  padding: 5px 6px;
+}
+
+.funktionsleiste.haelftentasten .tasten {
+  min-width: 0;
+  border-spacing: 4px;
+}
+
+.funktionsleiste.haelftentasten .tasten button {
+  padding: 4px 3px;
+  min-width: 0;
+  font-size: 0.88em;
+}
+
+.funktionsleiste.haelftentasten .taste {
+  padding: 0 4px;
+}
+
+.seite-rechts .haelftentasten,
+.funktionsleiste.haelftentasten {
+  border-top: 1px solid alpha(@theme_fg_color, 0.07);
+}
+
+/* Column icon (one/two columns, third column): small frames in the text colour */
+.spaltensymbol .spalte {
+  min-width: 4px;
+  min-height: 11px;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+
+.mittelleiste button.dritte-spalte .spaltensymbol .spalte {
+  min-width: 3px;
+  min-height: 9px;
+  border-width: 1px;
+}
+
+/* "+" / "−" on the column icon: what a click does */
+.spaltensymbol .zeichen {
+  font-weight: bold;
+  font-size: 0.9em;
+  margin-left: 2px;
+  min-height: 0;
+  padding: 0;
+}
+
+.mittelleiste button.dritte-spalte .spaltensymbol .zeichen {
+  font-size: 0.75em;
+  margin-left: 1px;
+}
+
+/* open (two or three columns): button backed in the accent colour */
+togglebutton:checked .spaltensymbol,
+button:checked .spaltensymbol {
+  color: @theme_selected_bg_color;
+}
+
+.mittelleiste button.dritte-spalte {
+  min-width: 26px;
+}
+
+/* Column button at the top left with ▾ for direct choice */
+.seitenleiste .spaltenwahl > button,
+.seitenleiste .spaltenwahl > menubutton > button {
+  padding: 2px 6px;
+  min-height: 0;
+}
+
+.seitenleiste .spaltenwahl > menubutton > button {
+  padding: 2px 2px;
+  min-width: 0;
+}
+
+.menuspalte button.gewaehlt {
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+  font-weight: bold;
+}
+
+window.explorer button.stern.favorit label,
+window.explorer .haelfte .werkzeuge button.stern.favorit label {
+  color: #f2b01e;
+  font-size: 1.25em;
+  min-height: 0;
+  padding: 0;
+}
+
+/* Bottom of the sidebar: settings on the left, places | folder tree switch on the right */
+.seitenleiste .leistenfuss {
+  margin: 4px 8px 8px 8px;
+  padding-top: 4px;
+  border-top: 1px solid alpha(@theme_fg_color, 0.07);
+}
+
+.seitenleiste .leistenfuss button.zahnrad {
+  margin: 0;
+  border-top: none;
+}
+
+.seitenleiste .leistenfuss .leistenwahl button {
+  padding: 3px 7px;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Column choice ▯ │ ▯▯ │ ▯▯▯ at the right end of the workspace row */
+.spaltenwahl button {
+  padding: 2px 5px;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* small heading inside the view menu ("Sort by") */
+.menuspalte .abschnitt {
+  font-size: 0.78em;
+  font-weight: bold;
+  opacity: 0.55;
+  margin: 4px 10px 2px 10px;
+}
+
+/* Address field: path, filter (right after the last folder), funnel and star in one field */
+.adressfeld {
+  min-height: 26px;
+  border-radius: 8px;
+  padding: 0 2px 0 0;
+}
+
+.adressfeld entry.pfad {
+  background-color: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+.adressfeld .filtertrenner {
+  opacity: 0.5;
+  margin: 0 3px 0 1px;
+}
+
+.adressfeld searchentry {
+  min-height: 0;
+  margin: 3px 2px;
+  border-radius: 6px;
+  border: none;
+  box-shadow: none;
+  background-color: mix(@theme_base_color, @theme_selected_bg_color, 0.07);
+  color: @theme_fg_color;
+}
+
+.adressfeld button.trichter,
+.adressfeld button.stern {
+  min-width: 26px;
+  min-height: 24px;
+  padding: 0;
+  margin: 0 1px;
+  border-radius: 6px;
+}
+
+.adressfeld button.trichter:checked {
+  background-color: mix(@theme_base_color, @theme_selected_bg_color, 0.16);
+  color: @theme_selected_bg_color;
+}
+
+/* Tabs: inactive ones muted on a light grey, the active one white with strong text */
+.reiter > header tab:not(:checked) .reiterkopf {
+  opacity: 1;
+  background-color: alpha(@theme_fg_color, 0.04);
+  color: alpha(@theme_fg_color, 0.55);
+}
+
+.reiter > header tab:checked .reiterkopf {
+  background-color: @theme_base_color;
+  background-image: none;
+  color: @theme_fg_color;
+}
+
+/* Active workspace: light pill with a frame – no longer competing with the selected file */
+.arbeitsbereiche button.bereich:checked {
+  background-color: mix(@theme_base_color, @theme_selected_bg_color, 0.14);
+  color: @theme_fg_color;
+  box-shadow: inset 0 0 0 1px alpha(@theme_fg_color, 0.35);
+}
+
+/* Workspaces in the title bar: a little air to the window edge and the column choice */
+headerbar box.arbeitsbereiche {
+  margin-left: 4px;
+}
+
+headerbar .spaltenwahl {
+  margin-right: 8px;
+}
+
+/* Column choice in the title bar: flat, in the title bar's own text colour – works on light, dark
+   and translucent (glass) title bars alike; the current number gets a soft backdrop */
+headerbar box.spaltenwahl {
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+headerbar box.spaltenwahl > button,
+headerbar box.spaltenwahl.linked > button {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  color: inherit;
+  /* small: GTK's minimum is the content, padding comes on top */
+  min-width: 14px;
+  min-height: 14px;
+  padding: 2px 4px;
+  margin: 0 1px;
+  border-radius: 7px;
+  opacity: 0.75;
+}
+
+headerbar box.spaltenwahl > button:hover {
+  background-color: alpha(currentColor, 0.12);
+  opacity: 1;
+}
+
+headerbar box.spaltenwahl > button:checked {
+  background-color: alpha(currentColor, 0.2);
+  opacity: 1;
+}
+
+headerbar box.spaltenwahl > button .spaltensymbol,
+headerbar box.spaltenwahl > button:checked .spaltensymbol {
+  color: inherit;
+}
+
+/* Places | folder tree at the bottom of the sidebar: not buttons, just the two symbols – the
+   active one dark, the inactive one grey */
+.seitenleiste .leistenfuss .leistenwahl > button,
+.seitenleiste .leistenfuss .leistenwahl.linked > button {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  padding: 3px 4px;
+  min-width: 0;
+  min-height: 0;
+  outline: none;
+}
+
+.seitenleiste .leistenfuss .leistenwahl > button image {
+  color: alpha(@theme_fg_color, 0.35);
+}
+
+.seitenleiste .leistenfuss .leistenwahl > button:hover image {
+  color: alpha(@theme_fg_color, 0.6);
+}
+
+.seitenleiste .leistenfuss .leistenwahl > button:checked image {
+  color: @theme_fg_color;
+}
+
+/* the gear alone, flat */
+.seitenleiste .leistenfuss button.zahnrad {
+  padding: 3px 5px;
+  min-width: 0;
+}
+
+.seitenleiste .leistenfuss button.zahnrad image {
+  color: alpha(@theme_fg_color, 0.7);
+}
+
+
+/* About page in the settings */
+window.einstellungen .ueberkopf {
+  margin: 6px 4px 10px 4px;
+}
+
+window.einstellungen .programmname {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* licence text: on the list colour, in a framed box */
+window.lizenz .lizenztext,
+window.lizenz .lizenztext > text {
+  background-color: @theme_base_color;
+  color: @theme_text_color;
+  font-size: 0.9em;
+}
+
+window.lizenz scrolledwindow {
+  border: 1px solid alpha(@theme_fg_color, 0.12);
+  border-radius: 8px;
+}
+
+/* × in the top right corner of the preview column */
+button.vorschau-zu {
+  margin: 4px;
+  padding: 2px;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 9999px;
+  opacity: 0.6;
+}
+
+button.vorschau-zu:hover {
+  opacity: 1;
+  background-color: alpha(@theme_fg_color, 0.1);
+}
+
+button.vorschau-zu image {
+  -gtk-icon-size: 12px;
+}
+
+/* Multiple actions: building blocks, preview "before → after" */
+window.stapel button.baustein {
+  padding: 2px 8px;
+  min-height: 0;
+  font-family: monospace;
+  font-size: 0.9em;
+}
+
+window.stapel .gruppentitel {
+  font-weight: bold;
+  font-size: 0.9em;
+  opacity: 0.7;
+}
+
+window.stapel .vorschau-rahmen {
+  border: 1px solid alpha(@theme_fg_color, 0.12);
+  border-radius: 8px;
+}
+
+window.stapel .plan-zeile {
+  padding: 3px 10px;
+}
+
+window.stapel label.geaendert {
+  font-weight: bold;
+}
+
+window.stapel label.problem {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* Middle bar: all symbols in the colour of the chosen scheme (its accent), fine lines between the
+   groups; what cannot be used right now stays muted */
+window.explorer .mittelleiste button.gruppe-verschieben label,
+window.explorer .mittelleiste button.gruppe-verschieben image,
+window.explorer .mittelleiste button.gruppe-kopieren label,
+window.explorer .mittelleiste button.gruppe-kopieren image,
+window.explorer .mittelleiste button.gruppe-zip label,
+window.explorer .mittelleiste button.gruppe-zip image,
+window.explorer .mittelleiste button.gruppe-ordner label,
+window.explorer .mittelleiste button.gruppe-ordner image,
+window.explorer .mittelleiste button.gruppe-tauschen image { color: @theme_selected_bg_color; }
+
+.mittelleiste .leistenlinie {
+  margin: 4px 3px;
+  min-height: 1px;
+  background-color: alpha(@theme_fg_color, 0.14);
+}
+
+.mittelleiste .leistentitel {
+  font-size: 0.62em;
+  color: alpha(@theme_fg_color, 0.55);
+  margin: 0 2px 1px 2px;
+}
+
+/* Menus that open from the title bar (e.g. the workspace menu when the workspaces sit there):
+   some themes colour everything in the title bar white – inside the menu that is white on white */
+window.explorer popover.menu label,
+window.explorer popover.menu image,
+window.explorer popover.menu button {
+  color: @theme_fg_color;
+}
+window.explorer popover.menu button.gefahr label {
+  color: #c0392b;
+}
+
+/* Without the bar between the columns (setting “mittelleiste” off): only a fine line, which can
+   still be dragged */
+paned.teilung.ohne-leiste > separator {
+  min-width: 1px;
+  background-color: shade(@theme_bg_color, 0.98);
+  box-shadow: none;
+}
+
+/* Grip pill in the middle of the divider (when the bar between the columns is off) */
+.griff {
+  min-width: 6px;
+  min-height: 44px;
+  border-radius: 3px;
+  background-color: alpha(@theme_fg_color, 0.22);
+}
+.griff:hover {
+  background-color: alpha(@theme_fg_color, 0.4);
+}
+
+/* Confirmation (e.g. move to trash): heading, text, buttons below – in the application's look */
+window.rueckfrage {
+  border-radius: 10px;
+}
+window.rueckfrage .frage-titel {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+/* the main button of a dialog follows the colour scheme (gray: the theme's highlight colour) –
+   also for “Move to trash”, which can be undone */
+window.rueckfrage button.destructive-action,
+window.rueckfrage button.suggested-action {
+  background-color: @theme_selected_bg_color;
+  background-image: none;
+  color: @theme_selected_fg_color;
+  border-color: shade(@theme_selected_bg_color, 0.85);
+}
+window.rueckfrage button.destructive-action:hover,
+window.rueckfrage button.suggested-action:hover {
+  background-color: shade(@theme_selected_bg_color, 0.92);
+}
+window.rueckfrage button.destructive-action label,
+window.rueckfrage button.suggested-action label {
+  color: @theme_selected_fg_color;
+}
+
+/* Tooltips: menus colour their labels, and a tooltip belongs to the menu it appears over – the
+   text took the menu's dark colour on the theme's dark tooltip. Our own readable tooltip. */
+window.explorer tooltip,
+window.explorer tooltip.background,
+tooltip.background {
+  background-color: rgba(30, 30, 32, 0.95);
+  color: #ffffff;
+  border-radius: 6px;
+}
+window.explorer tooltip label,
+window.explorer popover tooltip label,
+window.explorer headerbar popover tooltip label,
+window.explorer popover.menu tooltip label,
+window.explorer popover.dateimenue tooltip label,
+window.explorer popover.menu tooltip image,
+tooltip label {
+  color: #ffffff;
+}
+
+/* Collection combined view: the real folder as a small second line under the name */
+.herkunft {
+  font-size: 0.8em;
+  opacity: 0.55;
+}
+
+/* Filter field: the entry and our × in one framed box; the entry itself has no frame there.
+   The entry's own clear icon is made invisible (1 px, never size 0: GTK cannot draw an icon of
+   size 0 and crashed) – our × empties and closes the field. */
+.filterfeld {
+  border: 1px solid alpha(@theme_fg_color, 0.2);
+  border-radius: 6px;
+  background-color: @theme_base_color;
+}
+.filterfeld:focus-within {
+  border-color: @theme_selected_bg_color;
+}
+.filterfeld > entry,
+.filterfeld > entry:focus,
+.filterfeld > entry:focus-within {
+  border: none;
+  box-shadow: none;
+  outline: none;
+  background: none;
+}
+.filter-zu {
+  min-width: 18px;
+  min-height: 18px;
+  padding: 2px;
+  margin: 0 4px 0 0;
+  border-radius: 9px;
+}
+.filter-zu image {
+  -gtk-icon-size: 12px;
+}
+.filterfeld > entry > image:last-child:not(:first-child) {
+  opacity: 0;
+  -gtk-icon-size: 1px;
+  min-width: 1px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Empty folder (or only hidden files, or nothing matches the filter): a quiet hint in the list */
+.leer-hinweis {
+  font-size: 1.05em;
+  opacity: 0.5;
+}
+
+/* Sidebar: × to delete a collection, only visible while the row is hovered */
+.seitenleiste row button.entfernen {
+  opacity: 0.6;
+  min-width: 20px;
+  min-height: 20px;
+  padding: 0;
+}
+
+.seitenleiste row button.entfernen:hover {
+  opacity: 1;
+}
+
+/* Buttons above each list (back, forward, up, view, “⋮”): smaller than the theme's */
+/* (min sizes in GTK are for the content, the padding comes on top: 18 + 2 × 4 = 26 px) */
+window.explorer .haelfte .adresszeile > button,
+window.explorer .haelfte .adresszeile > menubutton > button {
+  min-height: 18px;
+  min-width: 18px;
+  padding: 3px 4px;
+}
+
+/* the address field sets the height of the row (the buttons stretch to it): a little flatter */
+window.explorer .haelfte .adressfeld entry.pfad {
+  min-height: 22px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* (what held it at 34 px: the free click area behind the path and the filter entry) */
+window.explorer .haelfte .pfadknoepfe button.pfadfrei {
+  min-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+window.explorer .haelfte .adressfeld entry.search {
+  min-height: 20px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Column heads in normal weight (the tabs and the path are not bold either) */
+.haelfte columnview.liste > header > button,
+.haelfte columnview.liste > header > button label {
+  font-weight: normal;
+}
+
+/* the column frames in the column choice: a little smaller */
+.spaltenwahl .spaltensymbol .spalte {
+  min-width: 3px;
+  min-height: 9px;
+}
+
+/* Running copy/move job in the title bar, next to the title: thin bar and a short line */
+.kopfauftrag progressbar trough,
+.kopfauftrag progressbar progress {
+  min-height: 5px;
+  border-radius: 3px;
+}
+
+.kopfauftrag-text {
+  font-size: 0.85em;
+  opacity: 0.85;
+}

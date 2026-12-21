@@ -1,0 +1,19 @@
+[package]
+name = "yotun-files"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.91"
+description = "Yotun Files – file manager for Linux with up to three columns, collections and workspaces"
+license = "GPL-3.0-or-later"
+authors = ["balko16"]
+repository = "https://github.com/balko16/yotun-files"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.9", features = ["v4_12"] }
+async-channel = "2"
+pangocairo = "0.20"
+# EXIF capture date of photos (batch rename and sorting); pure Rust
+kamadak-exif = "0.6"
+
+[profile.release]
+lto = "thin"

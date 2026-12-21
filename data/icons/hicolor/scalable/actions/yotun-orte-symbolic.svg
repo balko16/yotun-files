@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Places: list with bullets; same outer box as yotun-baum-symbolic (x 1–15, y 2–14) -->
+  <g fill="#2e3436">
+    <rect x="1" y="2" width="2.5" height="2.5" rx="0.6"/>
+    <rect x="5.5" y="2.25" width="9.5" height="2" rx="1"/>
+    <rect x="1" y="6.75" width="2.5" height="2.5" rx="0.6"/>
+    <rect x="5.5" y="7" width="9.5" height="2" rx="1"/>
+    <rect x="1" y="11.5" width="2.5" height="2.5" rx="0.6"/>
+    <rect x="5.5" y="11.75" width="9.5" height="2" rx="1"/>
+  </g>
+</svg>

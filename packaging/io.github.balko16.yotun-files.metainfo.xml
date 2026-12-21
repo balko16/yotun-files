@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.balko16.yotun-files</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Yotun Files</name>
+  <summary>File manager with up to three columns, collections and workspaces</summary>
+  <description>
+    <p>Yotun Files shows up to three columns side by side, each with its own tabs, view, sorting and filter.</p>
+    <ul>
+      <li>Move or copy with one click to the neighboring column, or with F5/F6</li>
+      <li>Collections: folders and single files from anywhere, shown together in one view</li>
+      <li>Workspaces: save whole setups and switch with one click</li>
+      <li>Servers: FTP, SFTP, SMB and WebDAV right from the sidebar, SSH hosts already listed</li>
+      <li>Multiple actions: rename many files with a pattern or sort them into folders, with preview and undo</li>
+      <li>Quick look with Space for photos, PDFs, text, video, audio and archive contents</li>
+      <li>Git markers in the list and the branch in the status bar</li>
+      <li>A calm design color scheme with accent colors, or entirely your system theme</li>
+      <li>English and German included; add a translation file without rebuilding</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.balko16.yotun-files.desktop</launchable>
+  <url type="homepage">https://github.com/balko16/yotun-files</url>
+  <url type="bugtracker">https://github.com/balko16/yotun-files/issues</url>
+  <developer id="io.github.balko16">
+    <name>balko16</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-21">
+      <description>
+        <p>First public version.</p>
+      </description>
+    </release>
+  </releases>
+</component>

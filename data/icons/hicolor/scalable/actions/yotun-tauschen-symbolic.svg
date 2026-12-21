@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- swap sides: one horizontal double arrow, tips to the left and to the right -->
+  <path d="M3.4 8 H12.6" fill="none" stroke="#2e3436" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#2e3436">
+    <path d="M0.8 8 L5 4.6 L5 11.4 Z"/>
+    <path d="M15.2 8 L11 4.6 L11 11.4 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,555 @@
+/* Colour scheme "Design" (the design proposal). Only loaded when the scheme
+   is selected; farben.rs puts the colours @ex_… in front (light or dark, with accent colour).
+   Bright, calm surfaces, fine lines, selection softly in the accent colour. */
+
+/* ---- Basic shapes: buttons and fields in our own colours (readable in the dark too) ---- */
+/* Window buttons (.close/.minimize/.maximize) excluded: otherwise the base tone covers the traffic light */
+window.explorer button:not(.flat):not(.close):not(.minimize):not(.maximize),
+window.explorer dropdown > button,
+window.explorer menubutton > button {
+  background-color: mix(@ex_liste, @ex_text, 0.06);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  color: @ex_text;
+}
+
+window.explorer button:not(.flat):not(.close):not(.minimize):not(.maximize):hover,
+window.explorer dropdown > button:hover,
+window.explorer menubutton > button:hover {
+  background-color: mix(@ex_liste, @ex_text, 0.11);
+}
+
+window.explorer button:checked,
+window.explorer togglebutton:checked {
+  background-color: mix(@ex_liste, @ex_akzent, 0.22);
+  color: @ex_text;
+}
+
+window.explorer button.flat,
+window.explorer button label,
+window.explorer dropdown label,
+window.explorer button image {
+  color: @ex_text;
+}
+
+window.explorer entry,
+window.explorer searchentry,
+window.explorer entry > text,
+window.explorer searchentry > text {
+  color: @ex_text;
+  caret-color: @ex_text;
+}
+
+window.explorer entry,
+window.explorer searchentry {
+  background-color: mix(@ex_liste, @ex_text, 0.045);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+}
+
+window.explorer label {
+  color: inherit;
+}
+
+/* ---- Window and header bar: opaque, no glass ---- */
+window.explorer,
+window.explorer paned.inhalt {
+  background-color: @ex_fenster;
+  color: @ex_text;
+}
+
+window.explorer headerbar {
+  background-color: @ex_fenster;
+  background-image: none;
+  color: @ex_text;
+  border: none;
+  box-shadow: none;
+  min-height: 44px;
+}
+
+window.explorer headerbar windowcontrols button:not(.close):not(.minimize):not(.maximize) image,
+window.explorer headerbar windowcontrols button image {
+  color: @ex_text;
+}
+
+window.konflikt,
+window.eingabe,
+window.lizenz,
+window.stapel,
+window.info,
+window.einstellungen {
+  background-color: @ex_fenster;
+  color: @ex_text;
+}
+
+window.einstellungen .gruppe { background-color: @ex_liste; border-color: @ex_linie; }
+window.einstellungen .bereiche { background-color: mix(@ex_fenster, @ex_text, 0.03); border-color: @ex_linie; }
+window.einstellungen .erklaerung,
+window.einstellungen .gruppentitel { color: alpha(@ex_text, 0.6); }
+
+/* ---- Sidebar ---- */
+.seitenleiste,
+.seitenleiste > viewport,
+.seitenleiste > viewport > list,
+window.explorer .seitenleiste,
+window.explorer .seitenleiste > viewport,
+window.explorer .seitenleiste > viewport > list {
+  background-color: @ex_fenster;
+}
+
+window.explorer .seitenleiste row {
+  color: @ex_text;
+  border-radius: 8px;
+}
+
+window.explorer .seitenleiste row image {
+  opacity: 0.85;
+}
+
+window.explorer .seitenleiste row:hover {
+  background-color: alpha(@ex_text, 0.05);
+}
+
+window.explorer .seitenleiste row.aktuell,
+window.explorer .seitenleiste listview.ordnerbaum > row:selected {
+  background-color: @ex_markierung;
+  color: @ex_text;
+}
+
+window.explorer .seitenleiste .ueberschrift {
+  opacity: 0.5;
+}
+
+window.explorer paned.inhalt > separator {
+  background-color: @ex_fenster;
+}
+
+/* edge lines only along the white list area (see basis.css) */
+window.explorer notebook.reiter .haelfte {
+  border-left: 1px solid @ex_linie;
+  border-right: none;
+}
+window.explorer notebook.reiter.rand-rechts .haelfte {
+  border-left: 1px solid @ex_linie;
+  border-right: 1px solid @ex_linie;
+}
+
+/* ---- Columns: tabs on top grey, bars and list white ---- */
+window.explorer .haelfte {
+  background-color: @ex_liste;
+}
+
+window.explorer .reiter > header {
+  background-color: @ex_fenster;
+  box-shadow: inset 0 -1px @ex_linie;
+}
+
+window.explorer .reiter > header tab .reiterkopf {
+  border-radius: 9px 9px 0 0;
+}
+
+window.explorer .reiter > header tab:checked .reiterkopf {
+  background-color: @ex_liste;
+  background-image: none;
+  box-shadow: inset 0 2px alpha(@ex_text, 0.18), inset 1px 0 @ex_linie, inset -1px 0 @ex_linie;
+}
+
+/* active tab of the column in use: line in the accent colour on top */
+window.explorer .reiter.aktiv > header tab:checked .reiterkopf {
+  background-image: none;
+  box-shadow: inset 0 2px @ex_akzent, inset 1px 0 @ex_linie, inset -1px 0 @ex_linie;
+}
+
+window.explorer .haelfte .werkzeuge,
+window.explorer .haelfte.aktiv .werkzeuge {
+  background-color: @ex_liste;
+  border-bottom: 1px solid @ex_linie;
+}
+
+/* Path as a calm grey field – the column in use only slightly tinted, no longer fully coloured */
+window.explorer .haelfte entry.pfad,
+window.explorer .haelfte .pfadknoepfe {
+  background-color: mix(@ex_liste, @ex_text, 0.045);
+  color: alpha(@ex_text, 0.62);
+  font-weight: normal;
+  opacity: 1;
+  box-shadow: none;
+}
+
+/* column in use: light field, framed in the accent colour (works for every accent and dark mode) */
+window.explorer .haelfte.aktiv entry.pfad,
+window.explorer .haelfte.aktiv .pfadknoepfe {
+  background-color: @ex_liste;
+  color: @ex_text;
+  box-shadow: inset 0 0 0 1px alpha(@ex_akzent, 0.55);
+}
+
+window.explorer .haelfte .adressfeld entry.pfad {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+window.explorer .haelfte .adressfeld searchentry {
+  background-color: mix(@ex_liste, @ex_akzent, 0.08);
+  color: @ex_text;
+}
+
+window.explorer .haelfte .adressfeld button.trichter:checked {
+  background-color: mix(@ex_liste, @ex_akzent, 0.2);
+  color: @ex_akzent;
+}
+
+window.explorer .haelfte .adressfeld button.trichter:checked image {
+  color: @ex_akzent;
+}
+
+/* tabs: inactive muted, active on the list colour */
+window.explorer .reiter > header tab:not(:checked) .reiterkopf {
+  background-color: alpha(@ex_text, 0.04);
+  color: alpha(@ex_text, 0.55);
+}
+
+window.explorer .haelfte.aktiv .pfadknoepfe button.pfadknopf:hover {
+  background-color: alpha(@ex_akzent, 0.14);
+}
+
+window.explorer .haelfte .pfadknoepfe button.pfadknopf.aktuell {
+  font-weight: normal;
+}
+
+window.explorer .haelfte entry,
+window.explorer .haelfte searchentry,
+window.explorer .haelfte dropdown > button,
+window.explorer .haelfte button {
+  border-radius: 8px;
+}
+
+window.explorer .haelfte searchentry {
+  background-color: mix(@ex_liste, @ex_text, 0.045);
+  border: none;
+  box-shadow: none;
+}
+
+window.explorer .haelfte .werkzeuge button,
+window.explorer .haelfte .werkzeuge dropdown > button,
+window.explorer .haelfte .werkzeuge menubutton > button {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  color: @ex_text;
+}
+
+window.explorer .haelfte .werkzeuge button:hover,
+window.explorer .haelfte .werkzeuge dropdown > button:hover,
+window.explorer .haelfte .werkzeuge menubutton > button:hover {
+  background-color: alpha(@ex_text, 0.07);
+}
+
+window.explorer .haelfte .werkzeuge button:checked,
+window.explorer .haelfte .werkzeuge menubutton > button:checked {
+  background-color: alpha(@ex_text, 0.10);
+}
+
+window.explorer .haelfte .werkzeuge dropdown > button {
+  background-color: mix(@ex_liste, @ex_text, 0.045);
+  font-weight: normal;
+}
+
+/* ---- List ---- */
+window.explorer .haelfte columnview.liste,
+window.explorer .haelfte columnview.liste > listview,
+window.explorer .haelfte gridview {
+  background-color: @ex_liste;
+  color: @ex_text;
+}
+
+window.explorer .haelfte columnview.liste > header > button label {
+  color: @ex_text;
+}
+
+/* Column heads: one continuous bar with fine dividers that show where to drag (the rounded
+   buttons looked like pills). The :not() list outweighs the general button rule at the top. */
+window.explorer .haelfte columnview.liste > header > button:not(.flat):not(.close):not(.minimize):not(.maximize) {
+  background-color: mix(@ex_liste, @ex_text, 0.035);
+  background-image: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: inset -1px 0 alpha(@ex_text, 0.13), inset 0 -1px @ex_linie;
+  font-weight: normal;
+  color: @ex_text;
+}
+
+window.explorer .haelfte columnview.liste > header > button:not(.flat):not(.close):not(.minimize):not(.maximize):hover {
+  background-color: mix(@ex_liste, @ex_text, 0.07);
+}
+
+window.explorer .haelfte columnview.liste > listview > row:nth-child(even) {
+  background-color: transparent;
+}
+
+window.explorer .haelfte columnview.liste > listview > row {
+  border-radius: 7px;
+  margin: 0 6px;
+}
+
+window.explorer .haelfte columnview.liste > listview > row:hover {
+  background-color: alpha(@ex_text, 0.035);
+}
+
+window.explorer .haelfte columnview.liste > listview > row:selected,
+window.explorer .haelfte gridview > child:selected {
+  background-color: @ex_markierung;
+  color: @ex_text;
+}
+
+window.explorer .haelfte columnview.liste > listview > row:selected .dim-label {
+  color: alpha(@ex_text, 0.7);
+}
+
+window.explorer .haelfte:not(.aktiv) columnview.liste > listview > row:selected,
+window.explorer .haelfte:not(.aktiv) gridview > child:selected {
+  background-color: alpha(@ex_text, 0.08);
+  color: @ex_text;
+}
+
+window.explorer .haelfte gridview > child {
+  border-radius: 10px;
+}
+
+window.explorer .haelfte .status {
+  background-color: @ex_liste;
+  border-top: 1px solid @ex_linie;
+}
+
+window.explorer .vorschauspalte {
+  border-left: 1px solid @ex_linie;
+}
+
+/* ---- Separation between the columns (middle bar) ---- */
+window.explorer paned.teilung > separator {
+  background-color: @ex_fenster;
+  box-shadow: none;
+}
+
+window.explorer .mittelleiste button {
+  background-color: @ex_liste;
+  border: 1px solid @ex_linie;
+  color: @ex_text;
+}
+
+window.explorer .mittelleiste button:hover {
+  background-color: mix(@ex_liste, @ex_akzent, 0.12);
+}
+
+/* ---- Function keys: equal-width buttons, F key as a small key ---- */
+window.explorer .funktionsleiste {
+  background-color: @ex_fenster;
+  border-top: 1px solid @ex_linie;
+}
+
+window.explorer .funktionsleiste .tasten button {
+  background-color: mix(@ex_fenster, @ex_liste, 0.6);
+  border: 1px solid @ex_linie;
+  color: @ex_text;
+}
+
+window.explorer .funktionsleiste .tasten button:hover {
+  background-color: @ex_liste;
+  border-color: alpha(@ex_akzent, 0.5);
+}
+
+window.explorer .funktionsleiste .taste {
+  background-color: @ex_liste;
+  border: 1px solid alpha(@ex_text, 0.14);
+  color: @ex_text;
+}
+
+/* ---- Workspaces above the columns ---- */
+window.explorer box.bereichszeile {
+  background-color: @ex_fenster;
+  border-bottom: 1px solid @ex_linie;
+}
+
+/* (selectors deliberately specific: they must beat the general button rule at the top) */
+window.explorer box.arbeitsbereiche button.bereich:not(.flat):not(.close):not(.minimize) {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px alpha(@ex_text, 0.16);
+  color: @ex_text;
+}
+
+window.explorer box.arbeitsbereiche button.bereich:not(.flat):not(.close):not(.minimize):hover {
+  background-color: alpha(@ex_text, 0.06);
+}
+
+/* active workspace: light accent pill with an accent frame – the selected file stays the strongest element */
+window.explorer box.arbeitsbereiche button.bereich:checked:not(.flat):not(.close):not(.minimize) {
+  background-color: mix(@ex_liste, @ex_akzent, 0.16);
+  color: @ex_text;
+  box-shadow: inset 0 0 0 1px alpha(@ex_akzent, 0.6);
+}
+
+window.explorer box.arbeitsbereiche button.bereich:checked label {
+  color: @ex_text;
+}
+
+/* ---- Menus ---- */
+window.explorer popover.dateimenue > contents {
+  background-color: @ex_liste;
+}
+
+window.explorer popover.dateimenue button:hover {
+  background-color: alpha(@ex_akzent, 0.16);
+}
+
+window.explorer popover.dateimenue .menukopf {
+  background-color: alpha(@ex_akzent, 0.12);
+}
+
+window.explorer popover > contents {
+  background-color: @ex_liste;
+  color: @ex_text;
+}
+
+/* Star in the address bar: gold when the folder is among the favorites.
+   Must be here – otherwise the base rule above colours all button icons in the text colour. */
+window.explorer .haelfte .werkzeuge button.stern.favorit image,
+window.explorer button.stern.favorit image {
+  color: #f2b01e;
+}
+
+window.explorer button.stern.favorit label,
+window.explorer .haelfte .werkzeuge button.stern.favorit label {
+  color: #f2b01e;
+  font-size: 1.25em;
+  min-height: 0;
+  padding: 0;
+}
+
+/* column choice in the title bar (beats the general button rule above) */
+window.explorer headerbar box.spaltenwahl > button:not(.flat):not(.close):not(.minimize):not(.maximize) {
+  background-color: transparent;
+  box-shadow: none;
+  color: @ex_text;
+}
+
+window.explorer headerbar box.spaltenwahl > button:not(.flat):not(.close):not(.minimize):not(.maximize):hover {
+  background-color: alpha(@ex_text, 0.08);
+}
+
+window.explorer headerbar box.spaltenwahl > button:checked:not(.flat):not(.close):not(.minimize):not(.maximize) {
+  background-color: mix(@ex_fenster, @ex_akzent, 0.2);
+  color: @ex_text;
+}
+
+window.explorer headerbar box.spaltenwahl > button:checked .spaltensymbol {
+  color: @ex_akzent;
+}
+
+/* sidebar foot: places | tree as coloured symbols only, gear alone (beat the general button rule) */
+window.explorer .seitenleiste .leistenfuss .leistenwahl > button:not(.flat):not(.close):not(.minimize):not(.maximize),
+window.explorer .seitenleiste .leistenfuss .leistenwahl > button:checked:not(.flat):not(.close):not(.minimize):not(.maximize) {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+window.explorer .seitenleiste .leistenfuss .leistenwahl > button image {
+  color: alpha(@ex_text, 0.35);
+}
+
+window.explorer .seitenleiste .leistenfuss .leistenwahl > button:checked image {
+  color: @ex_text;
+}
+
+
+window.lizenz .lizenztext,
+window.lizenz .lizenztext > text {
+  background-color: @ex_liste;
+  color: @ex_text;
+}
+
+/* Middle bar: all symbols in the accent colour of the chosen design (wins over the general button
+   colour above) */
+window.explorer .mittelleiste button.gruppe-verschieben label,
+window.explorer .mittelleiste button.gruppe-verschieben image,
+window.explorer .mittelleiste button.gruppe-kopieren label,
+window.explorer .mittelleiste button.gruppe-kopieren image,
+window.explorer .mittelleiste button.gruppe-zip label,
+window.explorer .mittelleiste button.gruppe-zip image,
+window.explorer .mittelleiste button.gruppe-ordner label,
+window.explorer .mittelleiste button.gruppe-ordner image,
+window.explorer .mittelleiste button.gruppe-tauschen image { color: @ex_akzent; }
+window.explorer .mittelleiste button:disabled label,
+window.explorer .mittelleiste button:disabled image { color: alpha(@ex_text, 0.35); }
+
+window.explorer popover.menu label,
+window.explorer popover.menu image,
+window.explorer popover.menu button {
+  color: @ex_text;
+}
+window.explorer popover.menu button.gefahr label {
+  color: #c0392b;
+}
+
+window.explorer paned.teilung.ohne-leiste > separator {
+  background-color: @ex_fenster;
+  box-shadow: none;
+}
+
+window.explorer .griff {
+  background-color: alpha(@ex_text, 0.22);
+}
+window.explorer .griff:hover {
+  background-color: @ex_akzent;
+}
+
+/* Confirmation (e.g. move to trash): heading, text, buttons below – in the application's look */
+window.explorer.rueckfrage {
+  border-radius: 10px;
+}
+window.explorer.rueckfrage .frage-titel {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+window.explorer.rueckfrage button.destructive-action:not(.flat):not(.close):not(.minimize):not(.maximize),
+window.explorer.rueckfrage button.suggested-action:not(.flat):not(.close):not(.minimize):not(.maximize) {
+  background-color: @ex_akzent;
+  background-image: none;
+  color: #ffffff;
+  border-color: @ex_akzent;
+}
+window.explorer.rueckfrage button.destructive-action:not(.flat):not(.close):not(.minimize):not(.maximize):hover,
+window.explorer.rueckfrage button.suggested-action:not(.flat):not(.close):not(.minimize):not(.maximize):hover {
+  background-color: shade(@ex_akzent, 0.92);
+}
+window.explorer.rueckfrage button.destructive-action:not(.flat):not(.close):not(.minimize):not(.maximize) label,
+window.explorer.rueckfrage button.suggested-action:not(.flat):not(.close):not(.minimize):not(.maximize) label {
+  color: #ffffff;
+}
+
+/* Tooltips: menus colour their labels, and a tooltip belongs to the menu it appears over – the
+   text took the menu's dark colour on the theme's dark tooltip. Our own readable tooltip. */
+window.explorer tooltip,
+window.explorer tooltip.background,
+tooltip.background {
+  background-color: rgba(30, 30, 32, 0.95);
+  color: #ffffff;
+  border-radius: 6px;
+}
+window.explorer tooltip label,
+window.explorer popover tooltip label,
+window.explorer headerbar popover tooltip label,
+window.explorer popover.menu tooltip label,
+window.explorer popover.dateimenue tooltip label,
+window.explorer popover.menu tooltip image,
+tooltip label {
+  color: #ffffff;
+}
+
+/* symbol in front of the workspaces: in the text colour, like the “+” next to them */
+window.explorer .arbeitsbereiche .bereichssymbol {
+  color: @ex_text;
+  opacity: 0.75;
+}

@@ -1,0 +1,2826 @@
+# German translation of Yotun Files.
+# English is the source language; every msgid is the English text from the code.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+"Language-Name: Deutsch\n"
+
+#: core.po
+msgid "all committed"
+msgstr "alles gesichert"
+
+#: core.po
+msgid "Archive mounted, but without a local path (gvfs-fuse missing?)"
+msgstr "Archiv eingehängt, aber ohne lokalen Pfad (gvfs-fuse fehlt?)"
+
+#: core.po
+msgid "Author"
+msgstr "Autor"
+
+#: core.po
+msgid "Branch {name}"
+msgstr "Zweig {name}"
+
+#: core.po
+msgid "cancelled"
+msgstr "abgebrochen"
+
+#: core.po
+msgid "Checksum mismatch – the copy differs from the original"
+msgstr "Prüfsumme stimmt nicht – die Kopie weicht vom Original ab"
+
+#: core.po
+msgid "Codec"
+msgstr "Codec"
+
+#: core.po
+msgid "Collection “{name}” already exists."
+msgstr "Sammlung „{name}“ gibt es schon."
+
+#: core.po
+msgid "Collection “{name}” does not exist."
+msgstr "Sammlung „{name}“ gibt es nicht."
+
+#: core.po
+msgid "Conflict"
+msgstr "Konflikt"
+
+#: core.po
+msgid "Connected, but without a local path (gvfs-fuse service missing?)"
+msgstr "Verbunden, aber ohne lokalen Pfad (Dienst gvfs-fuse fehlt?)"
+
+#: core.po
+msgid "Connection failed: {error}"
+msgstr "Verbindung fehlgeschlagen: {error}"
+
+#: core.po
+msgid "Created with"
+msgstr "Erstellt mit"
+
+#: core.po
+msgid "Drive not found."
+msgstr "Laufwerk nicht gefunden."
+
+#: core.po
+msgid "Drive {letter}:"
+msgstr "Laufwerk {letter}:"
+
+#: core.po
+msgid "Duration"
+msgstr "Dauer"
+
+#: core.po
+msgid "File System"
+msgstr "Dateisystem"
+
+#: core.po
+msgid "Home"
+msgstr "Persönlicher Ordner"
+
+#: core.po
+msgid "ignored (not tracked)"
+msgstr "ignoriert (wird nicht gesichert)"
+
+#: core.po
+msgid "Links are not copied on Windows yet"
+msgstr "Verknüpfungen werden unter Windows noch nicht kopiert"
+
+#: core.po
+msgid "modified, not committed yet"
+msgstr "geändert, noch nicht gesichert"
+
+#: core.po
+msgid "new (not committed yet)"
+msgstr "neu (noch in keinem Sicherungspunkt)"
+
+#: core.po
+msgid "no folder"
+msgstr "kein Ordner"
+
+#: core.po
+msgid "No still image from the video"
+msgstr "Kein Standbild aus dem Video"
+
+#: core.po
+msgid "No terminal found."
+msgstr "Kein Terminal gefunden."
+
+#: core.po
+msgid "not a known archive"
+msgstr "kein bekanntes Archiv"
+
+#: core.po
+msgid "not available on Windows"
+msgstr "unter Windows nicht verfügbar"
+
+#: core.po
+msgid "nothing selected"
+msgstr "nichts ausgewählt"
+
+#: core.po
+msgid "original location unknown"
+msgstr "ursprünglicher Ort unbekannt"
+
+#: core.po
+msgid "Pages"
+msgstr "Seiten"
+
+#: core.po
+msgid "read and write"
+msgstr "lesen und schreiben"
+
+#: core.po
+msgid "read only"
+msgstr "nur lesen"
+
+#: core.po
+msgid "Resolution"
+msgstr "Auflösung"
+
+#: core.po
+msgid "Square brackets are not allowed in the name."
+msgstr "Eckige Klammern sind im Namen nicht erlaubt."
+
+#: core.po
+msgid "staged for the next commit"
+msgstr "vorgemerkt für den nächsten Sicherungspunkt"
+
+#: core.po
+msgid "The archive cannot be opened: {error}"
+msgstr "Archiv lässt sich nicht öffnen: {error}"
+
+#: core.po
+msgid "The name must not be empty."
+msgstr "Der Name darf nicht leer sein."
+
+#: core.po
+msgid "Title"
+msgstr "Titel"
+
+#: core.po
+msgid "Workspace"
+msgstr "Arbeitsbereich"
+
+#: core.po
+msgid "Workspace {n}"
+msgstr "Arbeitsbereich {n}"
+
+#: core.po
+msgid "{dir} does not belong to “{name}”."
+msgstr "{dir} gehört nicht zu „{name}“."
+
+#: core.po
+msgid "{dir} is already in “{name}”."
+msgstr "{dir} ist schon in „{name}“."
+
+#: core.po
+msgid "{n} conflicted"
+msgstr "{n} Konflikt"
+
+#: core.po
+msgid "{n} modified"
+msgstr "{n} geändert"
+
+#: core.po
+msgid "{n} new"
+msgstr "{n} neu"
+
+#: core.po
+msgid "{n} staged"
+msgstr "{n} vorgemerkt"
+
+#: core.po
+msgid "{path}: the target lies inside this folder itself"
+msgstr "{path}: Ziel liegt in diesem Ordner selbst"
+
+#: core.po
+msgid "{program} not available: {error}"
+msgstr "{program} nicht verfügbar: {error}"
+
+#: core.po
+msgid "{share} on {server}"
+msgstr "{share} auf {server}"
+
+#: de.po
+msgid "1000 (kB, MB, GB)"
+msgstr "1000 (kB, MB, GB)"
+
+#: de.po
+msgid "1024 (KiB, MiB, GiB)"
+msgstr "1024 (KiB, MiB, GiB)"
+
+#: de.po
+msgid "12 hours (2:05 PM)"
+msgstr "12 Stunden (2:05 PM)"
+
+#: de.po
+msgid "24 hours (14:05)"
+msgstr "24 Stunden (14:05)"
+
+#: de.po
+msgid "Apostrophe (1'234'567)"
+msgstr "Hochkomma (1'234'567)"
+
+#: de.po
+msgid "As system"
+msgstr "Wie System"
+
+#: de.po
+msgid "byte"
+msgstr "Byte"
+
+#: de.po
+msgid "bytes"
+msgstr "Byte"
+
+#: de.po
+msgid "Comma (1,2)"
+msgstr "Komma (1,2)"
+
+#: de.po
+msgid "Comma (1,234,567)"
+msgstr "Komma (1,234,567)"
+
+#: de.po
+msgid "Date format"
+msgstr "Datumsformat"
+
+#: de.po
+msgid "Decimal separator"
+msgstr "Dezimaltrennzeichen"
+
+#: de.po
+msgid "For exact byte counts such as 1,234,567."
+msgstr "Für genaue Byte-Angaben wie 1.234.567."
+
+#: de.po
+msgid "For sizes such as 1.2 MB."
+msgstr "Für Größen wie 1,2 MB."
+
+#: de.po
+msgid "Formats"
+msgstr "Formate"
+
+#: de.po
+msgid "Language"
+msgstr "Sprache"
+
+#: de.po
+msgid "Language & Region"
+msgstr "Sprache & Region"
+
+#: de.po
+msgid "Language of menus, buttons and messages. Takes effect at once."
+msgstr "Sprache von Menüs, Knöpfen und Meldungen. Wirkt sofort."
+
+#: de.po
+msgid "None (1234567)"
+msgstr "Keines (1234567)"
+
+#: de.po
+msgid "Point (1.2)"
+msgstr "Punkt (1.2)"
+
+#: de.po
+msgid "Point (1.234.567)"
+msgstr "Punkt (1.234.567)"
+
+#: de.po
+msgid "Size units"
+msgstr "Größeneinheiten"
+
+#: de.po
+msgid "Space (1 234 567)"
+msgstr "Leerzeichen (1 234 567)"
+
+#: de.po
+msgid "Steps of 1000 as on macOS and in most file managers, or steps of 1024 as on Windows."
+msgstr "Schritte von 1000 wie bei macOS und den meisten Dateimanagern oder Schritte von 1024 wie bei Windows."
+
+#: de.po
+msgid "Thousands separator"
+msgstr "Tausendertrennzeichen"
+
+#: de.po
+msgid "Time format"
+msgstr "Uhrzeitformat"
+
+#: pane.po
+msgid "Add to favorites (Ctrl+D)"
+msgstr "Zu den Favoriten (Strg+D)"
+
+#: pane.po
+msgid "Alt+Shift+Enter"
+msgstr "Alt+Umschalt+Eingabe"
+
+#: pane.po
+msgid "Back (Alt+←)"
+msgstr "Zurück (Alt+←)"
+
+#: pane.po
+msgid "Collection without folders – right-click the collection in the sidebar to add one"
+msgstr "Sammlung ohne Ordner – Rechtsklick auf die Sammlung in der Seitenleiste fügt einen hinzu"
+
+#: pane.po
+msgid "Collection “{name}” no longer exists."
+msgstr "Sammlung „{name}“ gibt es nicht mehr."
+
+#: pane.po
+msgid "Collection: "
+msgstr "Sammlung: "
+
+#: pane.po
+msgid "Compute folder sizes"
+msgstr "Ordnergrößen berechnen"
+
+#: pane.po
+msgid "Compute folder sizes (Alt+Shift+Enter)"
+msgstr "Ordnergrößen berechnen (Alt+Umschalt+Eingabe)"
+
+#: pane.po
+msgid "contains: {what}"
+msgstr "enthält: {what}"
+
+#: pane.po
+msgid "Created"
+msgstr "Erstellt"
+
+#: pane.po
+msgid "Ctrl+1"
+msgstr "Strg+1"
+
+#: pane.po
+msgid "Ctrl+2"
+msgstr "Strg+2"
+
+#: pane.po
+msgid "Ctrl+3"
+msgstr "Strg+3"
+
+#: pane.po
+msgid "Ctrl+H"
+msgstr "Strg+H"
+
+#: pane.po
+msgid "Ctrl+I"
+msgstr "Strg+I"
+
+#: pane.po
+msgid "Ctrl+L"
+msgstr "Strg+L"
+
+#: pane.po
+msgid "Ctrl+T"
+msgstr "Strg+T"
+
+#: pane.po
+msgid "Deleted"
+msgstr "Gelöscht"
+
+#: pane.po
+msgid "Dimensions"
+msgstr "Bildmaße"
+
+#: pane.po
+msgid "DIR"
+msgstr "ORD"
+
+#: pane.po
+msgid "Enter path"
+msgstr "Pfad eingeben"
+
+#: pane.po
+msgid "Enter path (Ctrl+L)"
+msgstr "Pfad eingeben (Strg+L)"
+
+#: pane.po
+msgid "Favorite not changed: {error}"
+msgstr "Favorit nicht geändert: {error}"
+
+#: pane.po
+msgid "Filter (Ctrl+F)"
+msgstr "Filtern (Strg+F)"
+
+#: pane.po
+msgid "Filter files (Ctrl+F)"
+msgstr "Dateien filtern (Strg+F)"
+
+#: pane.po
+msgid "Filter – just start typing"
+msgstr "Filtern – einfach lostippen"
+
+#: pane.po
+msgid "Folder not found: {path}"
+msgstr "Ordner nicht gefunden: {path}"
+
+#: pane.po
+msgid "Folder sizes: {done} of {total} computed"
+msgstr "Ordnergrößen: {done} von {total} berechnet"
+
+#: pane.po
+msgid "Forward (Alt+→)"
+msgstr "Vor (Alt+→)"
+
+#: pane.po
+msgid "Hidden files"
+msgstr "Versteckte Dateien"
+
+#: pane.po
+msgid "Icon size (Ctrl+mouse wheel, Ctrl+Plus/Minus, Ctrl+0)"
+msgstr "Symbolgröße (Strg+Mausrad, Strg+Plus/Minus, Strg+0)"
+
+#: pane.po
+msgid "Icon size {px} pixels"
+msgstr "Symbolgröße {px} Pixel"
+
+#: pane.po
+msgid "Icons"
+msgstr "Symbole"
+
+#: pane.po
+msgid "Icons (Ctrl+2)"
+msgstr "Symbole (Strg+2)"
+
+#: pane.po
+msgid "Jumping to “{text}”"
+msgstr "Springe zu „{text}“"
+
+#: pane.po
+msgid "List"
+msgstr "Liste"
+
+#: pane.po
+msgid "List (Ctrl+1)"
+msgstr "Liste (Strg+1)"
+
+#: pane.po
+msgid "Location"
+msgstr "Ort"
+
+#: pane.po
+msgid "Modified"
+msgstr "Geändert"
+
+#: pane.po
+msgid "More columns"
+msgstr "Weitere Spalten"
+
+#: pane.po
+msgid "More commands"
+msgstr "Weitere Befehle"
+
+#: pane.po
+msgid "Name"
+msgstr "Name"
+
+#: pane.po
+msgid "New tab"
+msgstr "Neuer Reiter"
+
+#: pane.po
+msgid "No access: {error}"
+msgstr "Kein Zugriff: {error}"
+
+#: pane.po
+msgid "No name with “{text}”"
+msgstr "Kein Name mit „{text}“"
+
+#: pane.po
+msgid "Opening failed: {error}"
+msgstr "Öffnen fehlgeschlagen: {error}"
+
+#: pane.po
+msgid "Owner"
+msgstr "Besitzer"
+
+#: pane.po
+msgid "Permissions"
+msgstr "Rechte"
+
+#: pane.po
+msgid "Preview column"
+msgstr "Vorschauspalte"
+
+#: pane.po
+msgid "Preview column (Ctrl+I) – quick look with Space"
+msgstr "Vorschauspalte (Strg+I) – Schnellansicht mit der Leertaste"
+
+#: pane.po
+msgid "Remove from favorites"
+msgstr "Aus den Favoriten entfernen"
+
+#: pane.po
+msgid "Restore defaults"
+msgstr "Standard wiederherstellen"
+
+#: pane.po
+msgid "Show columns"
+msgstr "Spalten anzeigen"
+
+#: pane.po
+msgid "Show hidden files (Ctrl+H)"
+msgstr "Versteckte Dateien zeigen (Strg+H)"
+
+#: pane.po
+msgid "Size"
+msgstr "Größe"
+
+#: pane.po
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+#: pane.po
+msgid "Sort descending"
+msgstr "Absteigend sortieren"
+
+#: pane.po
+msgid "Trash"
+msgstr "Papierkorb"
+
+#: pane.po
+msgid "Trash: {error}"
+msgstr "Papierkorb: {error}"
+
+#: pane.po
+msgid "Tree"
+msgstr "Baum"
+
+#: pane.po
+msgid "Tree: expand folders (Ctrl+3) – right/left arrow expands/collapses"
+msgstr "Baum: Ordner aufklappen (Strg+3) – Pfeil rechts/links klappt auf/zu"
+
+#: pane.po
+msgid "View: list, tree or icons"
+msgstr "Ansicht: Liste, Baum oder Symbole"
+
+#: pane.po
+msgid "{count} items"
+msgstr "{count} Objekte"
+
+#: pane.po
+msgid "{selected} of {count} selected · {size}"
+msgstr "{selected} von {count} ausgewählt · {size}"
+
+#: settings_sidebar.po
+msgid "A collection is open in the active column – please open a folder first."
+msgstr "In der aktiven Spalte ist gerade eine Sammlung offen – bitte erst einen Ordner öffnen."
+
+#: settings_sidebar.po
+msgid "Accent color"
+msgstr "Akzentfarbe"
+
+#: settings_sidebar.po
+msgid "Across the whole window"
+msgstr "Über das ganze Fenster"
+
+#: settings_sidebar.po
+msgid "Add current folder"
+msgstr "Aktuellen Ordner hinzufügen"
+
+#: settings_sidebar.po
+msgid "Add folders with Ctrl+D"
+msgstr "Ordner mit Strg+D hinzufügen"
+
+#: settings_sidebar.po
+msgid "Add to collection"
+msgstr "Zur Sammlung hinzufügen"
+
+#: settings_sidebar.po
+msgid "Add to favorites (icon)"
+msgstr "Zu den Favoriten (Symbol)"
+
+#: settings_sidebar.po
+msgid "Appearance"
+msgstr "Darstellung"
+
+#: settings_sidebar.po
+msgid "Applies to all tabs; can still be changed per tab with Ctrl+mouse wheel."
+msgstr "Gilt für alle Reiter; je Reiter weiter mit Strg+Mausrad änderbar."
+
+#: settings_sidebar.po
+#: settings_sidebar.po
+msgid "Ask before moving to trash"
+msgstr "Vor dem Papierkorb fragen"
+
+#: settings_sidebar.po
+msgid "Bar"
+msgstr "Leiste"
+
+#: settings_sidebar.po
+msgid "Behavior"
+msgstr "Bedienung"
+
+#: settings_sidebar.po
+msgid "Blue"
+msgstr "Blau"
+
+#: settings_sidebar.po
+msgid "Button style"
+msgstr "Darstellung der Knöpfe"
+
+#: settings_sidebar.po
+msgid "Calculate folder sizes"
+msgstr "Ordnergrößen berechnen"
+
+#: settings_sidebar.po
+msgid "Click: all files of this collection · Right-click: edit"
+msgstr "Klick: alle Dateien dieser Sammlung · Rechtsklick: bearbeiten"
+
+#: settings_sidebar.po
+msgid "Close tab"
+msgstr "Reiter schließen"
+
+#: settings_sidebar.po
+msgid "Close tab (Ctrl+W)"
+msgstr "Reiter schließen (Strg+W)"
+
+#: settings_sidebar.po
+msgid "Close, minimize, maximize. “As system” follows the setting of your desktop."
+msgstr "Schließen, Minimieren, Maximieren. „Wie System“ folgt der Einstellung deines Desktops."
+
+#: settings_sidebar.po
+msgid "Collapse"
+msgstr "Einklappen"
+
+#: settings_sidebar.po
+msgid "Collection name"
+msgstr "Name der Sammlung"
+
+#: settings_sidebar.po
+msgid "Collection “{name}” created, with {folder}."
+msgstr "Sammlung „{name}“ angelegt, mit {folder}."
+
+#: settings_sidebar.po
+msgid "Collection “{name}” created."
+msgstr "Sammlung „{name}“ angelegt."
+
+#: settings_sidebar.po
+msgid "Collection “{name}” deleted – the folders and files remain untouched."
+msgstr "Sammlung „{name}“ gelöscht – die Ordner und Dateien bleiben unberührt."
+
+#: settings_sidebar.po
+msgid "Collections"
+msgstr "Sammlungen"
+
+#: settings_sidebar.po
+msgid "Color scheme"
+msgstr "Farbschema"
+
+#: settings_sidebar.po
+msgid "Colorful"
+msgstr "Bunt"
+
+#: settings_sidebar.po
+msgid "Colorful: icons of its own as in the design proposal – colored badges for file types, folders with symbols (gear for “config” …). System: the icons of your theme."
+msgstr "Bunt: eigene Symbole wie im Designvorschlag – farbige Marken für Dateiarten, Ordner mit Zeichen (Zahnrad bei „config“ …). System: die Symbole deines Themes."
+
+#: settings_sidebar.po
+msgid "Colors"
+msgstr "Farben"
+
+#: settings_sidebar.po
+msgid "Compact"
+msgstr "Eng"
+
+#: settings_sidebar.po
+msgid "Compress as ZIP"
+msgstr "Als ZIP packen"
+
+#: settings_sidebar.po
+msgid "Connect to server …"
+msgstr "Mit Server verbinden …"
+
+#: settings_sidebar.po
+msgid "Context menu"
+msgstr "Rechtsklick-Menü"
+
+#: settings_sidebar.po
+msgid "Copy (icon)"
+msgstr "Kopieren (Symbol)"
+
+#: settings_sidebar.po
+msgid "Copy path"
+msgstr "Pfad kopieren"
+
+#: settings_sidebar.po
+msgid "Copy to"
+msgstr "Kopieren nach"
+
+#: settings_sidebar.po
+msgid "Copying"
+msgstr "Kopieren"
+
+#: settings_sidebar.po
+msgid "Create link"
+msgstr "Verknüpfung anlegen"
+
+#: settings_sidebar.po
+msgid "Creates a collection and adds the current folder right away"
+msgstr "Legt eine Sammlung an und nimmt den aktuellen Ordner gleich auf"
+
+#: settings_sidebar.po
+msgid "Current default"
+msgstr "Zurzeit Standard"
+
+#: settings_sidebar.po
+msgid "Custom style file"
+msgstr "Eigene Stildatei"
+
+#: settings_sidebar.po
+msgid "Custom styling"
+msgstr "Eigene Gestaltung"
+
+#: settings_sidebar.po
+msgid "Cut (icon)"
+msgstr "Ausschneiden (Symbol)"
+
+#: settings_sidebar.po
+msgid "Dark"
+msgstr "Dunkel"
+
+#: settings_sidebar.po
+msgid "Default file manager"
+msgstr "Standard-Dateimanager"
+
+#: settings_sidebar.po
+msgid "Delete collection"
+msgstr "Sammlung löschen"
+
+#: settings_sidebar.po
+msgid "Design"
+msgstr "Design"
+
+#: settings_sidebar.po
+msgid "Design: calm colors of its own with one accent color, looks the same on every Linux. Gray: all colors from your system theme."
+msgstr "Design: eigene ruhige Farben mit einer Akzentfarbe, sieht auf jedem Linux gleich aus. Grau: alle Farben aus deinem System-Theme."
+
+#: settings_sidebar.po
+msgid "Drives"
+msgstr "Laufwerke"
+
+#: settings_sidebar.po
+msgid "Eject failed: {error}"
+msgstr "Auswerfen fehlgeschlagen: {error}"
+
+#: settings_sidebar.po
+msgid "Eject or disconnect"
+msgstr "Auswerfen bzw. trennen"
+
+#: settings_sidebar.po
+msgid "Every file is read again at the destination and compared with the original. Safer, takes a little longer."
+msgstr "Jede Datei wird am Ziel noch einmal gelesen und mit dem Original verglichen. Sicherer, dauert etwas länger."
+
+#: settings_sidebar.po
+msgid "Expand"
+msgstr "Ausklappen"
+
+#: settings_sidebar.po
+msgid "Yotun Files as default"
+msgstr "Yotun Files als Standard"
+
+#: settings_sidebar.po
+msgid "Extract here"
+msgstr "Hier entpacken"
+
+#: settings_sidebar.po
+msgid "F key and label"
+msgstr "F-Taste und Beschriftung"
+
+#: settings_sidebar.po
+msgid "Favorites"
+msgstr "Favoriten"
+
+#: settings_sidebar.po
+msgid "Features"
+msgstr "Funktionen"
+
+#: settings_sidebar.po
+msgid "Fetches every file over the network for this – better off with a slow connection."
+msgstr "Holt dafür jede Datei über das Netz – bei langsamer Verbindung besser aus."
+
+#: settings_sidebar.po
+msgid "File icons"
+msgstr "Datei-Symbole"
+
+#: settings_sidebar.po
+msgid "Filters the list"
+msgstr "Filtert die Liste"
+
+#: settings_sidebar.po
+msgid "Folder tree (F9)"
+msgstr "Ordnerbaum (F9)"
+
+#: settings_sidebar.po
+msgid "Folders"
+msgstr "Ordner"
+
+#: settings_sidebar.po
+msgid "Font at system size"
+msgstr "Schrift auf Systemgröße"
+
+#: settings_sidebar.po
+msgid "Font grows with the window"
+msgstr "Schrift wächst mit dem Fenster"
+
+#: settings_sidebar.po
+msgid "For everything that cannot be set here. Takes effect after a restart."
+msgstr "Für alles, was hier nicht einstellbar ist. Wirkt nach dem Neustart."
+
+#: settings_sidebar.po
+msgid "For selection, the active tab and highlights (design scheme only)."
+msgstr "Für Markierung, aktiven Reiter und Hervorhebungen (nur im Design-Schema)."
+
+#: settings_sidebar.po
+msgid "Function keys"
+msgstr "Funktionstasten"
+
+#: settings_sidebar.po
+msgid "Git markers"
+msgstr "Git-Zeichen"
+
+#: settings_sidebar.po
+msgid "Gray"
+msgstr "Grau"
+
+#: settings_sidebar.po
+msgid "Gray (system theme)"
+msgstr "Grau (System-Theme)"
+
+#: settings_sidebar.po
+msgid "Green"
+msgstr "Grün"
+
+#: settings_sidebar.po
+msgid "Headings of your own with folders and files, shown together in one combined view. Only a view: nothing is copied or moved, everything stays where it is – but deleting or renaming there changes the real file. Off: they disappear from the sidebar and menu; saved collections are kept."
+msgstr "Eigene Überschriften mit Ordnern und Dateien, zusammen in einer Gesamtansicht. Nur eine Ansicht: Nichts wird kopiert oder verschoben, alles bleibt, wo es ist – Löschen oder Umbenennen dort ändert aber die echte Datei. Aus: verschwinden aus Seitenleiste und Menü; gespeicherte Sammlungen bleiben erhalten."
+
+#: settings_sidebar.po
+msgid "Home folder, Documents, Downloads …"
+msgstr "Persönlicher Ordner, Dokumente, Downloads …"
+
+#: settings_sidebar.po
+msgid "Huge"
+msgstr "Riesig"
+
+#: settings_sidebar.po
+msgid "Icon and F key"
+msgstr "Symbol und F-Taste"
+
+#: settings_sidebar.po
+msgid "Icon size"
+msgstr "Symbolgröße"
+
+#: settings_sidebar.po
+msgid "Icon, F key and label"
+msgstr "Symbol, F-Taste und Beschriftung"
+
+#: settings_sidebar.po
+msgid "If you make the window larger, the font gets larger, and vice versa (80–170 %). The starting point is the window width when switched on."
+msgstr "Ziehst du das Fenster größer, wird die Schrift größer, und umgekehrt (80–170 %). Ausgangspunkt ist die Fensterbreite beim Einschalten."
+
+#: settings_sidebar.po
+msgid "Items in the trash can be restored; the question is only an extra safety net."
+msgstr "Der Papierkorb lässt sich wiederherstellen; die Rückfrage ist also nur ein zusätzliches Netz."
+
+#: settings_sidebar.po
+msgid "Jump goes to the matching file, filter hides everything else (filter otherwise with Ctrl+F)."
+msgstr "Springen führt zur passenden Datei, Filtern blendet alles andere aus (Filter sonst mit Strg+F)."
+
+#: settings_sidebar.po
+msgid "Jumps to the file"
+msgstr "Springt zur Datei"
+
+#: settings_sidebar.po
+msgid "Keyboard shortcuts"
+msgstr "Tastenkürzel"
+
+#: settings_sidebar.po
+msgid "Large"
+msgstr "Groß"
+
+#: settings_sidebar.po
+msgid "Left (like Mac)"
+msgstr "Links (wie Mac)"
+
+#: settings_sidebar.po
+msgid "Light"
+msgstr "Hell"
+
+#: settings_sidebar.po
+msgid "Light or dark"
+msgstr "Hell oder dunkel"
+
+#: settings_sidebar.po
+msgid "Mac look"
+msgstr "Mac-Optik"
+
+#: settings_sidebar.po
+msgid "Medium"
+msgstr "Mittel"
+
+#: settings_sidebar.po
+msgid "Move to"
+msgstr "Verschieben nach"
+
+#: settings_sidebar.po
+msgid "Move to trash (icon)"
+msgstr "In den Papierkorb (Symbol)"
+
+#: settings_sidebar.po
+msgid "New collection"
+msgstr "Neue Sammlung"
+
+#: settings_sidebar.po
+msgid "New collection …"
+msgstr "Neue Sammlung …"
+
+#: settings_sidebar.po
+msgid "New folder"
+msgstr "Neuer Ordner"
+
+#: settings_sidebar.po
+msgid "New items in “{collection}” now land in {folder}."
+msgstr "Neues in „{collection}“ landet jetzt in {folder}."
+
+#: settings_sidebar.po
+msgid "New name"
+msgstr "Neuer Name"
+
+#: settings_sidebar.po
+msgid "New tab (Ctrl+T)"
+msgstr "Neuer Reiter (Strg+T)"
+
+#: settings_sidebar.po
+msgid "No color"
+msgstr "Keine Farbe"
+
+#: settings_sidebar.po
+msgid "Normal"
+msgstr "Normal"
+
+#: settings_sidebar.po
+msgid "Not saved: {error}"
+msgstr "Nicht gespeichert: {error}"
+
+#: settings_sidebar.po
+msgid "Number of “Recently visited”"
+msgstr "Anzahl „Zuletzt besucht“"
+
+#: settings_sidebar.po
+msgid "One bar at the bottom across the whole window (acts on the column you are working in) or a separate one under each column (acts on that column)."
+msgstr "Eine Leiste unten über das ganze Fenster (wirkt auf die Spalte, in der du arbeitest) oder unter jeder Spalte eine eigene (wirkt auf diese Spalte)."
+
+#: settings_sidebar.po
+msgid "Open"
+msgstr "Öffnen"
+
+#: settings_sidebar.po
+msgid "Open archive as folder"
+msgstr "Archiv als Ordner öffnen"
+
+#: settings_sidebar.po
+msgid "Open in new tab"
+msgstr "In neuem Reiter öffnen"
+
+#: settings_sidebar.po
+msgid "Open style file"
+msgstr "Stildatei öffnen"
+
+#: settings_sidebar.po
+msgid "Open terminal here"
+msgstr "Terminal hier öffnen"
+
+#: settings_sidebar.po
+msgid "Open with"
+msgstr "Öffnen mit"
+
+#: settings_sidebar.po
+msgid "Orange"
+msgstr "Orange"
+
+#: settings_sidebar.po
+msgid "Overview of all keyboard shortcuts."
+msgstr "Übersicht aller Tastenkürzel."
+
+#: settings_sidebar.po
+msgid "Paste (icon)"
+msgstr "Einfügen (Symbol)"
+
+#: settings_sidebar.po
+msgid "Photos, PDFs and videos show a picture in the icon view."
+msgstr "Fotos, PDFs und Videos zeigen in der Symbolansicht ein Bild."
+
+#: settings_sidebar.po
+msgid "Places"
+msgstr "Orte"
+
+#: settings_sidebar.po
+msgid "Plain"
+msgstr "Schlicht"
+
+#: settings_sidebar.po
+#: settings_sidebar.po
+msgid "Print"
+msgstr "Drucken"
+
+#: settings_sidebar.po
+msgid "Properties"
+msgstr "Informationen"
+
+#: settings_sidebar.po
+msgid "Purple"
+msgstr "Lila"
+
+#: settings_sidebar.po
+msgid "Recently visited"
+msgstr "Zuletzt besucht"
+
+#: settings_sidebar.po
+msgid "Red"
+msgstr "Rot"
+
+#: settings_sidebar.po
+msgid "Remove from collection"
+msgstr "Aus der Sammlung entfernen"
+
+#: settings_sidebar.po
+msgid "Removing failed: {error}"
+msgstr "Entfernen fehlgeschlagen: {error}"
+
+#: settings_sidebar.po
+msgid "Rename"
+msgstr "Umbenennen"
+
+#: settings_sidebar.po
+msgid "Rename collection"
+msgstr "Sammlung umbenennen"
+
+#: settings_sidebar.po
+msgid "Rename …"
+msgstr "Umbenennen …"
+
+#: settings_sidebar.po
+msgid "Replaced files to trash"
+msgstr "Ersetztes in den Papierkorb"
+
+#: settings_sidebar.po
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: settings_sidebar.po
+msgid "Resets the font to the size of your system. From the current window size on it grows along again."
+msgstr "Setzt die Schrift auf die Größe deines Systems zurück. Ab der jetzigen Fenstergröße wächst sie dann wieder mit."
+
+#: settings_sidebar.po
+msgid "Right"
+msgstr "Rechts"
+
+#: settings_sidebar.po
+msgid "Right-click: choose color"
+msgstr "Rechtsklick: Farbe wählen"
+
+#: settings_sidebar.po
+msgid "Rows in the list"
+msgstr "Zeilen in der Liste"
+
+#: settings_sidebar.po
+msgid "Sections"
+msgstr "Abschnitte"
+
+#: settings_sidebar.po
+msgid "Selection"
+msgstr "Auswahl"
+
+#: settings_sidebar.po
+msgid "Set as main folder"
+msgstr "Als Hauptordner festlegen"
+
+#: settings_sidebar.po
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: settings_sidebar.po
+msgid "Settings (Ctrl+,)"
+msgstr "Einstellungen (Strg+,)"
+
+#: settings_sidebar.po
+msgid "Shape of the window buttons"
+msgstr "Form der Fensterknöpfe"
+
+#: settings_sidebar.po
+msgid "Show and hide entries and reorder them with the arrows. The menu still only shows what fits the selection."
+msgstr "Einträge ein- und ausblenden und mit den Pfeilen umsortieren. Das Menü zeigt weiterhin nur, was zur Auswahl passt."
+
+#: settings_sidebar.po
+msgid "Sidebar"
+msgstr "Seitenleiste"
+
+#: settings_sidebar.po
+msgid "Single click opens"
+msgstr "Einfachklick öffnet"
+
+#: settings_sidebar.po
+msgid "Small"
+msgstr "Klein"
+
+#: settings_sidebar.po
+msgid "smb://, sftp://, ftp://, dav:// (Ctrl+K)"
+msgstr "smb://, sftp://, ftp://, dav:// (Strg+K)"
+
+#: settings_sidebar.po
+msgid "Spacious"
+msgstr "Luftig"
+
+#: settings_sidebar.po
+msgid "State of the files in Git projects (● changed, + new …) and the branch in the status bar."
+msgstr "Zustand der Dateien in Git-Projekten (● geändert, + neu …) und der Zweig in der Statuszeile."
+
+#: settings_sidebar.po
+msgid "Switch"
+msgstr "Umschalten"
+
+#: settings_sidebar.po
+msgid "System theme"
+msgstr "System-Theme"
+
+#: settings_sidebar.po
+msgid "Tab color"
+msgstr "Farbe des Reiters"
+
+#: settings_sidebar.po
+msgid "The collection is now called “{name}”."
+msgstr "Sammlung heißt jetzt „{name}“."
+
+#: settings_sidebar.po
+msgid "Thumbnails"
+msgstr "Vorschaubilder"
+
+#: settings_sidebar.po
+msgid "Thumbnails on network drives"
+msgstr "Vorschaubilder auf Netzlaufwerken"
+
+#: settings_sidebar.po
+msgid "Traffic lights (Mac)"
+msgstr "Ampel (Mac)"
+
+#: settings_sidebar.po
+msgid "Traffic-light buttons, round shapes, calm bars. Off: entirely in the style of the system theme."
+msgstr "Ampel-Knöpfe, runde Formen, ruhige Leisten. Aus: ganz im Stil des System-Themes."
+
+#: settings_sidebar.po
+msgid "Typing in the list"
+msgstr "Tippen in der Liste"
+
+#: settings_sidebar.po
+msgid "Under each column"
+msgstr "Unter jeder Spalte"
+
+#: settings_sidebar.po
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: settings_sidebar.po
+msgid "USB sticks, second disks, network drives"
+msgstr "USB-Sticks, zweite Platten, Netzlaufwerke"
+
+#: settings_sidebar.po
+msgid "Verify copies (checksum)"
+msgstr "Kopien prüfen (Prüfsumme)"
+
+#: settings_sidebar.po
+msgid "Very large"
+msgstr "Sehr groß"
+
+#: settings_sidebar.po
+msgid "Very small"
+msgstr "Sehr klein"
+
+#: settings_sidebar.po
+msgid "Way back"
+msgstr "Rückweg"
+
+#: settings_sidebar.po
+msgid "When replacing, the old file goes to the trash instead of being lost. Off: overwrite permanently."
+msgstr "Beim Ersetzen geht die alte Datei in den Papierkorb statt verloren. Aus: endgültig überschreiben."
+
+#: settings_sidebar.po
+msgid "Window"
+msgstr "Fenster"
+
+#: settings_sidebar.po
+msgid "Window buttons"
+msgstr "Fensterknöpfe"
+
+#: settings_sidebar.po
+msgid "Yellow"
+msgstr "Gelb"
+
+#: settings_sidebar.po
+msgid "{folder} now belongs to “{collection}”."
+msgstr "{folder} gehört jetzt zu „{collection}“."
+
+#: settings_sidebar.po
+msgid "{folder} removed from “{collection}” – the folder itself remains."
+msgstr "{folder} aus „{collection}“ entfernt – der Ordner selbst bleibt."
+
+#: settings_sidebar.po
+msgid "{path} · Main folder: new items from the combined view land here"
+msgstr "{path} · Hauptordner: Neues aus der Gesamtansicht landet hier"
+
+#: settings_sidebar.po
+msgid "“As system” follows your theme (design scheme only)."
+msgstr "„Wie System“ folgt deinem Theme (nur im Design-Schema)."
+
+#: settings_sidebar.po
+msgid "“{name}” can be removed now."
+msgstr "„{name}“ kann entfernt werden."
+
+#: settings_sidebar.po
+msgid "“{name}” removed from favorites."
+msgstr "„{name}“ aus den Favoriten entfernt."
+
+#: ui_small.po
+msgid " · larger"
+msgstr " · größer"
+
+#: ui_small.po
+msgid " · newer"
+msgstr " · neuer"
+
+#: ui_small.po
+msgid "A folder and a file with the same name – replacing is not possible here."
+msgstr "Ein Ordner und eine Datei mit gleichem Namen – ersetzen geht hier nicht."
+
+#: ui_small.po
+msgid "All programs"
+msgstr "Alle Programme"
+
+#: ui_small.po
+msgid "Already exists"
+msgstr "Gibt es schon"
+
+#: ui_small.po
+msgid "Always open with this program ({kind})"
+msgstr "Immer mit diesem Programm öffnen ({kind})"
+
+#: ui_small.po
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ui_small.po
+msgid "Command not usable: {error}"
+msgstr "Befehl nicht verwendbar: {error}"
+
+#: ui_small.po
+msgid "Contents"
+msgstr "Inhalt"
+
+#: ui_small.po
+msgid "Copied"
+msgstr "Kopiert"
+
+#: ui_small.po
+msgid "Custom command"
+msgstr "Eigener Befehl"
+
+#: ui_small.po
+msgid "Execute"
+msgstr "Ausführen"
+
+#: ui_small.po
+msgid "Existing"
+msgstr "Vorhanden"
+
+#: ui_small.po
+msgid "File system"
+msgstr "Dateisystem"
+
+#: ui_small.po
+msgid "Folder with {n} items"
+msgstr "Ordner mit {n} Objekten"
+
+#: ui_small.po
+msgid "For all further conflicts of this kind"
+msgstr "Für alle weiteren Konflikte dieser Art"
+
+#: ui_small.po
+msgid "Graphite"
+msgstr "Graphit"
+
+#: ui_small.po
+msgid "Group"
+msgstr "Gruppe"
+
+#: ui_small.po
+msgid "Image format not recognized"
+msgstr "Bildformat nicht erkannt"
+
+#: ui_small.po
+msgid "Information – {name}"
+msgstr "Informationen – {name}"
+
+#: ui_small.po
+msgid "Keep both"
+msgstr "Beide behalten"
+
+#: ui_small.po
+msgid "Links to"
+msgstr "Verweist auf"
+
+#: ui_small.po
+msgid "Merge"
+msgstr "Zusammenführen"
+
+#: ui_small.po
+msgid "Merge copies the contents into it. You will be asked about identical names inside one by one."
+msgstr "Zusammenführen kopiert den Inhalt hinein. Gleiche Namen darin werden einzeln gefragt."
+
+#: ui_small.po
+msgid "modified {date}"
+msgstr "geändert {date}"
+
+#: ui_small.po
+msgid "New"
+msgstr "Neu"
+
+#: ui_small.po
+msgid "No selection"
+msgstr "Keine Auswahl"
+
+#: ui_small.po
+msgid "Not changed: {error}"
+msgstr "Nicht geändert: {error}"
+
+#: ui_small.po
+msgid "Not saved as default: {error}"
+msgstr "Nicht als Standard gespeichert: {error}"
+
+#: ui_small.po
+msgid "Note"
+msgstr "Hinweis"
+
+#: ui_small.po
+msgid "OK"
+msgstr "OK"
+
+#: ui_small.po
+msgid "only the beginning (256 kB)"
+msgstr "nur der Anfang (256 kB)"
+
+#: ui_small.po
+msgid "Only the owner can change the permissions."
+msgstr "Nur der Besitzer kann die Rechte ändern."
+
+#: ui_small.po
+msgid "Opened with {app}."
+msgstr "Geöffnet mit {app}."
+
+#: ui_small.po
+msgid "or a custom command, e.g. gimp"
+msgstr "oder eigener Befehl, z. B. gimp"
+
+#: ui_small.po
+msgid "Others"
+msgstr "Andere"
+
+#: ui_small.po
+msgid "Permissions · Owner {owner} · Group {group}"
+msgstr "Rechte · Besitzer {owner} · Gruppe {group}"
+
+#: ui_small.po
+msgid "Read"
+msgstr "Lesen"
+
+#: ui_small.po
+msgid "Recommended for {kind}"
+msgstr "Empfohlen für {kind}"
+
+#: ui_small.po
+msgid "Replace"
+msgstr "Ersetzen"
+
+#: ui_small.po
+#: ui_small.po
+msgid "Saved."
+msgstr "Gespeichert."
+
+#: ui_small.po
+msgid "Search programs"
+msgstr "Programm suchen"
+
+#: ui_small.po
+msgid "Skip"
+msgstr "Überspringen"
+
+#: ui_small.po
+msgid "Yotun Files does not print this file type itself."
+msgstr "Diese Dateiart druckt Yotun Files nicht selbst."
+
+#: ui_small.po
+msgid "The file does not look like text."
+msgstr "Die Datei sieht nicht nach Text aus."
+
+#: ui_small.po
+msgid "The folder “{name}” already exists in “{folder}”."
+msgstr "Den Ordner „{name}“ gibt es in „{folder}“ schon."
+
+#: ui_small.po
+msgid "The PDF could not be prepared."
+msgstr "Das PDF ließ sich nicht aufbereiten."
+
+#: ui_small.po
+msgid "Total size"
+msgstr "Gesamtgröße"
+
+#: ui_small.po
+msgid "Write"
+msgstr "Schreiben"
+
+#: ui_small.po
+msgid "{n} items"
+msgstr "{n} Objekte"
+
+#: ui_small.po
+msgid "{size} ({bytes} bytes)"
+msgstr "{size} ({bytes} Byte)"
+
+#: ui_small.po
+msgid "{width} × {height} pixels"
+msgstr "{width} × {height} Pixel"
+
+#: ui_small.po
+msgid "“{name}” already exists in “{folder}”."
+msgstr "„{name}“ gibt es in „{folder}“ schon."
+
+#: window.po
+msgid "(Log not written: {error})"
+msgstr "(Protokoll nicht geschrieben: {error})"
+
+#: window.po
+msgid "+{n} waiting"
+msgstr "+{n} wartend"
+
+#: window.po
+msgid "1 item"
+msgstr "1 Objekt"
+
+#: window.po
+msgid "Add folder to favorites"
+msgstr "Ordner zu den Favoriten"
+
+#: window.po
+msgid "Add “{name}” to a collection"
+msgstr "„{name}“ zu einer Sammlung hinzufügen"
+
+#: window.po
+msgid "Add “{name}” to favorites"
+msgstr "„{name}“ zu den Favoriten"
+
+#: window.po
+msgid "Address, e.g. smb://server/share or sftp://user@server/"
+msgstr "Adresse, z. B. smb://server/freigabe oder sftp://benutzer@server/"
+
+#: window.po
+msgid "All {n} items in the trash will be deleted permanently. This cannot be undone."
+msgstr "Alle {n} Objekte im Papierkorb werden endgültig gelöscht. Das lässt sich nicht rückgängig machen."
+
+#: window.po
+msgid "Alt+Enter"
+msgstr "Alt+Enter"
+
+#: window.po
+msgid "Archive"
+msgstr "Archiv"
+
+#: window.po
+msgid "Back"
+msgstr "Zurück"
+
+#: window.po
+msgid "Backspace, Alt+↑"
+msgstr "Rücktaste, Alt+↑"
+
+#: window.po
+msgid "By pattern …"
+msgstr "Nach Muster …"
+
+#: window.po
+msgid "Cancel – finished items stay, partial ones are removed"
+msgstr "Abbrechen – Fertiges bleibt, Halbes wird entfernt"
+
+#: window.po
+msgid "Cancelled."
+msgstr "Abgebrochen."
+
+#: window.po
+msgid "Choose another application …"
+msgstr "Andere Anwendung wählen …"
+
+#: window.po
+msgid "Choose columns: one, two or three"
+msgstr "Spalten wählen: eine, zwei oder drei"
+
+#: window.po
+msgid "Close (Space or Esc)"
+msgstr "Schließen (Leertaste oder Esc)"
+
+#: window.po
+msgid "Close the third column – ▾ next to it: choose columns directly"
+msgstr "Dritte Spalte schließen – ▾ daneben: Spalten direkt wählen"
+
+#: window.po
+msgid "Collection {name}"
+msgstr "Sammlung {name}"
+
+#: window.po
+msgid "Connect to server"
+msgstr "Mit Server verbinden"
+
+#: window.po
+msgid "Connected: {uri}"
+msgstr "Verbunden: {uri}"
+
+#: window.po
+msgid "Connecting to {uri} …"
+msgstr "Verbinde mit {uri} …"
+
+#: window.po
+msgid "Copy"
+msgstr "Kopieren"
+
+#: window.po
+msgid "Copy (Ctrl+C)"
+msgstr "Kopieren (Strg+C)"
+
+#: window.po
+msgid "Copy ({items})"
+msgstr "Kopieren ({items})"
+
+#: window.po
+msgid "Copy / move to the other column"
+msgstr "Kopieren / Verschieben in die andere Spalte"
+
+#: window.po
+msgid "Copy paths"
+msgstr "Pfade kopieren"
+
+#: window.po
+msgid "Copying {n} item(s) to {dir} …"
+msgstr "Kopiere {n} Objekt(e) nach {dir} …"
+
+#: window.po
+msgid "Create ({items})"
+msgstr "Anlegen ({items})"
+
+#: window.po
+msgid "Ctrl+#"
+msgstr "Strg+#"
+
+#: window.po
+msgid "Ctrl+,"
+msgstr "Strg+,"
+
+#: window.po
+msgid "Ctrl+1 / Ctrl+2 / Ctrl+3"
+msgstr "Strg+1 / Strg+2 / Strg+3"
+
+#: window.po
+msgid "Ctrl+A"
+msgstr "Strg+A"
+
+#: window.po
+msgid "Ctrl+D"
+msgstr "Strg+D"
+
+#: window.po
+msgid "Ctrl+Enter"
+msgstr "Strg+Enter"
+
+#: window.po
+msgid "Ctrl+F"
+msgstr "Strg+F"
+
+#: window.po
+msgid "Ctrl+K"
+msgstr "Strg+K"
+
+#: window.po
+msgid "Ctrl+mouse wheel, Ctrl+Plus/Minus/0"
+msgstr "Strg+Mausrad, Strg+Plus/Minus/0"
+
+#: window.po
+msgid "Ctrl+P"
+msgstr "Strg+P"
+
+#: window.po
+msgid "Ctrl+Shift+F5"
+msgstr "Strg+Umschalt+F5"
+
+#: window.po
+msgid "Ctrl+T / Ctrl+W"
+msgstr "Strg+T / Strg+W"
+
+#: window.po
+msgid "Ctrl+Tab, Ctrl+Page↓/↑"
+msgstr "Strg+Tab, Strg+Bild↓/↑"
+
+#: window.po
+msgid "Ctrl+U"
+msgstr "Strg+U"
+
+#: window.po
+msgid "Ctrl+X / C / V"
+msgstr "Strg+X / C / V"
+
+#: window.po
+msgid "Ctrl+Z"
+msgstr "Strg+Z"
+
+#: window.po
+msgid "Cut / copy / paste"
+msgstr "Ausschneiden / Kopieren / Einfügen"
+
+#: window.po
+msgid "Cut – to move, then paste (Ctrl+X)"
+msgstr "Ausschneiden – zum Verschieben, dann Einfügen (Strg+X)"
+
+#: window.po
+msgid "Default"
+msgstr "Standard"
+
+#: window.po
+msgid "Del"
+msgstr "Entf"
+
+#: window.po
+msgid "Delete"
+msgstr "Löschen"
+
+#: window.po
+msgid "Delete permanently"
+msgstr "Endgültig löschen"
+
+#: window.po
+msgid "Delete permanently …"
+msgstr "Endgültig löschen …"
+
+#: window.po
+msgid "Delete permanently?"
+msgstr "Endgültig löschen?"
+
+#: window.po
+msgid "Delete workspace"
+msgstr "Arbeitsbereich löschen"
+
+#: window.po
+msgid "Delete workspace “{name}”? Only the saved view disappears – folders and files stay as they are."
+msgstr "Arbeitsbereich „{name}“ löschen? Nur die gespeicherte Ansicht verschwindet – Ordner und Dateien bleiben, wie sie sind."
+
+#: window.po
+msgid "Delete …"
+msgstr "Löschen …"
+
+#: window.po
+msgid "Deleted permanently."
+msgstr "Endgültig gelöscht."
+
+#: window.po
+msgid "Done: {n} item(s) copied."
+msgstr "Fertig: {n} Objekt(e) kopiert."
+
+#: window.po
+msgid "Done: {n} item(s) moved."
+msgstr "Fertig: {n} Objekt(e) verschoben."
+
+#: window.po
+msgid "Empty trash"
+msgstr "Papierkorb leeren"
+
+#: window.po
+msgid "Empty trash …"
+msgstr "Papierkorb leeren …"
+
+#: window.po
+msgid "Empty trash?"
+msgstr "Papierkorb leeren?"
+
+#: window.po
+msgid "Enter"
+msgstr "Enter"
+
+#: window.po
+msgid "Enter / F3"
+msgstr "Enter / F3"
+
+#: window.po
+msgid "Error log"
+msgstr "Fehlerprotokoll"
+
+#: window.po
+msgid "Extracted to {names}."
+msgstr "Entpackt nach {names}."
+
+#: window.po
+msgid "Extracting {n} archive(s) …"
+msgstr "Entpacke {n} Archiv(e) …"
+
+#: window.po
+msgid "F-key and label"
+msgstr "F-Taste und Beschriftung"
+
+#: window.po
+msgid "F8, Delete"
+msgstr "F8, Entf"
+
+#: window.po
+msgid "Favorite not created: {error}"
+msgstr "Favorit nicht angelegt: {error}"
+
+#: window.po
+msgid "Filter"
+msgstr "Filtern"
+
+#: window.po
+msgid "Folder in new tab"
+msgstr "Ordner in neuem Reiter"
+
+#: window.po
+msgid "Folder not created: {error}"
+msgstr "Ordner nicht angelegt: {error}"
+
+#: window.po
+msgid "Folder tree"
+msgstr "Ordnerbaum"
+
+#: window.po
+msgid "Folder “{name}”"
+msgstr "Ordner „{name}“"
+
+#: window.po
+msgid "Forward"
+msgstr "Vor"
+
+#: window.po
+msgid "Function keys at the bottom"
+msgstr "Funktionstasten unten"
+
+#: window.po
+msgid "Icon and F-key"
+msgstr "Symbol und F-Taste"
+
+#: window.po
+msgid "Icon, F-key and label"
+msgstr "Symbol, F-Taste und Beschriftung"
+
+#: window.po
+msgid "Invert"
+msgstr "Umkehren"
+
+#: window.po
+msgid "Jump to the file (or filter, see Controls)"
+msgstr "Zur Datei springen (oder filtern, siehe Bedienung)"
+
+#: window.po
+msgid "left"
+msgstr "links"
+
+#: window.po
+msgid "Link not created: {error}"
+msgstr "Verknüpfung nicht angelegt: {error}"
+
+#: window.po
+msgid "List / icons / tree (right/left arrow expands/collapses)"
+msgstr "Liste / Symbole / Baum (Pfeil rechts/links klappt auf/zu)"
+
+#: window.po
+msgid "Menu"
+msgstr "Menü"
+
+#: window.po
+msgid "Menu key, Shift+F10"
+msgstr "Menü-Taste, Umschalt+F10"
+
+#: window.po
+msgid "Move"
+msgstr "Verschieben"
+
+#: window.po
+msgid "Move ({items})"
+msgstr "Verschieben ({items})"
+
+#: window.po
+msgid "Move all selected entries to the left"
+msgstr "Alle markierten Einträge nach links verschieben"
+
+#: window.po
+msgid "Move all selected entries to the right"
+msgstr "Alle markierten Einträge nach rechts verschieben"
+
+#: window.po
+msgid "Move the selected entry to the left"
+msgstr "Markierten Eintrag nach links verschieben"
+
+#: window.po
+msgid "Move the selected entry to the right"
+msgstr "Markierten Eintrag nach rechts verschieben"
+
+#: window.po
+msgid "Move to trash"
+msgstr "In den Papierkorb"
+
+#: window.po
+msgid "Move to trash (Del) – can be restored"
+msgstr "In den Papierkorb (Entf) – wiederherstellbar"
+
+#: window.po
+msgid "Move to trash?"
+msgstr "In den Papierkorb?"
+
+#: window.po
+msgid "Move {n} item(s) to the trash? Everything can be restored from there."
+msgstr "{n} Objekt(e) in den Papierkorb legen? Von dort lässt sich alles wiederherstellen."
+
+#: window.po
+msgid "Moving {n} item(s) to {dir} …"
+msgstr "Verschiebe {n} Objekt(e) nach {dir} …"
+
+#: window.po
+msgid "Name for the current view (all columns with their tabs):"
+msgstr "Name für die jetzige Ansicht (alle Spalten mit ihren Reitern):"
+
+#: window.po
+msgid "Name of the archive"
+msgstr "Name des Archivs"
+
+#: window.po
+msgid "Name of the collection"
+msgstr "Name der Sammlung"
+
+#: window.po
+msgid "Name of the new folder"
+msgstr "Name des neuen Ordners"
+
+#: window.po
+msgid "New folder …"
+msgstr "Neuer Ordner …"
+
+#: window.po
+msgid "New name:"
+msgstr "Neuer Name:"
+
+#: window.po
+msgid "New tab / close tab"
+msgstr "Neuer Reiter / Reiter schließen"
+
+#: window.po
+msgid "Next / previous tab"
+msgstr "Nächster / vorheriger Reiter"
+
+#: window.po
+msgid "Next column"
+msgstr "Nächste Spalte"
+
+#: window.po
+msgid "Nothing selected."
+msgstr "Nichts ausgewählt."
+
+#: window.po
+msgid "Nothing to undo."
+msgstr "Nichts zum Rückgängigmachen."
+
+#: window.po
+msgid "One / two columns"
+msgstr "Ein- / zweispaltig"
+
+#: window.po
+msgid "One column"
+msgstr "Eine Spalte"
+
+#: window.po
+msgid "Only folders can become favorites."
+msgstr "Nur Ordner werden zu Favoriten."
+
+#: window.po
+msgid "Open a second column – ▾ next to it: choose columns directly"
+msgstr "Zweite Spalte öffnen – ▾ daneben: Spalten direkt wählen"
+
+#: window.po
+msgid "Open a third column – ▾ next to it: choose columns directly"
+msgstr "Dritte Spalte öffnen – ▾ daneben: Spalten direkt wählen"
+
+#: window.po
+msgid "Open as folder"
+msgstr "Als Ordner öffnen"
+
+#: window.po
+msgid "Other folder …"
+msgstr "Anderer Ordner …"
+
+#: window.po
+msgid "Pack as ZIP"
+msgstr "Als ZIP packen"
+
+#: window.po
+msgid "Pack as ZIP …"
+msgstr "Als ZIP packen …"
+
+#: window.po
+msgid "Packed: {path}"
+msgstr "Gepackt: {path}"
+
+#: window.po
+msgid "Packing failed: {error}"
+msgstr "Packen fehlgeschlagen: {error}"
+
+#: window.po
+msgid "Packing …"
+msgstr "Packe …"
+
+#: window.po
+msgid "Parent folder"
+msgstr "Übergeordneter Ordner"
+
+#: window.po
+msgid "Paste (Ctrl+V)"
+msgstr "Einfügen (Strg+V)"
+
+#: window.po
+msgid "Pattern, e.g. *.jpg or *.pdf; *.txt"
+msgstr "Muster, z. B. *.jpg oder *.pdf; *.txt"
+
+#: window.po
+msgid "Pause"
+msgstr "Pause"
+
+#: window.po
+msgid "Print …"
+msgstr "Drucken …"
+
+#: window.po
+msgid "Printing: {error}"
+msgstr "Drucken: {error}"
+
+#: window.po
+msgid "Quick look"
+msgstr "Schnellansicht"
+
+#: window.po
+msgid "Remove “{name}” from favorites"
+msgstr "„{name}“ aus den Favoriten nehmen"
+
+#: window.po
+msgid "Rename to “{name}”"
+msgstr "Umbenennen in „{name}“"
+
+#: window.po
+msgid "Rename workspace"
+msgstr "Arbeitsbereich umbenennen"
+
+#: window.po
+msgid "Renaming failed: {error}"
+msgstr "Umbenennen fehlgeschlagen: {error}"
+
+#: window.po
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+#: window.po
+msgid "Resume"
+msgstr "Fortsetzen"
+
+#: window.po
+msgid "right"
+msgstr "rechts"
+
+#: window.po
+msgid "Save the current view as a new workspace"
+msgstr "Jetzige Ansicht als neuen Arbeitsbereich speichern"
+
+#: window.po
+msgid "Save workspace"
+msgstr "Arbeitsbereich speichern"
+
+#: window.po
+msgid "Select a folder for a new tab."
+msgstr "Für einen neuen Reiter einen Ordner markieren."
+
+#: window.po
+msgid "Select all"
+msgstr "Alle auswählen"
+
+#: window.po
+msgid "Select by pattern"
+msgstr "Auswahl nach Muster"
+
+#: window.po
+msgid "Select by pattern / invert"
+msgstr "Auswahl nach Muster / umkehren"
+
+#: window.po
+msgid "Select exactly one item to rename."
+msgstr "Zum Umbenennen genau ein Objekt auswählen."
+
+#: window.po
+msgid "Shift+F4"
+msgstr "Umschalt+F4"
+
+#: window.po
+msgid "Space"
+msgstr "Leertaste"
+
+#: window.po
+msgid "Swap columns"
+msgstr "Spalten tauschen"
+
+#: window.po
+msgid "Swap sides (Ctrl+U)"
+msgstr "Seiten tauschen (Strg+U)"
+
+#: window.po
+msgid "Swap these two sides"
+msgstr "Diese beiden Seiten tauschen"
+
+#: window.po
+msgid "Terminal here"
+msgstr "Terminal hier"
+
+#: window.po
+msgid "The collection has no folder yet."
+msgstr "Die Sammlung hat noch keinen Ordner."
+
+#: window.po
+msgid "The collection in the other column has no folder yet."
+msgstr "Die Sammlung in der anderen Spalte hat noch keinen Ordner."
+
+#: window.po
+msgid "The collection on the other side has no folder yet."
+msgstr "Die Sammlung auf der anderen Seite hat noch keinen Ordner."
+
+#: window.po
+msgid "Yotun Files does not print this file type itself – open it in a suitable program."
+msgstr "Diese Dateiart druckt Yotun Files nicht selbst – im passenden Programm öffnen."
+
+#: window.po
+msgid "The last workspace stays."
+msgstr "Der letzte Arbeitsbereich bleibt."
+
+#: window.po
+msgid "The name must not contain a slash."
+msgstr "Der Name darf keinen Schrägstrich enthalten."
+
+#: window.po
+msgid "The trash is empty."
+msgstr "Der Papierkorb ist leer."
+
+#: window.po
+msgid "There are no files on the clipboard."
+msgstr "In der Zwischenablage sind keine Dateien."
+
+#: window.po
+msgid "Three columns"
+msgstr "Drei Spalten"
+
+#: window.po
+msgid "Trash ({items})"
+msgstr "Papierkorb ({items})"
+
+#: window.po
+msgid "Trash emptied."
+msgstr "Papierkorb geleert."
+
+#: window.po
+msgid "Two columns"
+msgstr "Zwei Spalten"
+
+#: window.po
+msgid "Two columns on/off (Ctrl+#)"
+msgstr "Zweispaltig ein/aus (Strg+#)"
+
+#: window.po
+msgid "Typing"
+msgstr "Tippen"
+
+#: window.po
+msgid "Typing filters the list"
+msgstr "Tippen filtert die Liste"
+
+#: window.po
+msgid "Typing jumps to the file"
+msgstr "Tippen springt zur Datei"
+
+#: window.po
+msgid "Undo: {what}"
+msgstr "Rückgängig: {what}"
+
+#: window.po
+msgid "Undone: {what} – {n} problem(s): {list}"
+msgstr "Rückgängig: {what} – {n} Problem(e): {list}"
+
+#: window.po
+msgid "Undone: {what}."
+msgstr "Rückgängig: {what}."
+
+#: window.po
+msgid "unknown"
+msgstr "unbekannt"
+
+#: window.po
+msgid "Workspace “{name}”"
+msgstr "Arbeitsbereich „{name}“"
+
+#: window.po
+msgid "Workspace “{name}” saved"
+msgstr "Arbeitsbereich „{name}“ gespeichert"
+
+#: window.po
+msgid "Workspace: all columns with their tabs – right-click: rename, delete"
+msgstr "Arbeitsbereich: alle Spalten mit ihren Reitern – Rechtsklick: umbenennen, löschen"
+
+#: window.po
+msgid "{action} on {date}\nTarget: {target}\nSources:\n"
+msgstr "{action} am {date}\nZiel: {target}\nQuellen:\n"
+
+#: window.po
+msgid "{done} of {total}{speed} · {current}"
+msgstr "{done} von {total}{speed} · {current}"
+
+#: window.po
+msgid "{key} {label} – first column"
+msgstr "{key} {label} – erste Spalte"
+
+#: window.po
+msgid "{key} {label} – second column"
+msgstr "{key} {label} – zweite Spalte"
+
+#: window.po
+msgid "{key} {label} – third column"
+msgstr "{key} {label} – dritte Spalte"
+
+#: window.po
+msgid "{name} (link)"
+msgstr "{name} (Verknüpfung)"
+
+#: window.po
+msgid "{n} error(s) (these files were not transferred, everything else was):"
+msgstr "{n} Fehler (diese Dateien wurden nicht übertragen, alles andere schon):"
+
+#: window.po
+msgid "{n} error(s)."
+msgstr "{n} Fehler."
+
+#: window.po
+msgid "{n} error(s): {list}"
+msgstr "{n} Fehler: {list}"
+
+#: window.po
+msgid "{n} item(s) copied."
+msgstr "{n} Objekt(e) kopiert."
+
+#: window.po
+msgid "{n} item(s) cut."
+msgstr "{n} Objekt(e) ausgeschnitten."
+
+#: window.po
+msgid "{n} item(s) match “{pattern}”."
+msgstr "{n} Objekt(e) passen zu „{pattern}“."
+
+#: window.po
+msgid "{n} item(s) moved to the trash."
+msgstr "{n} Objekt(e) in den Papierkorb gelegt."
+
+#: window.po
+msgid "{n} item(s) not deleted."
+msgstr "{n} Objekt(e) nicht gelöscht."
+
+#: window.po
+msgid "{n} item(s) restored."
+msgstr "{n} Objekt(e) wiederhergestellt."
+
+#: window.po
+msgid "{n} item(s) will be deleted permanently. This cannot be undone."
+msgstr "{n} Objekt(e) werden endgültig gelöscht. Das lässt sich nicht rückgängig machen."
+
+#: window.po
+msgid "{n} item(s) – target folder:"
+msgstr "{n} Objekt(e) – Zielordner:"
+
+#: window.po
+msgid "{n} items in {dir}"
+msgstr "{n} Objekte in {dir}"
+
+#: window.po
+msgid "{n} link(s) created in {dir}."
+msgstr "{n} Verknüpfung(en) in {dir} angelegt."
+
+#: window.po
+msgid "{n} restored, {errors} error(s): {list}"
+msgstr "{n} wiederhergestellt, {errors} Fehler: {list}"
+
+#: window.po
+msgid "{n} skipped."
+msgstr "{n} übersprungen."
+
+#: window.po
+msgid "{path} is now a favorite."
+msgstr "{path} ist jetzt ein Favorit."
+
+#: window.po
+msgid "{path} now belongs to “{name}”."
+msgstr "{path} gehört jetzt zu „{name}“."
+
+#: window.po
+msgid "{path}: no longer in the trash"
+msgstr "{path}: nicht mehr im Papierkorb"
+
+#: window.po
+msgid "{path}: something is already at the old place"
+msgstr "{path}: am alten Platz liegt schon etwas"
+
+#: window.po
+msgid "{speed}/s · {rest} left"
+msgstr "{speed}/s · noch {rest}"
+
+#: window.po
+msgid "“{name}” already exists here."
+msgstr "„{name}“ gibt es hier schon."
+
+#: window.po
+msgid "“{path}” exists again"
+msgstr "„{path}“ gibt es schon wieder"
+
+#: window.po
+msgid "✓ included"
+msgstr "✓ enthalten"
+
+#: settings_window.rs
+msgid "Open languages folder"
+msgstr "Sprachordner öffnen"
+
+msgid "Add a language"
+msgstr "Sprache hinzufügen"
+
+#: pane.rs
+msgid "Descending"
+msgstr "Absteigend"
+
+msgid "View: list, tree or icons – and sorting for the icon view"
+msgstr "Ansicht: Liste, Baum oder Symbole – dazu die Sortierung für die Symbolansicht"
+
+#: settings_window.rs, window.rs
+msgid "Row above the lists with saved views of all columns. Off: the row only shows the column choice; saved workspaces are kept."
+msgstr "Zeile über den Listen mit gespeicherten Ansichten aller Spalten. Aus: Die Zeile zeigt nur noch die Spaltenwahl; gespeicherte Arbeitsbereiche bleiben erhalten."
+
+msgid "Tabs"
+msgstr "Reiter"
+
+msgid "Several folders per column. Off: no tab bar, “open in new tab” opens in the current one; open tabs are kept and come back when switched on."
+msgstr "Mehrere Ordner je Spalte. Aus: keine Reiterleiste, „in neuem Reiter öffnen“ öffnet im aktuellen; offene Reiter bleiben erhalten und kommen beim Einschalten zurück."
+
+msgid "Workspaces: saved views of all columns with their tabs"
+msgstr "Arbeitsbereiche: gespeicherte Ansichten aller Spalten mit ihren Reitern"
+
+msgid "Workspaces"
+msgstr "Arbeitsbereiche"
+
+#: settings_window.rs
+msgid "Show workspaces in"
+msgstr "Arbeitsbereiche anzeigen in"
+
+msgid "In their own row above the tabs, or in the title bar – that saves one row of height. The column choice moves along."
+msgstr "In einer eigenen Zeile über den Reitern oder in der Titelleiste – das spart eine Zeile Höhe. Die Spaltenwahl zieht mit."
+
+msgid "Own row above the tabs"
+msgstr "Eigene Zeile über den Reitern"
+
+msgid "Title bar"
+msgstr "Titelleiste"
+
+msgid "Folders in between"
+msgstr "Ordner dazwischen"
+
+msgid "Up one folder (Alt+↑ or Backspace)"
+msgstr "Einen Ordner nach oben (Alt+↑ oder Rücktaste)"
+
+#: pane.rs, preview.rs – the file-type column (macOS calls it "Kind")
+msgid "Type"
+msgstr "Art"
+
+msgid "Ext."
+msgstr "Typ"
+
+msgid "Extension (short code)"
+msgstr "Typ (Kürzel)"
+
+#: settings_window.rs – about page
+msgid "About Yotun Files"
+msgstr "Über Yotun Files"
+
+msgid "Version {version}"
+msgstr "Version {version}"
+
+msgid "A file manager for Linux: up to three columns with tabs, workspaces and quick look."
+msgstr "Ein Dateimanager für Linux: bis zu drei Spalten mit Reitern, Arbeitsbereichen und Schnellansicht."
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "It comes with ABSOLUTELY NO WARRANTY – not even for merchantability or fitness for a particular purpose."
+msgstr "Sie kommt OHNE JEDE GEWÄHRLEISTUNG – auch nicht für die Marktreife oder die Eignung für einen bestimmten Zweck."
+
+msgid "The name “Yotun Files” and its logo belong to the author and are not covered by the license."
+msgstr "Der Name „Yotun Files“ und sein Logo gehören dem Urheber und fallen nicht unter die Lizenz."
+
+msgid "Source code"
+msgstr "Quellcode"
+
+msgid "Show license"
+msgstr "Lizenz anzeigen"
+
+msgid "This version of Yotun Files ({version}) is free software: you may use, study, share and change it under the terms of the GNU General Public License, version 3 or (at your option) any later version."
+msgstr "Diese Version von Yotun Files ({version}) ist freie Software: Du darfst sie nach den Bedingungen der GNU General Public License, Version 3 oder (nach deiner Wahl) jeder späteren Version, nutzen, untersuchen, weitergeben und verändern."
+
+msgid "This version of Yotun Files ({version}) is licensed under the GNU General Public License, version 3 or later. It comes with ABSOLUTELY NO WARRANTY. The binding text of the license is the English original below."
+msgstr "Diese Version von Yotun Files ({version}) steht unter der GNU General Public License, Version 3 oder später. Sie kommt OHNE JEDE GEWÄHRLEISTUNG. Verbindlich ist der englische Originaltext der Lizenz unten; amtliche Übersetzungen gibt es nicht."
+
+msgid "Source code on GitHub"
+msgstr "Quellcode auf GitHub"
+
+msgid "Opens {url} in your web browser"
+msgstr "Öffnet {url} in deinem Webbrowser"
+
+#: settings_window.rs – feedback
+msgid "Feedback"
+msgstr "Rückmeldung"
+
+msgid "Opens the form on GitHub in your web browser, with the version already filled in. You need a GitHub account; nothing is sent until you submit it there."
+msgstr "Öffnet das Formular auf GitHub in deinem Webbrowser, die Version ist schon eingetragen. Du brauchst ein GitHub-Konto; gesendet wird erst, wenn du es dort abschickst."
+
+msgid "Suggest an improvement"
+msgstr "Verbesserung vorschlagen"
+
+msgid "Report a problem"
+msgstr "Problem melden"
+
+msgid "Plain: the symbols – □ × without color, as in the terminal and other system programs. Traffic lights: colored circles like on the Mac, gray while the window is in the background."
+msgstr "Schlicht: die Zeichen – □ × ohne Farbe, wie im Terminal und anderen Systemprogrammen. Ampel: farbige Kreise wie beim Mac, grau, solange das Fenster im Hintergrund ist."
+
+msgid "Copy the selection to the right"
+msgstr "Auswahl nach rechts kopieren"
+
+msgid "Copy the selection to the left"
+msgstr "Auswahl nach links kopieren"
+
+msgid "The button opens {folder} and puts the template yotun-files.pot in it. Translate the template (for example with an AI model, keeping every {placeholder}), save it there as <code>.po (fr.po, es.po …) and restart Yotun Files."
+msgstr "Der Knopf öffnet {folder} und legt die Vorlage yotun-files.pot hinein. Übersetze die Vorlage (zum Beispiel mit einem KI-Modell, jeden {placeholder} unverändert lassen), speichere sie dort als <code>.po (fr.po, es.po …) und starte Yotun Files neu."
+
+msgid "Close the preview column (Ctrl+I)"
+msgstr "Vorschauspalte schließen (Strg+I)"
+
+msgid "Replace moves the existing file to the trash. “Replace if newer” only does so when the new file was modified later, otherwise it is skipped."
+msgstr "Ersetzen legt die vorhandene Datei in den Papierkorb. „Ersetzen, wenn neuer“ tut das nur, wenn die neue Datei später geändert wurde, sonst wird sie übersprungen."
+
+msgid "Rename the new one to"
+msgstr "Die neue umbenennen in"
+
+msgid "Replace if newer"
+msgstr "Ersetzen, wenn neuer"
+
+msgid "“{name}” was kept: the existing file is not older."
+msgstr "„{name}“ bleibt, wie es ist: Die vorhandene Datei ist nicht älter."
+
+msgid "“{name}” already exists here – it is selected."
+msgstr "„{name}“ gibt es hier schon – ist markiert."
+
+msgid "What opens with one click. Everything else opens with a double click or Enter."
+msgstr "Was sich mit einem Klick öffnet. Alles andere öffnet ein Doppelklick oder die Eingabetaste."
+
+msgid "Folders only"
+msgstr "Nur Ordner"
+
+msgid "Files only"
+msgstr "Nur Dateien"
+
+msgid "Folders and files"
+msgstr "Ordner und Dateien"
+
+msgid "Nothing (always double click)"
+msgstr "Nichts (immer Doppelklick)"
+
+msgid "All into a new folder:"
+msgstr "Alles in einen neuen Ordner:"
+
+msgid "Archives"
+msgstr "Archive"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "By date and kind, folders stay where they are. Names already taken in a target get “(2)”."
+msgstr "Nach Datum und Art bleiben Ordner, wo sie sind. Namen, die es im Ziel schon gibt, bekommen „(2)“."
+
+msgid "By date – year/month folders (capture date of photos, otherwise the modification date)"
+msgstr "Nach Datum – Ordner Jahr/Monat (bei Fotos das Aufnahmedatum, sonst das Änderungsdatum)"
+
+msgid "By kind – Images, Documents, Audio, Videos, Archives, Other"
+msgstr "Nach Art – Bilder, Dokumente, Audio, Videos, Archive, Sonstiges"
+
+msgid "Capture date of photos (otherwise the modification date)"
+msgstr "Aufnahmedatum von Fotos (sonst das Änderungsdatum)"
+
+msgid "Counter starts at"
+msgstr "Zähler beginnt bei"
+
+msgid "Ctrl+M"
+msgstr "Strg+M"
+
+msgid "Digits"
+msgstr "Stellen"
+
+msgid "Documents"
+msgstr "Dokumente"
+
+msgid "Find"
+msgstr "Suchen"
+
+msgid "Ignore case"
+msgstr "Groß-/Kleinschreibung egal"
+
+msgid "Images"
+msgstr "Bilder"
+
+msgid "Keep as it is"
+msgstr "Unverändert"
+
+msgid "Modification date, 2026-07-14"
+msgstr "Änderungsdatum, 2026-07-14"
+
+msgid "Multiple actions"
+msgstr "Mehrfachaktionen"
+
+msgid "Multiple actions ({items})"
+msgstr "Mehrfachaktionen ({items})"
+
+msgid "Multiple actions …"
+msgstr "Mehrfachaktionen …"
+
+msgid "Multiple actions (rename, sort into folders)"
+msgstr "Mehrfachaktionen (umbenennen, in Ordner sortieren)"
+
+msgid "Name of the folder the item is in"
+msgstr "Name des Ordners, in dem der Eintrag liegt"
+
+msgid "Nothing changed: {error}"
+msgstr "Nichts geändert: {error}"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Replace with"
+msgstr "Ersetzen durch"
+
+msgid "Run"
+msgstr "Ausführen"
+
+msgid "Running number, see below"
+msgstr "Laufende Nummer, siehe unten"
+
+msgid "Select at least two items for multiple actions."
+msgstr "Für Mehrfachaktionen mindestens zwei Einträge markieren."
+
+msgid "Sort into folders"
+msgstr "In Ordner sortieren"
+
+msgid "Spaces → underscores"
+msgstr "Leerzeichen → Unterstriche"
+
+msgid "Step"
+msgstr "Schrittweite"
+
+msgid "The extension – without it, the old extension is kept"
+msgstr "Die Endung – ohne diesen Baustein bleibt die alte Endung"
+
+msgid "The old name without extension"
+msgstr "Der alte Name ohne Endung"
+
+msgid "The plan still has problems."
+msgstr "Der Plan hat noch Probleme."
+
+msgid "Title Case"
+msgstr "Wörter Groß"
+
+msgid "UPPER CASE"
+msgstr "GROSSBUCHSTABEN"
+
+msgid "Upper/lower case"
+msgstr "Groß-/Kleinschreibung"
+
+msgid "Videos"
+msgstr "Videos"
+
+msgid "already exists"
+msgstr "gibt es schon"
+
+msgid "empty name"
+msgstr "leerer Name"
+
+msgid "invalid name"
+msgstr "ungültiger Name"
+
+msgid "lower case"
+msgstr "kleinbuchstaben"
+
+msgid "same name twice"
+msgstr "Name doppelt"
+
+msgid "{n} changes"
+msgstr "{n} Änderungen"
+
+msgid "{n} changes · {p} problems"
+msgstr "{n} Änderungen · {p} Probleme"
+
+msgid "{n} item(s) changed – Ctrl+Z undoes all of it."
+msgstr "{n} Eintrag/Einträge geändert – Strg+Z macht alles rückgängig."
+
+msgid "… and {n} more"
+msgstr "… und {n} weitere"
+
+msgid "{files} files, {folders} folders"
+msgstr "{files} Dateien, {folders} Ordner"
+
+msgid "Unpacked"
+msgstr "Entpackt"
+
+msgid "cannot be read: {error}"
+msgstr "nicht lesbar: {error}"
+
+msgid "Pack the selection as ZIP into the right column"
+msgstr "Auswahl als ZIP in die rechte Spalte packen"
+
+msgid "Pack the selection as ZIP into the left column"
+msgstr "Auswahl als ZIP in die linke Spalte packen"
+
+msgid "Move the selection to the right"
+msgstr "Auswahl nach rechts verschieben"
+
+msgid "Move the selection to the left"
+msgstr "Auswahl nach links verschieben"
+
+msgid "Open this folder in the right column too (Ctrl+Shift+→)"
+msgstr "Diesen Ordner auch rechts öffnen (Strg+Umschalt+→)"
+
+msgid "Open this folder in the left column too (Ctrl+Shift+←)"
+msgstr "Diesen Ordner auch links öffnen (Strg+Umschalt+←)"
+
+msgid "move"
+msgstr "verschieben"
+
+msgid "copy"
+msgstr "kopieren"
+
+msgid "ZIP"
+msgstr "ZIP"
+
+msgid "same folder"
+msgstr "gleicher Ordner"
+
+msgid "swap"
+msgstr "tauschen"
+
+msgid "Ctrl+Shift+→ / ←"
+msgstr "Strg+Umschalt+→ / ←"
+
+msgid "Open the same folder in the column to the right / left"
+msgstr "Denselben Ordner in der Spalte rechts / links öffnen"
+
+msgid "Headings in the middle bar"
+msgstr "Überschriften in der Mittelleiste"
+
+msgid "Small labels above the button groups (move, copy, swap). The bar becomes wider."
+msgstr "Kleine Überschriften über den Knopfgruppen (verschieben, kopieren, tauschen). Die Leiste wird dadurch breiter."
+
+msgid "Bar between the columns"
+msgstr "Leiste zwischen den Spalten"
+
+msgid "Buttons between the columns to move, copy and swap. Without it: F5, F6 and Ctrl+U."
+msgstr "Knöpfe zwischen den Spalten zum Verschieben, Kopieren und Tauschen. Ohne sie: F5, F6 und Strg+U."
+
+
+msgid "Drag to change the width of the columns"
+msgstr "Ziehen, um die Breite der Spalten zu ändern"
+
+msgid "“{name}”"
+msgstr "„{name}“"
+
+msgid "{n} item(s) added to “{name}”."
+msgstr "{n} Eintrag/Einträge zu „{name}“ hinzugefügt."
+
+msgid "Collection “{name}” – click: open one of its folders"
+msgstr "Sammlung „{name}“ – Klick: einen ihrer Ordner öffnen"
+
+msgid "Folders of this collection"
+msgstr "Ordner dieser Sammlung"
+
+msgid "(still empty)"
+msgstr "(noch leer)"
+
+msgid "Home folder"
+msgstr "Persönlicher Ordner"
+
+msgid "Close filter (Esc)"
+msgstr "Filter schließen (Esc)"
+
+msgid "Connect anonymously"
+msgstr "Anonym verbinden"
+
+msgid "User name"
+msgstr "Benutzername"
+
+msgid "Domain"
+msgstr "Domäne"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Remember password (system keyring)"
+msgstr "Passwort merken (Schlüsselbund des Systems)"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Servers"
+msgstr "Server"
+
+msgid "Show hidden servers again"
+msgstr "Ausgeblendete Server wieder zeigen"
+
+msgid "{uri} · connected"
+msgstr "{uri} · verbunden"
+
+msgid "{uri} · click to connect"
+msgstr "{uri} · Klick verbindet"
+
+msgid "Disconnect"
+msgstr "Trennen"
+
+msgid "Hide (stays in ~/.ssh/config)"
+msgstr "Ausblenden (bleibt in ~/.ssh/config)"
+
+msgid "Remove from the list"
+msgstr "Aus der Liste entfernen"
+
+msgid "smb://, sftp://, ftp://, dav:// (Ctrl+K) – the server is added to this list"
+msgstr "smb://, sftp://, ftp://, dav:// (Strg+K) – der Server kommt in diese Liste"
+
+msgid "“{name}” disconnected."
+msgstr "„{name}“ getrennt."
+
+msgid "Disconnecting failed: {error}"
+msgstr "Trennen fehlgeschlagen: {error}"
+
+msgid "Saved servers and the short names from ~/.ssh/config – a click connects (SFTP, FTP, SMB, WebDAV)"
+msgstr "Gespeicherte Server und die Kurznamen aus ~/.ssh/config – ein Klick verbindet (SFTP, FTP, SMB, WebDAV)"
+
+msgid "{path} (main folder)"
+msgstr "{path} (Hauptordner)"
+
+msgid "1 folder"
+msgstr "1 Ordner"
+
+msgid "{n} folders"
+msgstr "{n} Ordner"
+
+msgid "1 file"
+msgstr "1 Datei"
+
+msgid "{n} files"
+msgstr "{n} Dateien"
+
+msgid "Empty"
+msgstr "Leer"
+
+msgid "Remove current folder"
+msgstr "Aktuellen Ordner entfernen"
+
+msgid "Make current folder the main folder"
+msgstr "Aktuellen Ordner zum Hauptordner machen"
+
+msgid "{folder} does not belong to “{collection}”."
+msgstr "{folder} gehört nicht zu „{collection}“."
+
+msgid "✓ included – click removes"
+msgstr "✓ enthalten – Klick entfernt"
+
+msgid "This folder cannot be read."
+msgstr "Dieser Ordner lässt sich nicht lesen."
+
+msgid "This collection is empty."
+msgstr "Diese Sammlung ist leer."
+
+msgid "This folder is empty."
+msgstr "Dieser Ordner ist leer."
+
+msgid "Nothing matches the filter."
+msgstr "Nichts passt zum Filter."
+
+msgid "Only hidden files here – Ctrl+H shows them."
+msgstr "Hier liegen nur versteckte Dateien – Strg+H zeigt sie."
+
+msgid "Delete collection …"
+msgstr "Sammlung löschen …"
+
+msgid "Delete collection “{name}”? Only the collection disappears – its folders and files stay where they are."
+msgstr "Sammlung „{name}“ löschen? Nur die Sammlung verschwindet – ihre Ordner und Dateien bleiben, wo sie sind."
+
+msgid "Delete workspace “{name}”? It is the last one: “Default” with the current view takes its place. Folders and files stay as they are."
+msgstr "Arbeitsbereich „{name}“ löschen? Es ist der letzte: An seine Stelle tritt „Standard“ mit der jetzigen Ansicht. Ordner und Dateien bleiben, wie sie sind."
+
+msgid "Workspace “{name}” deleted."
+msgstr "Arbeitsbereich „{name}“ gelöscht."
+
+msgid "Your bookmarked folders (Ctrl+D)."
+msgstr "Deine gemerkten Ordner (Strg+D)."
+
+msgid "always shown"
+msgstr "immer sichtbar"
+
+msgid "Places, Drives, Recently visited"
+msgstr "Orte, Laufwerke, Zuletzt besucht"
+
+msgid "Home folder, trash, USB sticks and disks, the folders you visited last."
+msgstr "Persönlicher Ordner, Papierkorb, USB-Sticks und Platten, die zuletzt besuchten Ordner."
+
+msgid "Calculating size …"
+msgstr "Größe wird berechnet …"
+
+msgid "{done} of {total} · {left} left · about {time}"
+msgstr "{done} von {total} · noch {left} · etwa {time}"
+
+msgid "{done} of {total} · {left} left"
+msgstr "{done} von {total} · noch {left}"
+
+msgid "{n} s"
+msgstr "{n} Sek."
+
+msgid "{n} min"
+msgstr "{n} Min."
+
+msgid "{h} h {m} min"
+msgstr "{h} Std. {m} Min."
+
+msgid "Window layout"
+msgstr "Fensteraufbau"
+
+msgid "File list"
+msgstr "Dateiliste"
+
+msgid "Workspaces and tabs"
+msgstr "Arbeitsbereiche und Reiter"
+
+msgid "Between the columns"
+msgstr "Zwischen den Spalten"
+
+msgid "Font"
+msgstr "Schrift"
+
+msgid "Rows and icons"
+msgstr "Zeilen und Symbole"
+
+msgid "Additional information"
+msgstr "Zusätzliche Angaben"
+
+msgid "Copying and moving"
+msgstr "Kopieren und Verschieben"
+
+msgid "special file (pipe, socket or device) – not copied"
+msgstr "Sonderdatei (Pipe, Socket oder Gerät) – nicht kopiert"
+
+msgid "Note: some theme or setup tools set their own default file manager whenever they run. If the switch does not stick, check those tools."
+msgstr "Hinweis: Manche Theme- oder Einrichtungswerkzeuge setzen bei jedem Lauf ihren eigenen Standard-Dateimanager. Hält die Umstellung nicht, prüfe diese Werkzeuge."
+
+msgid "Opens folders from other programs. “Show in folder” too when set up from the source code."
+msgstr "Öffnet Ordner aus anderen Programmen. „Im Ordner anzeigen“ ebenfalls, wenn aus dem Quellcode eingerichtet."
+
+msgid "Makes Yotun Files the default; the previous file manager is backed up."
+msgstr "Macht Yotun Files zum Standard; der bisherige Dateimanager wird gesichert."
+
+msgid "Back to the previous"
+msgstr "Zurück zum vorherigen"
+
+msgid "Restores the file manager that was the default before."
+msgstr "Stellt den Dateimanager wieder her, der vorher Standard war."
+
+msgid "Could not change the default file manager (xdg-mime is missing or failed)."
+msgstr "Der Standard-Dateimanager ließ sich nicht ändern (xdg-mime fehlt oder schlug fehl)."
+
+msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the AppImage and Flatpak."
+msgstr "Ordner öffnen sich jetzt in Yotun Files. „Im Ordner anzeigen“ aus anderen Programmen bleibt bei AppImage und Flatpak beim Dateimanager des Systems."
+
+msgid "Yotun Files is not the default file manager."
+msgstr "Yotun Files ist nicht der Standard-Dateimanager."
+
+msgid "Folders open in the previous file manager again."
+msgstr "Ordner öffnen sich wieder im vorherigen Dateimanager."
