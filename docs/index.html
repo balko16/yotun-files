@@ -25,7 +25,7 @@
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "downloadUrl": "https://github.com/balko16/yotun-files/releases/latest",
-  "screenshot": "https://balko16.github.io/yotun-files/screenshots/main-window.png",
+  "screenshot": "https://balko16.github.io/yotun-files/screenshots/three-columns.png",
   "description": "A file manager for Linux with up to three columns, collections and workspaces."
 }
 </script>
@@ -71,6 +71,7 @@
     text-decoration: none; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
   .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
   .btn:hover { transform: translateY(-1px); }
+  .textlink { margin: 14px 0 0; font-size: 15px; }
   .meta { margin-top: 22px; font: 13px var(--mono); color: var(--ink-3); }
   .shot { border-radius: 12px; overflow: hidden; box-shadow: 0 18px 40px rgba(0,0,0,.16), 0 2px 6px rgba(0,0,0,.08); background: var(--paper); }
 
@@ -105,6 +106,10 @@
   kbd { display: inline-block; padding: 2px 8px; border-radius: 6px; border: 1px solid #d4d1cb; border-bottom-width: 2px;
     background: #faf9f7; color: var(--ink); font-size: 12.5px; line-height: 1.6; }
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .split.flip { grid-template-columns: 1.15fr 1fr; }
+  .points { margin: 0; padding: 0; list-style: none; }
+  .points li { position: relative; padding: 0 0 12px 22px; color: var(--ink-2); font-size: 16px; }
+  .points li::before { content: "›"; position: absolute; left: 2px; top: -1px; color: var(--accent); font: 700 18px var(--mono); }
 
   /* keys table */
   table.keys { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
@@ -124,7 +129,8 @@
   footer p { margin: 0 0 10px; }
 
   @media (max-width: 900px) {
-    .hero .wrap, .split, .cols2, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+    .split.flip > .shot { order: 2; }
+    .hero .wrap, .split, .split.flip, .cols2, footer .wrap { grid-template-columns: minmax(0, 1fr); }
     .grid { grid-template-columns: 1fr 1fr; }
     h1 { font-size: 42px; }
     header.bar nav { display: none; }
@@ -145,9 +151,10 @@
     <img class="logo" src="assets/logo.png" alt="">
     <img class="wm" src="assets/wordmark.png" alt="Yotun Files">
     <nav>
-      <a href="#features">features</a>
+      <a href="#columns">columns</a>
+      <a href="#collections">collections</a>
+      <a href="#workspaces">workspaces</a>
       <a href="#install">install</a>
-      <a href="#keys">keys</a>
       <a href="https://github.com/balko16/yotun-files">github</a>
     </nav>
   </div>
@@ -165,26 +172,74 @@
       <p class="lead">Up to three columns, collections and workspaces.</p>
       <p class="prompt">~/Downloads <b>$</b> yotun-files . <span class="cursor"></span></p>
       <div class="buttons">
-        <a class="btn primary" href="#install">Install</a>
-        <a class="btn" href="https://github.com/balko16/yotun-files/releases/latest/download/yotun-files-1.0.0.flatpak">Download Flatpak</a>
-        <a class="btn" href="https://github.com/balko16/yotun-files">Source on GitHub</a>
+        <a class="btn primary" href="#install">Install (one line)</a>
+        <a class="btn" href="https://github.com/balko16/yotun-files/releases/latest">All downloads</a>
       </div>
+      <p class="textlink"><a href="https://github.com/balko16/yotun-files">Source code on GitHub →</a></p>
       <p class="meta">v1.0.0 · GTK 4 · Rust · Wayland &amp; X11 · GPL-3.0</p>
     </div>
-    <div class="shot"><img src="screenshots/main-window.png" width="1600" height="978"
-      alt="Yotun Files with three columns: a folder as a list, a collection that shows photos and a PDF from several folders together, and the same photos as icons"></div>
+    <div class="shot"><img src="screenshots/three-columns.png" width="1600" height="978"
+      alt="Yotun Files with three columns side by side: a website project with Git markers, the documents folder and holiday photos as icons"></div>
+  </div>
+</section>
+
+<section id="columns">
+  <div class="wrap split">
+    <div>
+      <div class="label">// 01 three columns</div>
+      <h2>Up to three columns, side by side</h2>
+      <p class="intro">Most file managers stop at two panes. Pick one, two or three columns with <span class="mono">▯ │ ▯▯ │ ▯▯▯</span> in the top bar. Each column has its own tabs, view, sorting and filter.</p>
+      <ul class="points">
+        <li>The middle bar moves or copies the selection to the neighbor with one click.</li>
+        <li><kbd>F5</kbd> / <kbd>F6</kbd> copy or move to the column you used last, <kbd>Tab</kbd> walks through them.</li>
+        <li>Drag the dividers; each column keeps its width, tabs and folders across restarts.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="screenshots/middle-bar.png" width="944" height="848" loading="lazy"
+      alt="Close-up of the middle bar between two columns: arrows to move or copy the selection to the left or right, and a button to swap the columns"></div>
+  </div>
+</section>
+
+<section id="collections">
+  <div class="wrap split flip">
+    <div class="shot"><img src="screenshots/main-window.png" width="1600" height="978" loading="lazy"
+      alt="A collection named Holiday 2026 in the middle column: photos from the Pictures folder and a PDF from Downloads in one list, each with its real folder underneath"></div>
+    <div>
+      <div class="label">// 02 collections</div>
+      <h2>Collections: one view, many folders</h2>
+      <p class="intro">Put folders and single files from anywhere under one name in the sidebar. A click shows everything together – each file with its real folder underneath. Nothing is copied or moved.</p>
+      <ul class="points">
+        <li>Example: the holiday photos from Pictures and the train timetable from Downloads – one list.</li>
+        <li>Filter, sorting and quick look work across all folders of the collection.</li>
+        <li>Right-click adds the current folder; <kbd>F5</kbd> / <kbd>F6</kbd> / <kbd>F7</kbd> go to its main folder.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="workspaces">
+  <div class="wrap split">
+    <div>
+      <div class="label">// 03 workspaces</div>
+      <h2>Workspaces: switch whole setups</h2>
+      <p class="intro">Save all columns with their tabs, the number of columns and the split under a name. One click on the pill at the top switches between them.</p>
+      <ul class="points">
+        <li>Example: <b>Work</b> with project, documents and downloads – <b>Photos</b> with the camera next to the archive.</li>
+        <li>Each workspace remembers its latest state by itself; <kbd>+</kbd> saves the current view as a new one.</li>
+        <li>Put them in the title bar to save a row, or switch them off entirely.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="screenshots/workspaces.png" width="1600" height="978" loading="lazy"
+      alt="The workspace Photos is active: the camera folder and the holiday folder as icons in two columns; the workspace Work sits next to it at the top left"></div>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <div class="label">// 01 features</div>
-    <h2>Everything side by side</h2>
-    <p class="intro">Each column has its own tabs, view, sorting and filter. Move and copy between them with one click or the keys you already know.</p>
+    <div class="label">// 04 features</div>
+    <h2>And everything else a file manager needs</h2>
+    <p class="intro">Network drives, previews, Git, your look and your language – keyboard first, mouse friendly.</p>
     <div class="grid">
-      <div class="card"><h3>Up to three columns</h3><p>One, two or three columns, each with tabs. The middle bar moves or copies the selection to the neighbor.</p><div class="keys"><kbd>F5</kbd><kbd>F6</kbd><kbd>Tab</kbd><kbd>Ctrl+#</kbd></div></div>
-      <div class="card"><h3>Collections</h3><p>Folders and single files from anywhere, shown together in one view. Nothing is copied; filter and sort work across all of them.</p></div>
-      <div class="card"><h3>Workspaces</h3><p>Save a whole setup – all columns with their tabs – under a name and switch with one click.</p></div>
       <div class="card"><h3>Servers</h3><p>FTP, SFTP, SMB and WebDAV right in the sidebar. Hosts from <code>~/.ssh/config</code> are already listed; passwords go to the system keyring.</p><div class="keys"><kbd>Ctrl+K</kbd></div></div>
       <div class="card"><h3>Quick look</h3><p>Photos, PDFs, text, video, audio and archive contents – press Space, browse on with the arrow keys.</p><div class="keys"><kbd>Space</kbd><kbd>Ctrl+I</kbd></div></div>
       <div class="card"><h3>Git markers</h3><p>Modified, new, staged and conflicting files right in the list, the branch in the status bar. Display only – it never changes your repository.</p></div>
@@ -198,7 +253,7 @@
 <section id="multi">
   <div class="wrap split">
     <div>
-      <div class="label">// 02 multiple actions</div>
+      <div class="label">// 05 multiple actions</div>
       <h2>Rename a hundred photos at once</h2>
       <p class="intro">Select files, press <kbd>Ctrl+M</kbd>. Rename with a pattern from name, date taken, counter and folder – or sort them into year/month folders or by kind. You see every new name before anything happens, and one <kbd>Ctrl+Z</kbd> undoes it all.</p>
       <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">pattern</span></div>
@@ -213,7 +268,7 @@
 
 <section id="install">
   <div class="wrap">
-    <div class="label">// 03 install</div>
+    <div class="label">// 06 install</div>
     <h2>One line in the terminal</h2>
     <p class="intro">Installs for your user, no root. Every download is checked against the checksums of the release. <a href="https://github.com/balko16/yotun-files/blob/main/install.sh">Read the script first</a> if you like.</p>
     <div class="cols2">
@@ -250,7 +305,7 @@
 
 <section id="keys">
   <div class="wrap">
-    <div class="label">// 04 keys</div>
+    <div class="label">// 07 keys</div>
     <h2>Keyboard first</h2>
     <p class="intro">The function keys work like in the classic dual-pane tools, everything else like you expect on Linux.</p>
     <table class="keys">
@@ -289,11 +344,13 @@
 <nav class="fbar" aria-label="Sections">
   <div class="wrap">
     <a href="#"><kbd>F1</kbd>top</a>
-    <a href="#features"><kbd>F2</kbd>features</a>
-    <a href="#multi"><kbd>F3</kbd>actions</a>
-    <a href="#install"><kbd>F4</kbd>install</a>
-    <a href="#keys"><kbd>F5</kbd>keys</a>
-    <a href="https://github.com/balko16/yotun-files/releases/latest"><kbd>F6</kbd>download</a>
+    <a href="#columns"><kbd>F2</kbd>columns</a>
+    <a href="#collections"><kbd>F3</kbd>collections</a>
+    <a href="#workspaces"><kbd>F4</kbd>workspaces</a>
+    <a href="#features"><kbd>F5</kbd>features</a>
+    <a href="#multi"><kbd>F6</kbd>actions</a>
+    <a href="#install"><kbd>F7</kbd>install</a>
+    <a href="#keys"><kbd>F8</kbd>keys</a>
   </div>
 </nav>
 
@@ -306,10 +363,10 @@
       });
     });
   });
-  // F1–F6 jump to the sections, like the function keys in the program
-  var targets = ['#', '#features', '#multi', '#install', '#keys', null];
+  // F1–F8 jump to the sections, like the function keys in the program (F5 keeps reloading the page)
+  var targets = ['#', '#columns', '#collections', '#workspaces', null, '#multi', '#install', '#keys'];
   document.addEventListener('keydown', function (e) {
-    var m = /^F([1-6])$/.exec(e.key);
+    var m = /^F([1-8])$/.exec(e.key);
     if (!m || e.ctrlKey || e.altKey || e.metaKey) return;
     var t = targets[+m[1] - 1];
     if (!t) return;
