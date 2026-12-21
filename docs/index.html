@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yotun Files – a file manager for Linux with up to three columns</title>
+<meta name="description" content="Yotun Files is a free file manager for Linux (GTK 4): up to three columns with tabs, collections, workspaces, FTP/SFTP servers, multiple actions and quick look. Install as AppImage or Flatpak.">
+<meta name="keywords" content="file manager, Linux, file explorer, dual pane, three columns, GTK 4, AppImage, Flatpak, open source">
+<link rel="canonical" href="https://balko16.github.io/yotun-files/">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yotun Files – a file manager for Linux">
+<meta property="og:description" content="Up to three columns, collections and workspaces. AppImage and Flatpak.">
+<meta property="og:url" content="https://balko16.github.io/yotun-files/">
+<meta property="og:image" content="https://balko16.github.io/yotun-files/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Yotun Files",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Linux",
+  "softwareVersion": "1.0.0",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "downloadUrl": "https://github.com/balko16/yotun-files/releases/latest",
+  "screenshot": "https://balko16.github.io/yotun-files/screenshots/main-window.png",
+  "description": "A file manager for Linux with up to three columns, collections and workspaces."
+}
+</script>
+<style>
+  :root {
+    --bg: #f4f3f1; --paper: #ffffff; --ink: #1f1f21; --ink-2: #46464a; --ink-3: #78787c;
+    --line: #e2e0dc; --accent: #f0a030; --accent-ink: #9a5a00; --term: #1f1f21; --term-ink: #e8e6e1;
+    --green: #7bc47f; --sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Cantarell, Ubuntu, sans-serif;
+    --mono: "JetBrains Mono", "Fira Code", ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); }
+  a { color: var(--accent-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+  code, kbd, .mono { font-family: var(--mono); font-size: .88em; }
+
+  /* top bar */
+  header.bar { position: sticky; top: 0; z-index: 10; background: rgba(244,243,241,.88); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line); }
+  header.bar .wrap { display: flex; align-items: center; gap: 18px; height: 58px; }
+  header.bar img.logo { width: 30px; height: 30px; }
+  header.bar img.wm { height: 15px; width: auto; }
+  header.bar nav { margin-left: auto; display: flex; gap: 20px; font: 14px var(--mono); }
+  header.bar nav a { color: var(--ink-2); text-decoration: none; }
+  header.bar nav a:hover { color: var(--ink); }
+
+  /* hero */
+  .hero { padding: 72px 0 40px; }
+  .hero .wrap { display: grid; grid-template-columns: minmax(300px, 420px) 1fr; gap: 48px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 18px; margin-bottom: 34px; }
+  .brand img.logo { width: 84px; height: 84px; }
+  .brand img.wm { height: 30px; width: auto; }
+  h1 { font-size: 54px; line-height: 1.08; margin: 0 0 18px; letter-spacing: -.02em; }
+  .lead { font-size: 22px; color: var(--ink-2); margin: 0 0 26px; }
+  .prompt { font: 14px var(--mono); color: var(--ink-3); margin-bottom: 26px; }
+  .prompt b { color: var(--accent-ink); font-weight: 600; }
+  .cursor { display: inline-block; width: .55em; height: 1.05em; background: var(--accent); vertical-align: -2px; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px; font: 600 15px var(--sans);
+    text-decoration: none; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
+  .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .btn:hover { transform: translateY(-1px); }
+  .meta { margin-top: 22px; font: 13px var(--mono); color: var(--ink-3); }
+  .shot { border-radius: 12px; overflow: hidden; box-shadow: 0 18px 40px rgba(0,0,0,.16), 0 2px 6px rgba(0,0,0,.08); background: var(--paper); }
+
+  /* sections */
+  section { padding: 64px 0; border-top: 1px solid var(--line); }
+  .label { font: 13px var(--mono); color: var(--accent-ink); letter-spacing: .04em; margin-bottom: 8px; }
+  h2 { font-size: 36px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -.01em; }
+  .intro { color: var(--ink-2); max-width: 720px; margin: 0 0 32px; }
+
+  /* terminal */
+  .term { background: var(--term); color: var(--term-ink); border-radius: 12px; overflow: hidden; margin: 0 0 18px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+  .term .head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #2a2a2d; font: 12px var(--mono); color: #a9a7a2; }
+  .term .head .dot { width: 10px; height: 10px; border-radius: 50%; background: #4a4a4e; }
+  .term .head .title { margin-left: 6px; }
+  .term .head button { margin-left: auto; font: 12px var(--mono); color: var(--term-ink); background: #3a3a3e; border: 0; border-radius: 6px;
+    padding: 5px 10px; cursor: pointer; }
+  .term .head button:hover { background: #4a4a4f; }
+  .term pre { margin: 0; padding: 16px 18px 18px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.6 var(--mono); }
+  .term .ps { color: var(--green); user-select: none; }
+  .term .c { color: #8d8a84; }
+  .cols2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+  .hero .wrap > *, .split > *, .cols2 > *, .grid > * { min-width: 0; }
+  .note { font-size: 15px; color: var(--ink-2); margin: 6px 0 0; }
+
+  /* feature grid */
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 22px 22px 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
+  .card .keys { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
+  kbd { display: inline-block; padding: 2px 8px; border-radius: 6px; border: 1px solid #d4d1cb; border-bottom-width: 2px;
+    background: #faf9f7; color: var(--ink); font-size: 12.5px; line-height: 1.6; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+
+  /* keys table */
+  table.keys { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  table.keys td { padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  table.keys tr:last-child td { border-bottom: 0; }
+  table.keys td:first-child { width: 42%; white-space: nowrap; }
+
+  /* F-key bar like in the program */
+  .fbar { position: sticky; bottom: 0; z-index: 10; background: rgba(244,243,241,.92); backdrop-filter: blur(8px); border-top: 1px solid var(--line); }
+  .fbar .wrap { display: flex; gap: 8px; padding-top: 8px; padding-bottom: 8px; overflow-x: auto; }
+  .fbar a { display: inline-flex; align-items: center; gap: 8px; padding: 5px 10px; border-radius: 8px; background: var(--paper);
+    border: 1px solid var(--line); color: var(--ink); text-decoration: none; font: 13px var(--sans); white-space: nowrap; }
+  .fbar a kbd { font-size: 11px; padding: 0 6px; }
+
+  footer { padding: 48px 0 40px; color: var(--ink-3); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .wrap { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; }
+  footer p { margin: 0 0 10px; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .split, .cols2, footer .wrap { grid-template-columns: minmax(0, 1fr); }
+    .grid { grid-template-columns: 1fr 1fr; }
+    h1 { font-size: 42px; }
+    header.bar nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; }
+    .wrap { padding: 0 18px; }
+    h1 { font-size: 36px; }
+    .brand img.wm { height: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <img class="logo" src="assets/logo.png" alt="">
+    <img class="wm" src="assets/wordmark.png" alt="Yotun Files">
+    <nav>
+      <a href="#features">features</a>
+      <a href="#install">install</a>
+      <a href="#keys">keys</a>
+      <a href="https://github.com/balko16/yotun-files">github</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="border-top:0">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <img class="logo" src="assets/logo.png" alt="Yotun Files logo">
+        <img class="wm" src="assets/wordmark.png" alt="Yotun Files">
+      </div>
+      <h1>A file manager<br>for Linux</h1>
+      <p class="lead">Up to three columns, collections and workspaces.</p>
+      <p class="prompt">~/Downloads <b>$</b> yotun-files . <span class="cursor"></span></p>
+      <div class="buttons">
+        <a class="btn primary" href="#install">Install</a>
+        <a class="btn" href="https://github.com/balko16/yotun-files/releases/latest/download/yotun-files-1.0.0.flatpak">Download Flatpak</a>
+        <a class="btn" href="https://github.com/balko16/yotun-files">Source on GitHub</a>
+      </div>
+      <p class="meta">v1.0.0 · GTK 4 · Rust · Wayland &amp; X11 · GPL-3.0</p>
+    </div>
+    <div class="shot"><img src="screenshots/main-window.png" width="1600" height="978"
+      alt="Yotun Files with three columns: a folder as a list, a collection that shows photos and a PDF from several folders together, and the same photos as icons"></div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="label">// 01 features</div>
+    <h2>Everything side by side</h2>
+    <p class="intro">Each column has its own tabs, view, sorting and filter. Move and copy between them with one click or the keys you already know.</p>
+    <div class="grid">
+      <div class="card"><h3>Up to three columns</h3><p>One, two or three columns, each with tabs. The middle bar moves or copies the selection to the neighbor.</p><div class="keys"><kbd>F5</kbd><kbd>F6</kbd><kbd>Tab</kbd><kbd>Ctrl+#</kbd></div></div>
+      <div class="card"><h3>Collections</h3><p>Folders and single files from anywhere, shown together in one view. Nothing is copied; filter and sort work across all of them.</p></div>
+      <div class="card"><h3>Workspaces</h3><p>Save a whole setup – all columns with their tabs – under a name and switch with one click.</p></div>
+      <div class="card"><h3>Servers</h3><p>FTP, SFTP, SMB and WebDAV right in the sidebar. Hosts from <code>~/.ssh/config</code> are already listed; passwords go to the system keyring.</p><div class="keys"><kbd>Ctrl+K</kbd></div></div>
+      <div class="card"><h3>Quick look</h3><p>Photos, PDFs, text, video, audio and archive contents – press Space, browse on with the arrow keys.</p><div class="keys"><kbd>Space</kbd><kbd>Ctrl+I</kbd></div></div>
+      <div class="card"><h3>Git markers</h3><p>Modified, new, staged and conflicting files right in the list, the branch in the status bar. Display only – it never changes your repository.</p></div>
+      <div class="card"><h3>Your look</h3><p>A calm design color scheme with six accent colors, light or dark – or entirely your system theme. Plus your own <code>style.css</code>.</p></div>
+      <div class="card"><h3>Your language</h3><p>English and German included. Add a translation file without rebuilding – any <code>.po</code> file in the language folder shows up.</p></div>
+      <div class="card"><h3>Safe by default</h3><p>Undo for copy, move, rename and trash. Replaced files go to the trash, conflicts are asked, copies can be verified.</p><div class="keys"><kbd>Ctrl+Z</kbd></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="multi">
+  <div class="wrap split">
+    <div>
+      <div class="label">// 02 multiple actions</div>
+      <h2>Rename a hundred photos at once</h2>
+      <p class="intro">Select files, press <kbd>Ctrl+M</kbd>. Rename with a pattern from name, date taken, counter and folder – or sort them into year/month folders or by kind. You see every new name before anything happens, and one <kbd>Ctrl+Z</kbd> undoes it all.</p>
+      <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">pattern</span></div>
+<pre>Holiday [Taken] [Counter]
+<span class="c"># IMG_2041.jpg  →  Holiday 2026-06-14 001.jpg</span>
+<span class="c"># IMG_2042.jpg  →  Holiday 2026-06-15 002.jpg</span></pre></div>
+    </div>
+    <div class="shot"><img src="screenshots/multiple-actions.png" width="960" height="931" loading="lazy"
+      alt="Multiple actions: renaming photos with a pattern of name, date taken and counter, with a preview of every new name"></div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="label">// 03 install</div>
+    <h2>One line in the terminal</h2>
+    <p class="intro">Installs for your user, no root. Every download is checked against the checksums of the release. <a href="https://github.com/balko16/yotun-files/blob/main/install.sh">Read the script first</a> if you like.</p>
+    <div class="cols2">
+      <div>
+        <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">AppImage – recommended</span><button data-copy="curl -fsSL https://raw.githubusercontent.com/balko16/yotun-files/main/install.sh | sh">copy</button></div>
+<pre><span class="ps">$ </span>curl -fsSL https://raw.githubusercontent.com/balko16/yotun-files/main/install.sh | sh</pre></div>
+        <p class="note">For current distributions (glibc 2.39 or newer – Ubuntu 24.04+, Fedora 40+, Debian 13). Uses your system theme, icons and fonts.</p>
+      </div>
+      <div>
+        <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">Flatpak</span><button data-copy="curl -fsSL https://raw.githubusercontent.com/balko16/yotun-files/main/install.sh | sh -s -- --flatpak">copy</button></div>
+<pre><span class="ps">$ </span>curl -fsSL https://raw.githubusercontent.com/balko16/yotun-files/main/install.sh | sh -s -- --flatpak</pre></div>
+        <p class="note">For older distributions, or if you prefer Flatpak. Brings its own libraries (GNOME runtime from Flathub).</p>
+      </div>
+    </div>
+
+    <div class="cols2" style="margin-top:26px">
+      <div>
+        <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">or: the Flatpak bundle by hand</span></div>
+<pre><span class="c"># download: <a href="https://github.com/balko16/yotun-files/releases/latest/download/yotun-files-1.0.0.flatpak" style="color:#f0b860">yotun-files-1.0.0.flatpak</a></span>
+<span class="ps">$ </span>flatpak install --user yotun-files-1.0.0.flatpak
+<span class="ps">$ </span>flatpak run io.github.balko16.yotun-files</pre></div>
+      </div>
+      <div>
+        <div class="term"><div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">update · remove · help</span></div>
+<pre><span class="c"># update: run the install line again</span>
+<span class="c"># remove (your settings stay):</span>
+<span class="ps">$ </span>curl -fsSL …/install.sh | sh -s -- --uninstall
+<span class="ps">$ </span>curl -fsSL …/install.sh | sh -s -- --help</pre></div>
+      </div>
+    </div>
+    <p class="note">All files and checksums: <a href="https://github.com/balko16/yotun-files/releases/latest">latest release on GitHub</a> · x86_64 only · under Wayland the AppImage runs through XWayland, the Flatpak natively.</p>
+  </div>
+</section>
+
+<section id="keys">
+  <div class="wrap">
+    <div class="label">// 04 keys</div>
+    <h2>Keyboard first</h2>
+    <p class="intro">The function keys work like in the classic dual-pane tools, everything else like you expect on Linux.</p>
+    <table class="keys">
+      <tr><td><kbd>Tab</kbd></td><td>next column</td></tr>
+      <tr><td><kbd>F5</kbd> / <kbd>F6</kbd></td><td>copy / move to the other column</td></tr>
+      <tr><td><kbd>F2</kbd> · <kbd>F7</kbd> · <kbd>F8</kbd></td><td>rename · new folder · move to trash</td></tr>
+      <tr><td><kbd>Space</kbd></td><td>quick look</td></tr>
+      <tr><td><kbd>Ctrl+M</kbd></td><td>multiple actions</td></tr>
+      <tr><td><kbd>Ctrl+T</kbd> / <kbd>Ctrl+W</kbd></td><td>new tab / close tab</td></tr>
+      <tr><td><kbd>Ctrl+1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>list / icons / tree</td></tr>
+      <tr><td><kbd>Ctrl+F</kbd> or just type</td><td>filter or jump to a file</td></tr>
+      <tr><td><kbd>Ctrl+K</kbd></td><td>connect to a server</td></tr>
+      <tr><td><kbd>Ctrl+Z</kbd></td><td>undo</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong>Yotun Files 1.0.0</strong> – this version is free software under the
+        <a href="https://github.com/balko16/yotun-files/blob/main/LICENSE">GNU General Public License, version 3 or later</a>.
+        Later versions may be released under a different license.</p>
+      <p>The name “Yotun Files”, its logo and wordmark belong to the author and are not covered by the license –
+        see <a href="https://github.com/balko16/yotun-files/blob/main/TRADEMARKS.md">TRADEMARKS.md</a>.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/balko16/yotun-files">Source code</a></p>
+      <p><a href="https://github.com/balko16/yotun-files/issues/new?template=feature.yml">Suggest an improvement</a></p>
+      <p><a href="https://github.com/balko16/yotun-files/issues/new?template=bug.yml">Report a problem</a></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="fbar" aria-label="Sections">
+  <div class="wrap">
+    <a href="#"><kbd>F1</kbd>top</a>
+    <a href="#features"><kbd>F2</kbd>features</a>
+    <a href="#multi"><kbd>F3</kbd>actions</a>
+    <a href="#install"><kbd>F4</kbd>install</a>
+    <a href="#keys"><kbd>F5</kbd>keys</a>
+    <a href="https://github.com/balko16/yotun-files/releases/latest"><kbd>F6</kbd>download</a>
+  </div>
+</nav>
+
+<script>
+  // copy buttons in the terminal boxes
+  document.querySelectorAll('button[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+        b.textContent = 'copied'; setTimeout(function () { b.textContent = 'copy'; }, 1500);
+      });
+    });
+  });
+  // F1–F6 jump to the sections, like the function keys in the program
+  var targets = ['#', '#features', '#multi', '#install', '#keys', null];
+  document.addEventListener('keydown', function (e) {
+    var m = /^F([1-6])$/.exec(e.key);
+    if (!m || e.ctrlKey || e.altKey || e.metaKey) return;
+    var t = targets[+m[1] - 1];
+    if (!t) return;
+    e.preventDefault();
+    if (t === '#') window.scrollTo({ top: 0 }); else document.querySelector(t).scrollIntoView();
+  });
+</script>
+</body>
+</html>
