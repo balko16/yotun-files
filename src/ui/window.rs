@@ -1133,8 +1133,14 @@ thread_local! {
 /// (or `select`) their folder, with the file selected.
 pub fn open_paths(paths: &[PathBuf], select: bool) {
     let Some(c) = CURRENT.with(|w| w.borrow().upgrade()) else { return };
+    // into the column that is shown: in single-column mode the active one is only set when idle
+    // after the window is built – a request arriving right then would otherwise land in a hidden column
+    let side = c.single.get().unwrap_or(c.active.get());
+    if side != c.active.get() {
+        c.set_active(side);
+    }
     for path in paths {
-        let half = &c.halves[c.active.get()];
+        let half = &c.halves[side];
         if path.is_dir() && !select {
             half.new_tab(Some(Location::Dir(path.clone())));
         } else if let Some(dir) = path.parent() {
@@ -1142,6 +1148,9 @@ pub fn open_paths(paths: &[PathBuf], select: bool) {
             half.current().reload_select(path.clone());
         }
     }
+    // title, sidebar mark and active tab follow the opened tab right away – also when the request
+    // comes from another program and the window does not have the focus
+    c.set_active(c.active.get());
     c.window.present();
 }
 

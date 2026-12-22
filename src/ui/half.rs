@@ -305,9 +305,11 @@ impl Half {
         }
         let pane = self.add_tab(true);
         pane.copy_view_from(&current);
-        pane.open_location(location.unwrap_or_else(|| current.location()), false, vec![]);
+        // make the new tab the current one first: whoever follows the location (window title,
+        // sidebar mark) then already sees the new tab, even without focus (window in the background)
         let n = self.0.notebook.page_num(&pane.root());
         self.0.notebook.set_current_page(n);
+        pane.open_location(location.unwrap_or_else(|| current.location()), false, vec![]);
     }
 
     /// Closes a tab; the last one always stays open.

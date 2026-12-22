@@ -40,6 +40,7 @@
     <release version="1.1.0" date="2026-12-22">
       <description>
         <p>"Show in folder" from other programs (for example the browser's downloads) now reliably opens in Yotun Files when it is the default file manager: it holds this role from login on, without a window, so an open Dolphin no longer takes it. The switch in Settings sets this up for the AppImage too.</p>
+        <p>Fixed: a folder shown from another program right after start could open in a hidden column, so the window kept showing the last visited folder.</p>
       </description>
     </release>
     <release version="1.0.0" date="2026-12-21">
