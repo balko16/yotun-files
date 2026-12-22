@@ -122,9 +122,14 @@ Umschalten: Einstellungen → Standard-Dateimanager → **Yotun Files als Standa
 Dateimanager wird dabei gesichert; **Zurück zum vorherigen** stellt ihn wieder her, ebenso
 `install.sh --uninstall`.
 
-- **Mit AppImage oder Flatpak** öffnen sich danach Ordner in Yotun Files. „Im Ordner anzeigen“ aus
-  anderen Programmen (etwa dem Browser nach einem Download) bleibt beim Dateimanager des Systems.
-- **Aus dem Quellcode** übernimmt Yotun Files beides, auch „Im Ordner anzeigen“. Dasselbe im Terminal:
+- **AppImage und Quellcode:** Yotun Files übernimmt beides – Ordner und „Im Ordner anzeigen“ aus
+  anderen Programmen (etwa dem Browser nach einem Download). Ein Anmeldeeintrag startet es ohne
+  Fenster, damit es „Im Ordner anzeigen“ hält, bevor ein anderer Dateimanager es kann: Ein offenes
+  Dolphin etwa behält diese Rolle, bis es geschlossen wird. Ein Dateimanager, der beim Umschalten
+  offen ist, behält sie bis zum Schließen; ab der nächsten Anmeldung hat Yotun Files sie zuerst.
+- **Flatpak:** Ordner öffnen sich in Yotun Files; „Im Ordner anzeigen“ bleibt beim Dateimanager des
+  Systems (aus der Abschottung heraus lässt es sich nicht übernehmen).
+- Aus dem Quellcode geht dasselbe im Terminal:
 
 ```bash
 ./packaging/als-standard.sh

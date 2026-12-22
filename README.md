@@ -120,10 +120,14 @@ folder is opened and the file selected) and provides the system interface for "S
 To switch: Settings → Default file manager → **Yotun Files as default**. The previous file manager is
 backed up; **Back to the previous** restores it, and so does `install.sh --uninstall`.
 
-- **With the AppImage or Flatpak** folders then open in Yotun Files. "Show in folder" from other
-  programs (such as the browser after a download) stays with the system's file manager.
-- **From the source code** Yotun Files takes over both, including "Show in folder". The same in the
-  terminal:
+- **AppImage and source code:** Yotun Files takes over both – folders and "Show in folder" from
+  other programs (such as the browser after a download). A login entry starts it without a window,
+  so it holds "Show in folder" before another file manager can: an open Dolphin, for example, keeps
+  that role until it is closed. A file manager that is open while you switch keeps it until it is
+  closed; from the next login on, Yotun Files has it first.
+- **Flatpak:** folders open in Yotun Files; "Show in folder" stays with the system's file manager
+  (the sandbox cannot take it over).
+- From the source code, the same in the terminal:
 
 ```bash
 ./packaging/als-standard.sh
