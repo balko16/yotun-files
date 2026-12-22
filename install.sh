@@ -12,6 +12,7 @@ BIN="$HOME/.local/bin/yotun-files"
 APPS="$HOME/.local/share/applications"
 ICONS="$HOME/.local/share/icons/hicolor"
 DBUS="$HOME/.local/share/dbus-1/services/org.freedesktop.FileManager1.service"
+AUTOSTART="${XDG_CONFIG_HOME:-$HOME/.config}/autostart/$ID-show-in-folder.desktop"
 BACKUP="$HOME/.config/yotun-files/sicherung-standard"
 
 usage() {
@@ -54,6 +55,8 @@ give_back_default() {
     fi
     say "\"Show in folder\" goes to your previous file manager again (after logging out and in)."
   fi
+  # the windowless start at login for "Show in folder"
+  rm -f "$AUTOSTART"
 }
 
 uninstall() {

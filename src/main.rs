@@ -52,7 +52,13 @@ fn main() -> glib::ExitCode {
     args.retain(|a| a != "--dateimanager");
 
     let app = gtk::Application::builder().application_id(APP_ID).flags(flags).build();
-    app.connect_activate(|app| {
+    // --dateimanager (login entry or D-Bus start): no window of its own at first – one opens as soon
+    // as another program asks to show a folder or file
+    let quiet_start = Rc::new(std::cell::Cell::new(as_file_manager));
+    app.connect_activate(move |app| {
+        if quiet_start.replace(false) {
+            return;
+        }
         ensure_window(app);
     });
     app.connect_open(|app, files, _| {
@@ -67,6 +73,11 @@ fn main() -> glib::ExitCode {
     let test_run = std::env::var_os("YOTUN_FILES_KONFIG").is_some();
     if as_file_manager || (ui::filemanager1::configured() && !test_run) {
         app.connect_startup(ui::filemanager1::own_name);
+    }
+    // Windowless start while Yotun Files already runs: that one holds the name already – leave
+    // quietly instead of asking it for a window.
+    if as_file_manager && app.register(gio::Cancellable::NONE).is_ok() && app.is_remote() {
+        return glib::ExitCode::SUCCESS;
     }
     app.run_with_args(&args)
 }

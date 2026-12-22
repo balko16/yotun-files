@@ -2801,8 +2801,8 @@ msgstr "Sonderdatei (Pipe, Socket oder Gerät) – nicht kopiert"
 msgid "Note: some theme or setup tools set their own default file manager whenever they run. If the switch does not stick, check those tools."
 msgstr "Hinweis: Manche Theme- oder Einrichtungswerkzeuge setzen bei jedem Lauf ihren eigenen Standard-Dateimanager. Hält die Umstellung nicht, prüfe diese Werkzeuge."
 
-msgid "Opens folders from other programs. “Show in folder” too when set up from the source code."
-msgstr "Öffnet Ordner aus anderen Programmen. „Im Ordner anzeigen“ ebenfalls, wenn aus dem Quellcode eingerichtet."
+msgid "Opens folders from other programs, and “Show in folder” (not in the Flatpak)."
+msgstr "Öffnet Ordner aus anderen Programmen und „Im Ordner anzeigen“ (nicht im Flatpak)."
 
 msgid "Makes Yotun Files the default; the previous file manager is backed up."
 msgstr "Macht Yotun Files zum Standard; der bisherige Dateimanager wird gesichert."
@@ -2816,8 +2816,11 @@ msgstr "Stellt den Dateimanager wieder her, der vorher Standard war."
 msgid "Could not change the default file manager (xdg-mime is missing or failed)."
 msgstr "Der Standard-Dateimanager ließ sich nicht ändern (xdg-mime fehlt oder schlug fehl)."
 
-msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the AppImage and Flatpak."
-msgstr "Ordner öffnen sich jetzt in Yotun Files. „Im Ordner anzeigen“ aus anderen Programmen bleibt bei AppImage und Flatpak beim Dateimanager des Systems."
+msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the Flatpak."
+msgstr "Ordner öffnen sich jetzt in Yotun Files. „Im Ordner anzeigen“ aus anderen Programmen bleibt im Flatpak beim Dateimanager des Systems."
+
+msgid "Folders and “Show in folder” from other programs now open in Yotun Files. A file manager that is open right now keeps “Show in folder” until it is closed."
+msgstr "Ordner und „Im Ordner anzeigen“ aus anderen Programmen öffnen sich jetzt in Yotun Files. Ein gerade geöffneter Dateimanager behält „Im Ordner anzeigen“, bis er geschlossen wird."
 
 msgid "Yotun Files is not the default file manager."
 msgstr "Yotun Files ist nicht der Standard-Dateimanager."

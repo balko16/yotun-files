@@ -2,11 +2,19 @@
 //! the default file manager to show a folder or to select a file in it – e.g. "Show in folder"
 //! in the browser after a download.
 //!
-//! The name is only taken over when Yotun Files was started with `--dateimanager`, i.e. when it
-//! has explicitly been set up as the default (packaging/als-standard.sh).
+//! The name is only taken over when Yotun Files has explicitly been set up as the default
+//! (Settings → Default file manager, or packaging/als-standard.sh). A login entry then starts it
+//! without a window (`--dateimanager`), so that it holds the name before another file manager can:
+//! a running Dolphin keeps the name for as long as it is open and gives it to no one.
 
 use gtk::{gio, glib, prelude::*};
+use std::cell::Cell;
 use std::path::PathBuf;
+
+thread_local! {
+    /// The name request of this process, while there is one.
+    static OWNER: Cell<Option<gio::OwnerId>> = const { Cell::new(None) };
+}
 
 const XML: &str = r#"<node>
   <interface name="org.freedesktop.FileManager1">
@@ -19,13 +27,28 @@ const XML: &str = r#"<node>
 /// Does the system's service file for "FileManager1" point to Yotun Files (or to its former name)?
 pub fn configured() -> bool {
     let file = glib::user_data_dir().join("dbus-1/services/org.freedesktop.FileManager1.service");
-    std::fs::read_to_string(file).is_ok_and(|t| t.contains("yotun-files"))
+    std::fs::read_to_string(file).is_ok_and(|t| crate::kern::standard::is_own(&t))
+}
+
+/// Gives the name back (after switching back to the previous file manager).
+pub fn release() {
+    if let Some(id) = OWNER.with(|o| o.take()) {
+        gio::bus_unown_name(id);
+    }
 }
 
 pub fn own_name(app: &gtk::Application) {
+    if OWNER.with(|o| {
+        let id = o.take();
+        let had = id.is_some();
+        o.set(id);
+        had
+    }) {
+        return; // already requested
+    }
     let app = app.clone();
     let hold = app.hold(); // do not quit right away without a window
-    gio::bus_own_name(
+    let id = gio::bus_own_name(
         gio::BusType::Session,
         "org.freedesktop.FileManager1",
         gio::BusNameOwnerFlags::REPLACE | gio::BusNameOwnerFlags::ALLOW_REPLACEMENT,
@@ -71,4 +94,5 @@ pub fn own_name(app: &gtk::Application) {
             let _ = &hold; // name lost (another file manager takes over): nothing else to do
         },
     );
+    OWNER.with(|o| o.set(Some(id)));
 }

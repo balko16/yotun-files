@@ -4270,8 +4270,9 @@ fn current_folder_default() -> Option<String> {
 }
 
 /// Switches the default file manager to Yotun Files (`on`) or back to the previous one.
-/// From the source tree, packaging/als-standard.sh does it, including "Show in folder"; in the
-/// AppImage and Flatpak only the default for folders is changed. The previous one is backed up first.
+/// From the source tree, packaging/als-standard.sh does it; otherwise the program does it itself:
+/// the default for folders and – except in the Flatpak – "Show in folder" from other programs
+/// with the windowless start at login. The previous state is backed up first.
 fn switch_default(on: bool) -> String {
     use crate::kern::standard;
     let script = platform::source_dir().map(|d| d.join("packaging").join("als-standard.sh")).filter(|p| p.is_file());
@@ -4280,10 +4281,12 @@ fn switch_default(on: bool) -> String {
         if !on {
             cmd.arg("--undo");
         }
-        return match cmd.output() {
+        let out = match cmd.output() {
             Ok(o) => format!("{}{}", String::from_utf8_lossy(&o.stdout), String::from_utf8_lossy(&o.stderr)).trim().to_string(),
             Err(e) => format!("{}: {e}", script.display()),
         };
+        take_show_in_folder(on);
+        return out;
     }
     let (mimeapps, backup) = default_paths();
     let current = current_folder_default().unwrap_or_default();
@@ -4298,11 +4301,18 @@ fn switch_default(on: bool) -> String {
             let _ = std::fs::create_dir_all(&backup);
             let _ = std::fs::write(backup.join("inode-directory.txt"), format!("{current}\n"));
         }
-        match set(standard::ID) {
-            Ok(()) => tr("Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the AppImage and Flatpak.").to_string(),
-            Err(e) => e,
+        if let Err(e) = set(standard::ID) {
+            return e;
+        }
+        if show_in_folder_files(true) {
+            take_show_in_folder(true);
+            tr("Folders and “Show in folder” from other programs now open in Yotun Files. A file manager that is open right now keeps “Show in folder” until it is closed.").to_string()
+        } else {
+            tr("Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the Flatpak.").to_string()
         }
     } else {
+        show_in_folder_files(false);
+        take_show_in_folder(false);
         if current != standard::ID {
             return tr("Yotun Files is not the default file manager.").to_string();
         }
@@ -4317,5 +4327,79 @@ fn switch_default(on: bool) -> String {
             }
         }
         tr("Folders open in the previous file manager again.").to_string()
+    }
+}
+
+/// Writes (`on`) or removes the user's files for "Show in folder": the D-Bus service file that
+/// points the system to Yotun Files, and the login entry that starts it without a window. A foreign
+/// service file is backed up first and comes back on the way back. Not in the Flatpak: from inside
+/// the sandbox the program can neither write these files for the host nor take the name.
+/// Returns whether "Show in folder" is set up.
+fn show_in_folder_files(on: bool) -> bool {
+    use crate::kern::standard;
+    if platform::in_flatpak() {
+        return false;
+    }
+    let service = glib::user_data_dir().join("dbus-1/services/org.freedesktop.FileManager1.service");
+    let autostart = glib::user_config_dir().join("autostart").join(standard::AUTOSTART);
+    let saved = default_paths().1.join("org.freedesktop.FileManager1.service");
+    let own = |p: &PathBuf| std::fs::read_to_string(p).ok().filter(|t| standard::is_own(t));
+    let done = if on {
+        // the AppImage under its own path, otherwise the installed program itself
+        let program = std::env::var_os("APPIMAGE").map(PathBuf::from).or_else(|| std::env::current_exe().ok());
+        let Some(program) = program else { return false };
+        let exec = standard::exec_line(&program.to_string_lossy(), std::env::var_os("APPIMAGE_EXTRACT_AND_RUN").is_some());
+        if let Ok(old) = std::fs::read_to_string(&service) {
+            if !standard::is_own(&old) {
+                let _ = std::fs::create_dir_all(saved.parent().unwrap_or(&saved));
+                let _ = std::fs::write(&saved, old);
+            }
+        }
+        let write = |p: &PathBuf, text: String| {
+            p.parent().is_some_and(|d| std::fs::create_dir_all(d).is_ok()) && std::fs::write(p, text).is_ok()
+        };
+        write(&service, standard::bus_service(&exec)) && write(&autostart, standard::autostart_entry(&exec))
+    } else {
+        if own(&service).is_some() {
+            match std::fs::read_to_string(&saved) {
+                Ok(old) => {
+                    let _ = std::fs::write(&service, old);
+                }
+                Err(_) => {
+                    let _ = std::fs::remove_file(&service);
+                }
+            }
+        }
+        if own(&autostart).is_some() {
+            let _ = std::fs::remove_file(&autostart);
+        }
+        true
+    };
+    // let the session bus read the service files again, so the change works without logging out
+    if let Ok(bus) = gio::bus_get_sync(gio::BusType::Session, gio::Cancellable::NONE) {
+        bus.call(
+            Some("org.freedesktop.DBus"),
+            "/org/freedesktop/DBus",
+            "org.freedesktop.DBus",
+            "ReloadConfig",
+            None,
+            None,
+            gio::DBusCallFlags::NONE,
+            -1,
+            gio::Cancellable::NONE,
+            |_| {},
+        );
+    }
+    done
+}
+
+/// The running program takes the name "Show in folder" right away (`on`) or gives it back.
+fn take_show_in_folder(on: bool) {
+    if !on {
+        crate::ui::filemanager1::release();
+    } else if crate::ui::filemanager1::configured() {
+        if let Some(app) = gio::Application::default().and_downcast::<gtk::Application>() {
+            crate::ui::filemanager1::own_name(&app);
+        }
     }
 }

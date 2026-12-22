@@ -3,7 +3,9 @@
 # from the source code:
 #   1. Launcher in the application menu
 #   2. Folders open in Yotun Files (xdg-mime for inode/directory)
-#   3. "Show in folder" from other programs (D-Bus org.freedesktop.FileManager1)
+#   3. "Show in folder" from other programs (D-Bus org.freedesktop.FileManager1), with a login entry
+#      that starts Yotun Files without a window – so it holds this role before another file manager
+#      (e.g. an open Dolphin window, which keeps the role until it is closed) can take it
 # The previous state is backed up first.
 #
 #   packaging/als-standard.sh          switch to Yotun Files
@@ -18,6 +20,7 @@ ID="io.github.balko16.yotun-files"
 APPS="$HOME/.local/share/applications"
 DBUS_DIR="$HOME/.local/share/dbus-1/services"
 DBUS="$DBUS_DIR/org.freedesktop.FileManager1.service"
+AUTOSTART="${XDG_CONFIG_HOME:-$HOME/.config}/autostart/io.github.balko16.yotun-files-show-in-folder.desktop"
 BACKUP="$HOME/.config/yotun-files/sicherung-standard"
 MIMEAPPS="${XDG_CONFIG_HOME:-$HOME/.config}/mimeapps.list"
 
@@ -58,6 +61,7 @@ if [ "${1:-}" = "--undo" ]; then
       rm -f "$DBUS"
     fi
   fi
+  rm -f "$AUTOSTART"
   reload_bus
   echo "Default file manager: $(current_default)"
   echo "\"Show in folder\" goes back to it after logging out and in again (often right away)."
@@ -96,12 +100,25 @@ update-desktop-database "$APPS" 2>/dev/null || true
 xdg-mime default "$ID.desktop" inode/directory
 cat > "$DBUS" <<SERVICE
 [D-BUS Service]
+# Written by Yotun Files
 Name=org.freedesktop.FileManager1
 Exec="$BIN" --dateimanager
 SERVICE
+mkdir -p "$(dirname "$AUTOSTART")"
+cat > "$AUTOSTART" <<ENTRY
+[Desktop Entry]
+# Written by Yotun Files
+Type=Application
+Name=Yotun Files – Show in folder
+Comment=Answers "Show in folder" from other programs, without opening a window
+Exec="$BIN" --dateimanager
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+ENTRY
 reload_bus
 
 echo "Default file manager: $(current_default)"
-echo "Takes effect for newly started programs. \"Show in folder\" right away, or after logging out and in"
-echo "if another file manager is still running in the background."
+echo "Takes effect for newly started programs. \"Show in folder\" right away – unless another file manager"
+echo "is open right now: it keeps that role until it is closed. From the next login on, Yotun Files has it first."
 echo "Way back: packaging/als-standard.sh --undo"

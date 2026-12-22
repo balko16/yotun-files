@@ -800,7 +800,7 @@ fn page_default(hooks: &Rc<Hooks>) -> gtk::Box {
     let g = group(&p, "");
     let current = gtk::Label::new(Some(&(hooks.current_default)()));
     current.add_css_class("dim-label");
-    row(&g, tr("Current default"), tr("Opens folders from other programs. “Show in folder” too when set up from the source code."), &current);
+    row(&g, tr("Current default"), tr("Opens folders from other programs, and “Show in folder” (not in the Flatpak)."), &current);
     let result = gtk::Label::builder().xalign(0.0).wrap(true).build();
     result.add_css_class("erklaerung");
     let b = gtk::Button::with_label(tr("Yotun Files as default"));

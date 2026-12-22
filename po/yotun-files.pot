@@ -779,10 +779,13 @@ msgstr ""
 msgid "Folders and files"
 msgstr ""
 
+msgid "Folders and “Show in folder” from other programs now open in Yotun Files. A file manager that is open right now keeps “Show in folder” until it is closed."
+msgstr ""
+
 msgid "Folders in between"
 msgstr ""
 
-msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the AppImage and Flatpak."
+msgid "Folders now open in Yotun Files. “Show in folder” from other programs stays with the system's file manager in the Flatpak."
 msgstr ""
 
 msgid "Folders of this collection"
@@ -1271,7 +1274,7 @@ msgstr ""
 msgid "Opening failed: {error}"
 msgstr ""
 
-msgid "Opens folders from other programs. “Show in folder” too when set up from the source code."
+msgid "Opens folders from other programs, and “Show in folder” (not in the Flatpak)."
 msgstr ""
 
 msgid "Opens the form on GitHub in your web browser, with the version already filled in. You need a GitHub account; nothing is sent until you submit it there."
