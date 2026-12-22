@@ -801,7 +801,7 @@ dependencies = [
 
 [[package]]
 name = "yotun-files"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "async-channel",
  "gtk4",

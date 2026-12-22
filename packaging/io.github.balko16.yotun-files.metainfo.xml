@@ -37,6 +37,11 @@
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.1.0" date="2026-12-22">
+      <description>
+        <p>"Show in folder" from other programs (for example the browser's downloads) now reliably opens in Yotun Files when it is the default file manager: it holds this role from login on, without a window, so an open Dolphin no longer takes it. The switch in Settings sets this up for the AppImage too.</p>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-12-21">
       <description>
         <p>First public version.</p>
