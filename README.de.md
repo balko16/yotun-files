@@ -43,12 +43,12 @@ Oder die Pakete selbst von der [Release-Seite](https://github.com/balko16/yotun-
 
 - **AppImage** – eine Datei, läuft auf den meisten Distributionen (glibc 2.39 oder neuer, z. B. Ubuntu 24.04+):
   ```bash
-  chmod +x yotun-files-1.1.0-x86_64.AppImage
-  ./yotun-files-1.1.0-x86_64.AppImage
+  chmod +x yotun-files-1.1.1-x86_64.AppImage
+  ./yotun-files-1.1.1-x86_64.AppImage
   ```
 - **Flatpak** – wird für deinen Benutzer installiert; die GNOME-Grundlage kommt von Flathub:
   ```bash
-  flatpak install --user yotun-files-1.1.0.flatpak
+  flatpak install --user yotun-files-1.1.1.flatpak
   flatpak run io.github.balko16.yotun-files
   ```
   Das Flatpak darf auf alle deine Dateien zugreifen (es ist ein Dateimanager) und startet Systemprogramme
@@ -322,7 +322,7 @@ Umbenennen in der Gesamtansicht ändert aber die echte Datei.
 
 Copyright © 2026 balko16
 
-Diese Version von Yotun Files (1.1.0) ist freie Software: Du darfst sie nach den Bedingungen der GNU General Public License,
+Diese Version von Yotun Files (1.1.1) ist freie Software: Du darfst sie nach den Bedingungen der GNU General Public License,
 wie von der Free Software Foundation veröffentlicht, Version 3 oder (nach deiner Wahl) jeder späteren
 Version, weitergeben und verändern. Sie kommt OHNE JEDE GEWÄHRLEISTUNG – siehe [LICENSE](LICENSE)
 (englischer Originaltext). Im Programm: Einstellungen → Über Yotun Files.

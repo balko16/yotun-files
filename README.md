@@ -42,12 +42,12 @@ Or take the packages from the [releases page](https://github.com/balko16/yotun-f
 
 - **AppImage** – one file, runs on most distributions (glibc 2.39 or newer, e.g. Ubuntu 24.04+):
   ```bash
-  chmod +x yotun-files-1.1.0-x86_64.AppImage
-  ./yotun-files-1.1.0-x86_64.AppImage
+  chmod +x yotun-files-1.1.1-x86_64.AppImage
+  ./yotun-files-1.1.1-x86_64.AppImage
   ```
 - **Flatpak** – installs into your user account; the GNOME runtime is fetched from Flathub:
   ```bash
-  flatpak install --user yotun-files-1.1.0.flatpak
+  flatpak install --user yotun-files-1.1.1.flatpak
   flatpak run io.github.balko16.yotun-files
   ```
   The Flatpak has access to all your files (it is a file manager) and starts system programs such as
@@ -318,7 +318,7 @@ in the combined view, however, changes the real file.
 
 Copyright © 2026 balko16
 
-This version of Yotun Files (1.1.0) is free software: you can redistribute it and/or modify it under the terms of the
+This version of Yotun Files (1.1.1) is free software: you can redistribute it and/or modify it under the terms of the
 GNU General Public License as published by the Free Software Foundation, either version 3 of the
 License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY – see
 [LICENSE](LICENSE). In the program: Settings → About Yotun Files.
