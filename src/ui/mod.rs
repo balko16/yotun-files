@@ -72,3 +72,17 @@ pub fn mark_window(w: &impl gtk::prelude::IsA<gtk::Widget>) {
         w.remove_css_class("ampel");
     }
 }
+
+/// Takes a closed menu off its parent – a moment later, not at once: right after closing, GTK
+/// still counts the pointer as being inside the menu and crashes if its surface is gone when the
+/// next frame is painted. The parent is kept alive until then.
+pub fn unparent_later(popover: &gtk::Popover) {
+    use gtk::prelude::WidgetExt;
+    let (popover, parent) = (popover.clone(), popover.parent());
+    gtk::glib::timeout_add_local_once(std::time::Duration::from_secs(1), move || {
+        if popover.parent().is_some() {
+            popover.unparent();
+        }
+        drop(parent);
+    });
+}

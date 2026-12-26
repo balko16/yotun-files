@@ -818,10 +818,7 @@ impl Sidebar {
             }
             popover.set_child(Some(&column));
             popover.set_parent(&anchor);
-            popover.connect_closed(|p| {
-                let p = p.clone();
-                glib::idle_add_local_once(move || p.unparent());
-            });
+            popover.connect_closed(crate::ui::unparent_later);
             popover.popup();
         });
         row.add_controller(click);

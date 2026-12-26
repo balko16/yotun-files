@@ -2735,10 +2735,7 @@ impl Ctx {
         if let Some(b) = anchor.compute_bounds(&holder) {
             popover.set_pointing_to(Some(&gtk::gdk::Rectangle::new(b.x() as i32, b.y() as i32, b.width() as i32, b.height() as i32)));
         }
-        popover.connect_closed(|p| {
-            let p = p.clone();
-            glib::idle_add_local_once(move || p.unparent());
-        });
+        popover.connect_closed(crate::ui::unparent_later);
         popover.popup();
         // Test run: YOTUN_FILES_TEST_BEREICHMENUE_BILD=<png> saves the menu (entry hovered) as a picture
         if let Ok(file) = std::env::var("YOTUN_FILES_TEST_BEREICHMENUE_BILD") {
@@ -4087,8 +4084,7 @@ fn open_submenu(anchor: &gtk::Widget, list: Vec<MenuItem>, main: &gtk::Popover, 
                 *s = None;
             }
         });
-        let p = p.clone();
-        glib::idle_add_local_once(move || p.unparent());
+        crate::ui::unparent_later(p);
     });
     SUB_OPEN.with(|s| *s.borrow_mut() = Some((anchor.clone(), sub.clone())));
     sub.popup();
@@ -4112,10 +4108,7 @@ fn show_popover(popover: &gtk::Popover, column: &gtk::Box, widget: &gtk::Widget,
     popover.set_child(Some(column));
     popover.set_parent(widget);
     popover.set_pointing_to(Some(&gdk::Rectangle::new(x as i32, y as i32, 1, 1)));
-    popover.connect_closed(|p| {
-        let p = p.clone();
-        glib::idle_add_local_once(move || p.unparent());
-    });
+    popover.connect_closed(crate::ui::unparent_later);
     popover.popup();
     // Test run: YOTUN_FILES_TEST_MENUEBILD=<file.png> saves the menu (and a submenu whose
     // title is in YOTUN_FILES_TEST_UNTERMENUE) as an image – without a screenshot

@@ -1335,9 +1335,15 @@ impl Pane {
             }
         }
         self.focus_view();
+        // The menu hangs on the column, never on the clicked row: renaming or sorting takes that
+        // row out of the list, and GTK crashes when a menu (and the focus in it) goes with it.
+        let root = s.root.upcast_ref::<gtk::Widget>();
+        let at = widget
+            .compute_point(root, &gtk::graphene::Point::new(x as f32, y as f32))
+            .map_or((x, y), |p| (f64::from(p.x()), f64::from(p.y())));
         let callback = s.on_context.borrow().clone();
         if let Some(f) = callback {
-            f(widget, x, y);
+            f(root, at.0, at.1);
         }
     }
 
@@ -1799,10 +1805,7 @@ impl Pane {
         column.append(&gtk::Separator::new(gtk::Orientation::Horizontal));
         column.append(&entry("user-home-symbolic", tr("Home folder"), glib::home_dir()));
         popover.set_parent(anchor);
-        popover.connect_closed(|p| {
-            let p = p.clone();
-            glib::idle_add_local_once(move || p.unparent());
-        });
+        popover.connect_closed(crate::ui::unparent_later);
         popover.popup();
     }
 
@@ -1833,10 +1836,7 @@ impl Pane {
             column.append(&b);
         }
         popover.set_parent(anchor);
-        popover.connect_closed(|p| {
-            let p = p.clone();
-            glib::idle_add_local_once(move || p.unparent());
-        });
+        popover.connect_closed(crate::ui::unparent_later);
         popover.popup();
     }
 
